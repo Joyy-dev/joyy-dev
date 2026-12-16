@@ -324,7 +324,7 @@
 
 .contact-methods {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
 }
 
@@ -370,12 +370,6 @@
   background: rgba(212, 169, 154, 0.14);
   border-color: rgba(212, 169, 154, 0.26);
   color: #f0cfc4;
-}
-
-.contact-method-mark--warm {
-  background: rgba(236, 154, 120, 0.14);
-  border-color: rgba(236, 154, 120, 0.26);
-  color: #ffc8b3;
 }
 
 .contact-method strong {

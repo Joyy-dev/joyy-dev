@@ -8,7 +8,7 @@
     if (copyEmailBtn) {
       let resetTimer;
       copyEmailBtn.addEventListener('click', async () => {
-        const email = copyEmailBtn.getAttribute('data-email') || 'joyceava874@gmail.com';
+        const email = copyEmailBtn.getAttribute('data-email') || 'oderindejoytemmyteeh@gmail.com';
         let copied = false;
 
         if (navigator.clipboard && window.isSecureContext) {
