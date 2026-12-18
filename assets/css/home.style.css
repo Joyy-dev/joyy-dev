@@ -1011,12 +1011,57 @@
 
 
 /* ==========================================================================
-   Services Section (Homepage)
+   Section Dividers & Band Differentiation
+   ========================================================================== */
+.section-divider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  width: min(calc(100% - 2rem), calc(1200 / 16 * 1rem));
+  margin-inline: auto;
+  height: 1px;
+  z-index: 2;
+}
+
+.section-divider__line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(214, 184, 168, 0.2) 30%,
+    rgba(228, 193, 123, 0.42) 50%,
+    rgba(214, 184, 168, 0.2) 70%,
+    transparent 100%
+  );
+}
+
+.section-divider__gem {
+  font-size: 0.72rem;
+  line-height: 1;
+  color: var(--c-accent);
+  text-shadow: 0 0 12px rgba(228, 193, 123, 0.65);
+  background: #240803;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(228, 193, 123, 0.28);
+}
+
+/* ==========================================================================
+   Services Section (Homepage) — Smoked Mahogany Glass Band
    ========================================================================== */
 .services {
   position: relative;
-  padding-block: clamp(4rem, 8vw, 6.5rem) clamp(2rem, 4vw, 3rem);
+  padding-block: clamp(4rem, 7.5vw, 6.25rem);
   scroll-margin-top: 5.5rem;
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse 55% 65% at 88% 12%, rgba(228, 193, 123, 0.09) 0%, transparent 65%),
+    linear-gradient(180deg, rgba(24, 6, 2, 0.56) 0%, rgba(36, 10, 4, 0.68) 50%, rgba(22, 5, 2, 0.58) 100%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .services__wrapper {
@@ -1046,8 +1091,8 @@
 
 .services__grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
 }
 
 .service-card {
@@ -1281,14 +1326,14 @@
     flex-direction: column;
     align-items: flex-start;
   }
-}
 
-@media (width < 48rem) {
   .services__grid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
   }
+}
 
+@media (width < 48rem) {
   .services__strip {
     flex-direction: column;
     align-items: flex-start;
@@ -1307,11 +1352,15 @@
 
 
 /* ==========================================================================
-   Selected Work / Projects Section
+   Selected Work / Projects Section — Open Silk Showcase Band
    ========================================================================== */
 .projects {
   position: relative;
-  padding-block: clamp(4rem, 8vw, 7rem);
+  padding-block: clamp(4.25rem, 8vw, 6.75rem);
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse 52% 55% at 10% 35%, rgba(212, 169, 154, 0.08) 0%, transparent 65%),
+    linear-gradient(180deg, rgba(16, 3, 1, 0.14) 0%, transparent 35%, transparent 65%, rgba(16, 3, 1, 0.18) 100%);
 }
 
 .projects__wrapper {
@@ -1803,11 +1852,19 @@
 
 
 /* ==========================================================================
-   From the Blog Section (Homepage)
+   From the Blog Section (Homepage) — Editorial Dot-Grid Band
    ========================================================================== */
 .home-blog {
   position: relative;
-  padding-block: clamp(3.5rem, 7vw, 6rem);
+  padding-block: clamp(4.25rem, 7.5vw, 6.5rem);
+  overflow-x: clip;
+  background:
+    radial-gradient(rgba(228, 193, 123, 0.09) 1px, transparent 1px),
+    radial-gradient(ellipse 50% 60% at 86% 82%, rgba(228, 193, 123, 0.08) 0%, transparent 65%),
+    linear-gradient(180deg, rgba(22, 5, 2, 0.62) 0%, rgba(32, 9, 4, 0.72) 50%, rgba(20, 4, 1, 0.64) 100%);
+  background-size: 28px 28px, 100% 100%, 100% 100%;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .home-blog__wrapper {
@@ -2029,7 +2086,7 @@
    ========================================================================== */
 .home-cta {
   position: relative;
-  padding-block: clamp(1rem, 3vw, 2rem) clamp(4rem, 7vw, 6rem);
+  padding-block: clamp(3.5rem, 6vw, 5.5rem) clamp(4rem, 7vw, 6rem);
 }
 
 .home-cta__card {
