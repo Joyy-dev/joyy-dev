@@ -175,5 +175,40 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    console.log('Joyy-dev responsive navigation and hero interactions ready.');
+    /* ==========================================================================
+       Progressive Scroll Reveal Animations
+       ========================================================================== */
+    const revealTargets = document.querySelectorAll('[data-reveal]');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (revealTargets.length > 0 && !prefersReducedMotion && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-reveal');
+
+        const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) return;
+                    const target = entry.target;
+                    target.classList.add('is-revealed');
+                    observer.unobserve(target);
+                    setTimeout(() => {
+                        target.style.transitionDelay = '';
+                    }, 700);
+                });
+            },
+            {
+                threshold: 0.12,
+                rootMargin: '0px 0px -36px 0px',
+            }
+        );
+
+        revealTargets.forEach((el) => {
+            // Subtle stagger for sibling cards inside grids
+            const siblingIndex = Array.from(el.parentElement?.children || []).indexOf(el);
+            if (siblingIndex > 0 && siblingIndex < 4) {
+                el.style.transitionDelay = `${siblingIndex * 75}ms`;
+            }
+            revealObserver.observe(el);
+        });
+    }
 });
