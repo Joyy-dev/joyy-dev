@@ -570,7 +570,7 @@
   .site-footer {
     position: relative;
     margin-top: auto;
-    padding-block: clamp(3rem, 6vw, 4.5rem) clamp(1.75rem, 3vw, 2.25rem);
+    padding-block: clamp(3rem, 6vw, 4.5rem) clamp(2.5rem, 5vw, 3.75rem);
     border-top: 1px solid rgba(214, 184, 168, 0.16);
     background:
       radial-gradient(ellipse 65% 80% at 15% 0%, rgba(228, 193, 123, 0.06) 0%, transparent 70%),
@@ -727,24 +727,6 @@
     color: var(--c-accent);
     transform: translateX(3px);
     outline: none;
-  }
-
-  /* Bottom Bar */
-  .site-footer__bottom {
-    margin-top: clamp(2.5rem, 5vw, 3.5rem);
-    padding-top: 1.5rem;
-    border-top: 1px solid rgba(214, 184, 168, 0.14);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem 2rem;
-    flex-wrap: wrap;
-    font-size: calc(13 / 16 * 1rem);
-    color: var(--c-muted);
-  }
-
-  .site-footer__note {
-    color: rgba(203, 185, 176, 0.82);
   }
 
   /* Footer Responsiveness */

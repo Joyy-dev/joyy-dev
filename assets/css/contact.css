@@ -470,6 +470,12 @@
   margin-top: 0.25rem;
 }
 
+.contact-submit:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+  transform: none;
+}
+
 .form-message {
   display: none;
   border-radius: 11px;
@@ -479,6 +485,18 @@
   background: rgba(228, 193, 123, 0.1);
   border: 1px solid rgba(228, 193, 123, 0.34);
   color: var(--c-accent-bright);
+}
+
+.form-message.is-success {
+  background: rgba(165, 243, 197, 0.12);
+  border-color: rgba(165, 243, 197, 0.4);
+  color: #c7f9dd;
+}
+
+.form-message.is-error {
+  background: rgba(248, 113, 113, 0.12);
+  border-color: rgba(248, 113, 113, 0.42);
+  color: #fecaca;
 }
 
 .form-message.show {

@@ -49,19 +49,82 @@
     }
 
     if (contactForm) {
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const submitLabel = submitBtn?.querySelector('span');
+      const defaultSubmitText = submitLabel?.textContent || 'Send message';
+
+      const setFormFeedback = (message, type) => {
+        if (!formMessage) return;
+        formMessage.textContent = message;
+        formMessage.classList.remove('is-success', 'is-error');
+        if (type) {
+          formMessage.classList.add(type);
+        }
+        formMessage.classList.add('show');
+      };
+
       contactForm.addEventListener('input', () => {
         if (formMessage?.classList.contains('show')) {
-          formMessage.classList.remove('show');
+          formMessage.classList.remove('show', 'is-success', 'is-error');
         }
       });
 
-      contactForm.addEventListener('submit', (event) => {
+      contactForm.addEventListener('submit', async (event) => {
         event.preventDefault();
         if (!contactForm.reportValidity()) return;
-        if (formMessage) {
-          formMessage.classList.add('show');
+
+        const endpoint = contactForm.getAttribute('action') || 'https://api.web3forms.com/submit';
+        const formData = new FormData(contactForm);
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.setAttribute('aria-busy', 'true');
         }
-        contactForm.reset();
+        if (submitLabel) {
+          submitLabel.textContent = 'Sending…';
+        }
+        if (formMessage) {
+          formMessage.classList.remove('show', 'is-success', 'is-error');
+        }
+
+        try {
+          const response = await fetch(endpoint, {
+            method: 'POST',
+            body: formData,
+            headers: {
+              Accept: 'application/json',
+            },
+          });
+
+          const result = await response.json().catch(() => ({}));
+
+          if (response.ok && result.success) {
+            setFormFeedback(
+              'Thanks for reaching out! Your message has been sent—I’ll get back to you soon.',
+              'is-success'
+            );
+            contactForm.reset();
+          } else {
+            setFormFeedback(
+              result.message ||
+                'Something went wrong while sending your message. Please try again or email oderindejoytemmyteeh@gmail.com directly.',
+              'is-error'
+            );
+          }
+        } catch {
+          setFormFeedback(
+            'Unable to send right now. Please check your connection or email oderindejoytemmyteeh@gmail.com directly.',
+            'is-error'
+          );
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.removeAttribute('aria-busy');
+          }
+          if (submitLabel) {
+            submitLabel.textContent = defaultSubmitText;
+          }
+        }
       });
     }
   };

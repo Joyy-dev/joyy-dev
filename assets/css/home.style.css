@@ -1505,17 +1505,6 @@
   color: var(--c-muted);
 }
 
-.home-blog-card__status {
-  display: inline-block;
-  padding: 3px 10px;
-  border-radius: 9999px;
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--c-muted);
-  background: rgba(34, 10, 5, 0.7);
-  border: 1px solid rgba(214, 184, 168, 0.22);
-}
-
 .home-blog-card__title {
   font-size: clamp(1rem, 1.5vw, 1.12rem);
   font-weight: 700;

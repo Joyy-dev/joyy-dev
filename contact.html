@@ -74,7 +74,7 @@
                 </div>
             </div>
             <h1>Have a project in mind? <span class="gradient-text">Let’s talk.</span></h1>
-            <p>Share a little about your Flutter app, collaboration idea, or question. This prototype form validates in the browser; use direct email or connect a form endpoint before deployment.</p>
+            <p>Share a little about your Flutter app, collaboration idea, or question—send a message below or reach out directly by email.</p>
         </section>
 
         <section class="wrapper contact-section" id="contact">
@@ -130,7 +130,12 @@
                     <h3 class="contact-form-panel__title">Send a message</h3>
                     <p class="contact-form-panel__sub">Tell me what you're building or how I can help.</p>
 
-                    <form class="contact-form" id="contactForm">
+                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="cab52aa5-b82d-4e80-aeb2-2daa0652d11c">
+                        <input type="hidden" name="subject" value="New Contact Message from joyy_dev Portfolio">
+                        <input type="hidden" name="from_name" value="joyy_dev Portfolio">
+                        <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true">
+
                         <div class="field">
                             <label for="name">Your name</label>
                             <input id="name" name="name" placeholder="How should I address you?" autocomplete="name" required type="text">
@@ -148,7 +153,7 @@
                             <span class="arrow" aria-hidden="true">↗</span>
                         </button>
                         <div aria-live="polite" class="form-message" id="formMessage" role="status">
-                            Thanks! The form interaction is working in this prototype. Connect a form service before launch to receive submissions.
+                            Thanks for reaching out! Your message has been sent—I’ll get back to you soon.
                         </div>
                     </form>
                 </div>
@@ -244,11 +249,6 @@
                         <li><a href="assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">Resume (PDF)</a></li>
                     </ul>
                 </div>
-            </div>
-
-            <div class="site-footer__bottom">
-                <p>&copy; 2026 joyy_dev. All rights reserved.</p>
-                <p class="site-footer__note">Built with Flutter passion, clean code, and intentional mobile UI.</p>
             </div>
         </div>
     </footer>

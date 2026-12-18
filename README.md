@@ -98,12 +98,12 @@ joyy_dev/
 ## 📱 Features
 
 - **Interactive 3D Phone Mockup:** Responsive 3D tilt interaction on desktop with dynamic checklist and goal progress tracking.
-- **Projects Showcase:** Detailed case studies for 5 applications:
-  - **LocalFixers:** On-demand services platform with geolocation matching.
-  - **Workout Tracker:** Offline-first gym progression log.
-  - **Tixora:** Event ticketing platform with encrypted QR codes.
-  - **Taskify:** Gesture-driven priority productivity tool.
-  - **GS Analyzer:** Spreadsheet data intelligence dashboard.
+- **Projects Showcase:** Project overviews for 5 Flutter applications:
+  - **LocalFixers:** Service-booking app concept built with Flutter, Provider, and Firebase.
+  - **Workout Tracker:** Fitness app with profile data, workout history, and progress charts using Flutter, Provider, Firebase, and `fl_chart`.
+  - **Tixora:** Event-focused dark-UI app concept using Flutter, Firebase Auth, and FCM notifications.
+  - **Taskify:** In-progress task-management app with categories, priorities, due dates, and theme preferences using Flutter, GetX, and GetStorage.
+  - **GS Analyzer:** System-monitoring desktop dashboard UI built with Flutter, Riverpod, and `ThemeExtension`.
 - **Engineering Blog:** Technical deep dives on Flutter architecture and state management.
 - **Accessible Navigation:** Full keyboard navigation support, skip links, ARIA attributes, and responsive mobile drawer.
 
