@@ -268,27 +268,39 @@
                         <div class="mini-window wide" aria-hidden="true">
                             <div class="window-top"><span>GS ANALYZER / SYSTEM OVERVIEW</span><span class="window-dots"><i></i><i></i><i></i></span></div>
                             <div class="metrics-row">
-                                <div class="metric"><small>CPU LOAD</small><b>42%</b></div>
-                                <div class="metric"><small>MEMORY</small><b>68%</b></div>
-                                <div class="metric"><small>THERMAL</small><b>68°</b></div>
+                                <div class="metric"><small>CPU LOAD</small><b>57.7%</b></div>
+                                <div class="metric"><small>MEMORY</small><b>12.8 GB</b></div>
+                                <div class="metric"><small>THERMAL</small><b>62°C</b></div>
+                            </div>
+                            <div class="analyzer-sparkline">
+                                <svg viewBox="0 0 220 34" preserveAspectRatio="none" focusable="false">
+                                    <defs>
+                                        <linearGradient id="gsSparkFill" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#e4c17b" stop-opacity="0.34"/>
+                                            <stop offset="100%" stop-color="#e4c17b" stop-opacity="0"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M0 24 L18 20 L34 25 L52 13 L70 18 L88 9 L106 21 L126 15 L146 11 L166 19 L186 14 L204 16 L220 12 L220 34 L0 34 Z" fill="url(#gsSparkFill)"/>
+                                    <path d="M0 24 L18 20 L34 25 L52 13 L70 18 L88 9 L106 21 L126 15 L146 11 L166 19 L186 14 L204 16 L220 12" fill="none" stroke="#e4c17b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
                             </div>
                             <div class="mini-row">
                                 <span class="mini-avatar">⌘</span>
                                 <div style="flex:1">
-                                    <div class="mini-bar bright" style="width:78%"></div>
-                                    <div class="mini-bar" style="width:49%"></div>
+                                    <div class="mini-bar bright" style="width:76%"></div>
+                                    <div class="mini-bar" style="width:48%"></div>
                                 </div>
-                                <span class="mini-pill">STABLE</span>
+                                <span class="mini-pill">RUNNING</span>
                             </div>
                         </div>
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
                             <span class="project-category">UI / Developer tools</span>
-                            <span class="project-status">UI build</span>
+                            <span class="project-status">Contributor</span>
                         </div>
                         <h2>GS Analyzer</h2>
-                        <p>A system-monitoring dashboard UI with resource summaries, process exploration, thermal sensors, and configurable themes.</p>
+                        <p>Frontend Developer contribution to Olowogoke Iseoluwa’s Flutter desktop system-monitoring dashboard with CPU/memory telemetry, process explorer, and thermal panels.</p>
                         <div class="tech-tags">
                             <span class="tech-tag">Flutter</span>
                             <span class="tech-tag">Riverpod</span>
@@ -331,12 +343,17 @@
                     <button type="button" aria-label="Close project details" class="dialog-close" id="dialogClose">×</button>
                 </div>
                 <p id="dialogDescription"></p>
+                <div class="dialog-credit" id="dialogCredit" hidden></div>
                 <div class="dialog-stack" id="dialogStack"></div>
+                <div class="dialog-video-wrap" id="dialogVideoWrap" hidden>
+                    <video class="dialog-video" id="dialogVideo" controls playsinline preload="metadata"></video>
+                </div>
                 <div class="dialog-actions">
                     <a class="button button-primary" href="https://github.com/Joyy-dev" id="dialogLink" rel="noopener noreferrer" target="_blank">Explore on GitHub <span class="arrow" aria-hidden="true">↗</span></a>
                     <a class="button button-ghost" href="localfixers.html" id="dialogCaseStudy">Read case study <span class="arrow" aria-hidden="true">→</span></a>
-                    <button type="button" class="button button-ghost" id="dialogDone">Close details</button>
+                    <a class="button button-ghost" href="#" id="dialogDemo" rel="noopener noreferrer" target="_blank">Live demo <span class="arrow" aria-hidden="true">↗</span></a>
                 </div>
+                <p class="dialog-demo-note" id="dialogDemoNote" role="status" aria-live="polite" hidden></p>
             </section>
         </div>
     </main>
@@ -421,7 +438,7 @@
                     <ul class="site-footer__list">
                         <li><a href="../contact.html" class="site-footer__link">Let's Connect</a></li>
                         <li><a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="site-footer__link">GitHub</a></li>
-                        <li><a href="mailto:joyceava874@gmail.com" class="site-footer__link">Email Joyce</a></li>
+                        <li><a href="mailto:oderindejoytemmyteeh@gmail.com" class="site-footer__link">Email Joyce</a></li>
                         <li><a href="../assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">Resume (PDF)</a></li>
                         <li><a href="../assets/files/cv.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">CV (PDF)</a></li>
                     </ul>

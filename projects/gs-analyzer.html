@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GS Analyzer case study — Flutter desktop system-monitoring dashboard UI where Joy Temitope Oderinde (joyy_dev) contributed as Frontend Developer on Olowogoke Iseoluwa's project.">
     <title>GS Analyzer Case Study · joyy_dev</title>
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/responsive.css">
@@ -70,29 +71,44 @@
                         <a href="index.html" class="case-study__back">← Back to All Projects</a>
 
                         <header class="case-study__header">
-                            <span class="case-study__badge">UI / Developer Tools</span>
+                            <span class="case-study__badge">UI / Developer Tools · Contributor</span>
                             <h1 class="case-study__title">GS Analyzer: System Monitoring Dashboard UI</h1>
                             <p class="case-study__lead">
-                                A Flutter desktop dashboard UI for system-monitoring concepts, including CPU and memory summaries, process exploration, thermal sensor panels, and configurable theme accents.
+                                A Flutter desktop system-monitoring dashboard for exploring real-time CPU load, memory allocation, network I/O, active processes, and thermal sensors. Owned by <strong>Olowogoke Iseoluwa</strong>, where I contributed as the <strong>Frontend Developer</strong>.
                             </p>
+
+                            <div class="case-study__actions">
+                                <a class="button button-primary" href="https://github.com/GS-SystemAnalyzer/core" target="_blank" rel="noopener noreferrer">
+                                    <span>Explore on GitHub</span>
+                                    <span class="arrow" aria-hidden="true">↗</span>
+                                </a>
+                                <a class="button button-ghost" href="#live-demo">
+                                    <span>Watch Live Demo</span>
+                                    <span class="arrow" aria-hidden="true">▶</span>
+                                </a>
+                            </div>
 
                             <div class="case-study__meta">
                                 <div class="case-study__meta-item">
-                                    <h4>Role</h4>
-                                    <p>Flutter &amp; UI Developer</p>
+                                    <h4>My Role</h4>
+                                    <p>Contributor · Frontend Developer</p>
+                                </div>
+                                <div class="case-study__meta-item">
+                                    <h4>Project Owner</h4>
+                                    <p>Olowogoke Iseoluwa</p>
                                 </div>
                                 <div class="case-study__meta-item">
                                     <h4>Tech Stack</h4>
                                     <p>Flutter, Dart, Riverpod, ThemeExtension</p>
                                 </div>
                                 <div class="case-study__meta-item">
-                                    <h4>Focus</h4>
-                                    <p>Dashboard Layout &amp; Custom Theming</p>
+                                    <h4>Repository</h4>
+                                    <p><a class="case-study__meta-link" href="https://github.com/GS-SystemAnalyzer/core" target="_blank" rel="noopener noreferrer">GS-SystemAnalyzer/core ↗</a></p>
                                 </div>
                             </div>
                         </header>
 
-                        <img src="../assets/images/projects/gs-analyzer.webp" alt="GS Analyzer system monitoring dashboard UI" class="case-study__hero-img">
+                        <img src="../assets/images/projects/gs-analyzer-cover.jpg" alt="GS Analyzer desktop application project showcase showing the System Overview telemetry dashboard" class="case-study__hero-img">
                     </div>
                 </div>
             </section>
@@ -106,17 +122,68 @@
             <section class="case-study-body section-band--glass">
                 <div class="wrapper">
                     <div class="case-study__inner case-study__content">
-                        <h2>Project Overview</h2>
+                        <h2>Project Overview &amp; My Contribution</h2>
                         <p>
-                            GS Analyzer is a Flutter dashboard UI build focused on presenting dense system information in a clear, readable layout. It organizes hardware summaries, process inspection views, and theme customization into a cohesive interface.
+                            <strong>GS Analyzer</strong> is a Flutter desktop system-monitoring application owned by <strong>Olowogoke Iseoluwa</strong> (<a class="case-study__inline-link" href="https://github.com/GS-SystemAnalyzer/core" target="_blank" rel="noopener noreferrer">GS-SystemAnalyzer/core</a>). I joined the project as a <strong>contributor</strong> and worked as the <strong>Frontend Developer</strong>, focusing on translating dense real-time system telemetry into a clear, responsive, and cohesive dark desktop interface.
                         </p>
 
-                        <h2>Key Features</h2>
+                        <div class="case-study__media-block" id="live-demo">
+                            <div class="case-study__media-head">
+                                <h2>Live Demo Walkthrough</h2>
+                                <span class="case-study__media-tag">Video Demo · Desktop UI</span>
+                            </div>
+                            <p>
+                                Watch a recorded walkthrough of the GS Analyzer desktop dashboard in action, showcasing navigation across telemetry modules, live resource charts, and the process explorer.
+                            </p>
+                            <figure class="case-study__figure">
+                                <video
+                                    class="case-study__video"
+                                    controls
+                                    playsinline
+                                    preload="metadata"
+                                    poster="../assets/images/projects/gs-analyzer-cover.jpg"
+                                >
+                                    <source src="../assets/videos/gs-analyzer-demo.mp4" type="video/mp4">
+                                    Your browser does not support embedded video playback. You can <a class="case-study__inline-link" href="../assets/videos/gs-analyzer-demo.mp4" download="GS-Analyzer-Demo.mp4">download the demo video</a> instead.
+                                </video>
+                                <figcaption class="case-study__caption">GS Analyzer desktop dashboard interactive UI walkthrough.</figcaption>
+                            </figure>
+                        </div>
+
+                        <h2>Interface Views &amp; Mockup</h2>
+                        <p>
+                            The desktop workspace pairs a persistent sidebar navigation rail with modular telemetry panels—making it effortless to switch from a high-level system overview to per-core CPU telemetry without losing context.
+                        </p>
+                        <figure class="case-study__figure">
+                            <img
+                                src="../assets/images/projects/gs-analyzer-mockup.jpg"
+                                alt="GS Analyzer interface views showing System Overview and CPU Telemetry desktop screens side by side"
+                                class="case-study__showcase-img"
+                                loading="lazy"
+                            >
+                            <figcaption class="case-study__caption">System Overview and CPU Telemetry module views built with Flutter, Dart, Riverpod, and ThemeExtension.</figcaption>
+                        </figure>
+
+                        <h2>Key Frontend Features</h2>
                         <ul>
-                            <li><strong>System Resource Summaries:</strong> Dedicated panels for CPU load, memory usage, and thermal sensor readouts with clean visual hierarchy.</li>
-                            <li><strong>Process Exploration UI:</strong> Structured views for browsing and inspecting active processes inside a desktop-oriented layout.</li>
-                            <li><strong>Configurable Theme Accents:</strong> Uses Riverpod for state handling and Flutter's <code>ThemeExtension</code> to support customizable accent palettes.</li>
+                            <li><strong>Real-Time System Overview:</strong> Built dedicated dashboard cards for average CPU load charts, memory allocation (active, cached, and swap), network I/O rates, and thermal sensor readouts.</li>
+                            <li><strong>Per-Core CPU Telemetry Module:</strong> Structured multi-core sparkline graphs alongside cache breakdowns (L1/L2/L3) and live/history view toggles.</li>
+                            <li><strong>Active Process Tree:</strong> Designed a structured process explorer with filtering and sorting controls so users can inspect PIDs, commands, CPU/memory percentages, and running states at a glance.</li>
+                            <li><strong>State &amp; Custom Theming:</strong> Organized frontend state with Riverpod and implemented Flutter's <code>ThemeExtension</code> to support consistent dark workspace surfaces and configurable theme accents.</li>
                         </ul>
+
+                        <div class="case-study__credit-box">
+                            <div>
+                                <h3>Credits &amp; Repository</h3>
+                                <p>
+                                    Project owned by <strong>Olowogoke Iseoluwa</strong>. Contributed as <strong>Frontend Developer</strong> by Joy Temitope Oderinde (joyy_dev).
+                                </p>
+                            </div>
+                            <a class="button button-primary" href="https://github.com/GS-SystemAnalyzer/core" target="_blank" rel="noopener noreferrer">
+                                <span>View on GitHub</span>
+                                <span class="arrow" aria-hidden="true">↗</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -203,7 +270,7 @@
                     <ul class="site-footer__list">
                         <li><a href="../contact.html" class="site-footer__link">Let's Connect</a></li>
                         <li><a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="site-footer__link">GitHub</a></li>
-                        <li><a href="mailto:joyceava874@gmail.com" class="site-footer__link">Email Joyce</a></li>
+                        <li><a href="mailto:oderindejoytemmyteeh@gmail.com" class="site-footer__link">Email Joyce</a></li>
                         <li><a href="../assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">Resume (PDF)</a></li>
                         <li><a href="../assets/files/cv.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">CV (PDF)</a></li>
                     </ul>

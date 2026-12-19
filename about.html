@@ -467,10 +467,20 @@
                             </svg>
                             <span>Download Resume</span>
                         </a>
-                        <a href="assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="button button-ghost">
+                        <button
+                            type="button"
+                            class="button button-ghost"
+                            data-pdf-preview="assets/files/resume.pdf"
+                            data-pdf-title="Resume (Designed)"
+                            data-pdf-meta="PDF · 1 Page · Visual Layout"
+                            data-pdf-download="Joy-Temitope-Oderinde-Resume.pdf"
+                        >
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
                             <span>Preview PDF</span>
-                            <span class="arrow" aria-hidden="true">↗</span>
-                        </a>
+                        </button>
                     </div>
                 </article>
 
@@ -508,10 +518,20 @@
                             </svg>
                             <span>Download CV</span>
                         </a>
-                        <a href="assets/files/cv.pdf" target="_blank" rel="noopener noreferrer" class="button button-ghost">
+                        <button
+                            type="button"
+                            class="button button-ghost"
+                            data-pdf-preview="assets/files/cv.pdf"
+                            data-pdf-title="Curriculum Vitae (ATS CV)"
+                            data-pdf-meta="PDF · 1 Page · ATS-Friendly"
+                            data-pdf-download="Joy-Temitope-Oderinde-CV.pdf"
+                        >
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
                             <span>Preview PDF</span>
-                            <span class="arrow" aria-hidden="true">↗</span>
-                        </a>
+                        </button>
                     </div>
                 </article>
             </div>
@@ -583,6 +603,47 @@
                 </div>
             </div>
         </section>
+        <!-- PDF Preview Modal Dialog -->
+        <div class="pdf-modal-backdrop" id="pdfPreviewModal" aria-hidden="true" role="presentation">
+            <section class="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle" aria-describedby="pdfModalMeta">
+                <div class="pdf-modal__header">
+                    <div class="pdf-modal__heading">
+                        <span class="pdf-modal__kicker" id="pdfModalMeta">PDF · 1 Page</span>
+                        <h3 class="pdf-modal__title" id="pdfModalTitle">Document Preview</h3>
+                    </div>
+                    <div class="pdf-modal__controls">
+                        <a href="assets/files/resume.pdf" download="Joy-Temitope-Oderinde-Resume.pdf" class="button button-primary pdf-modal__btn" id="pdfModalDownload">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            <span>Download PDF</span>
+                        </a>
+                        <a href="assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="button button-ghost pdf-modal__btn" id="pdfModalOpenTab">
+                            <span>Open tab</span>
+                            <span class="arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <button type="button" class="pdf-modal__close" id="pdfModalClose" aria-label="Close PDF preview">×</button>
+                    </div>
+                </div>
+                <div class="pdf-modal__body">
+                    <iframe
+                        class="pdf-modal__frame"
+                        id="pdfModalFrame"
+                        title="PDF document preview"
+                        src="about:blank"
+                    ></iframe>
+                </div>
+                <div class="pdf-modal__footer">
+                    <span>Having trouble viewing the embedded PDF on this device?</span>
+                    <div class="pdf-modal__footer-links">
+                        <a href="assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="inline-link" id="pdfModalFallbackOpen">Open in new tab ↗</a>
+                        <a href="assets/files/resume.pdf" download="Joy-Temitope-Oderinde-Resume.pdf" class="inline-link" id="pdfModalFallbackDownload">Download PDF</a>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">

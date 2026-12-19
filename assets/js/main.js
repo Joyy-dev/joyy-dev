@@ -211,4 +211,86 @@ document.addEventListener('DOMContentLoaded', () => {
             revealObserver.observe(el);
         });
     }
+
+    /* ==========================================================================
+       PDF Preview Modal Dialog (About Page Resume & CV)
+       ========================================================================== */
+    const pdfModal = document.getElementById('pdfPreviewModal');
+    const pdfTriggers = document.querySelectorAll('[data-pdf-preview]');
+
+    if (pdfModal && pdfTriggers.length > 0) {
+        const pdfTitle = document.getElementById('pdfModalTitle');
+        const pdfMeta = document.getElementById('pdfModalMeta');
+        const pdfFrame = document.getElementById('pdfModalFrame');
+        const pdfDownload = document.getElementById('pdfModalDownload');
+        const pdfOpenTab = document.getElementById('pdfModalOpenTab');
+        const pdfFallbackOpen = document.getElementById('pdfModalFallbackOpen');
+        const pdfFallbackDownload = document.getElementById('pdfModalFallbackDownload');
+        const pdfClose = document.getElementById('pdfModalClose');
+
+        let lastPdfTrigger = null;
+
+        const closePdfModal = () => {
+            pdfModal.classList.remove('open');
+            pdfModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+            if (pdfFrame) {
+                pdfFrame.src = 'about:blank';
+            }
+            if (lastPdfTrigger) {
+                lastPdfTrigger.focus();
+                lastPdfTrigger = null;
+            }
+        };
+
+        pdfTriggers.forEach((trigger) => {
+            trigger.addEventListener('click', () => {
+                const pdfUrl = trigger.getAttribute('data-pdf-preview');
+                if (!pdfUrl) return;
+
+                const title = trigger.getAttribute('data-pdf-title') || 'Document Preview';
+                const meta = trigger.getAttribute('data-pdf-meta') || 'PDF Preview';
+                const downloadName = trigger.getAttribute('data-pdf-download') || 'document.pdf';
+
+                lastPdfTrigger = trigger;
+                if (pdfTitle) pdfTitle.textContent = title;
+                if (pdfMeta) pdfMeta.textContent = meta;
+                if (pdfFrame) {
+                    pdfFrame.title = `${title} preview`;
+                    pdfFrame.src = `${pdfUrl}#view=FitH`;
+                }
+                if (pdfDownload) {
+                    pdfDownload.href = pdfUrl;
+                    pdfDownload.setAttribute('download', downloadName);
+                }
+                if (pdfOpenTab) {
+                    pdfOpenTab.href = pdfUrl;
+                }
+                if (pdfFallbackOpen) {
+                    pdfFallbackOpen.href = pdfUrl;
+                }
+                if (pdfFallbackDownload) {
+                    pdfFallbackDownload.href = pdfUrl;
+                    pdfFallbackDownload.setAttribute('download', downloadName);
+                }
+
+                pdfModal.classList.add('open');
+                pdfModal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+                if (pdfClose) pdfClose.focus();
+            });
+        });
+
+        pdfClose?.addEventListener('click', closePdfModal);
+
+        pdfModal.addEventListener('click', (e) => {
+            if (e.target === pdfModal) closePdfModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && pdfModal.classList.contains('open')) {
+                closePdfModal();
+            }
+        });
+    }
 });
