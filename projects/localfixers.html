@@ -8,7 +8,9 @@
     <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/projects.css">
     <script src="../assets/js/main.js" defer></script>
+    <link rel="icon" href="../favicon.png" type="image/png"/>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
+    <link rel="apple-touch-icon" href="../favicon.png"/>
 </head>
 <body>
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
@@ -16,7 +18,7 @@
     <header class="topnav" id="header">
         <div class="wrapper topnav__wrapper">
             <a href="../index.html" class="topnav__home" aria-label="joyy-dev homepage">
-                <img src="../assets/icons/joyy-dev-wordmark.svg" alt="joyy-dev logo" class="topnav__logo" width="150" height="34">
+                <img src="../assets/icons/joy-logo.png" alt="Joy logo" class="topnav__logo" width="106" height="44">
             </a>
 
             <button class="topnav__toggle" 
@@ -61,55 +63,69 @@
     </header>
 
     <main id="main">
-        <div class="wrapper">
-            <article class="case-study">
-                <a href="index.html" class="case-study__back">← Back to All Projects</a>
+        <article>
+            <section class="case-study-hero">
+                <div class="wrapper">
+                    <div class="case-study__inner">
+                        <a href="index.html" class="case-study__back">← Back to All Projects</a>
 
-                <header class="case-study__header">
-                    <span class="case-study__badge">Service Marketplace</span>
-                    <h1 class="case-study__title">LocalFixers: Connecting People with Local Professionals</h1>
-                    <p class="case-study__lead">
-                        A Flutter service-booking app concept focused on the customer flow for discovering local services and moving toward a booking.
-                    </p>
+                        <header class="case-study__header">
+                            <span class="case-study__badge">Service Marketplace</span>
+                            <h1 class="case-study__title">LocalFixers: Connecting People with Local Professionals</h1>
+                            <p class="case-study__lead">
+                                A Flutter service-booking app concept focused on the customer flow for discovering local services and moving toward a booking.
+                            </p>
 
-                    <div class="case-study__meta">
-                        <div class="case-study__meta-item">
-                            <h4>Role</h4>
-                            <p>Flutter &amp; Mobile UI Developer</p>
-                        </div>
-                        <div class="case-study__meta-item">
-                            <h4>Tech Stack</h4>
-                            <p>Flutter, Dart, Provider, Firebase</p>
-                        </div>
-                        <div class="case-study__meta-item">
-                            <h4>Focus</h4>
-                            <p>Service Discovery &amp; Booking Flow</p>
-                        </div>
+                            <div class="case-study__meta">
+                                <div class="case-study__meta-item">
+                                    <h4>Role</h4>
+                                    <p>Flutter &amp; Mobile UI Developer</p>
+                                </div>
+                                <div class="case-study__meta-item">
+                                    <h4>Tech Stack</h4>
+                                    <p>Flutter, Dart, Provider, Firebase</p>
+                                </div>
+                                <div class="case-study__meta-item">
+                                    <h4>Focus</h4>
+                                    <p>Service Discovery &amp; Booking Flow</p>
+                                </div>
+                            </div>
+                        </header>
+
+                        <img src="../assets/images/projects/localfixers.webp" alt="LocalFixers interface screens" class="case-study__hero-img">
                     </div>
-                </header>
-
-                <img src="../assets/images/projects/localfixers.webp" alt="LocalFixers interface screens" class="case-study__hero-img">
-
-                <div class="case-study__content">
-                    <h2>Project Overview</h2>
-                    <p>
-                        LocalFixers explores a straightforward mobile booking experience for finding local service professionals. The project focuses on clear screen hierarchy, accessible navigation, and guiding users from browsing categories to requesting a service.
-                    </p>
-
-                    <h2>Key Features &amp; Focus</h2>
-                    <ul>
-                        <li><strong>Service Discovery UI:</strong> Clean category browsing and provider listings structured for quick scanning on mobile screens.</li>
-                        <li><strong>Customer Booking Flow:</strong> Step-by-step screens designed to keep service selection and booking requests simple and predictable.</li>
-                        <li><strong>Connected App State:</strong> Built with Provider for state management and Firebase for backend data and authentication support.</li>
-                    </ul>
-
-                    <h2>Technical Highlights</h2>
-                    <p>
-                        Organized with reusable Flutter widgets and Provider state handling to keep screens readable, responsive, and easy to extend as additional service flows are added.
-                    </p>
                 </div>
-            </article>
-        </div>
+            </section>
+
+            <div class="section-divider" aria-hidden="true">
+                <span class="section-divider__line"></span>
+                <span class="section-divider__gem">✦</span>
+                <span class="section-divider__line"></span>
+            </div>
+
+            <section class="case-study-body section-band--glass">
+                <div class="wrapper">
+                    <div class="case-study__inner case-study__content">
+                        <h2>Project Overview</h2>
+                        <p>
+                            LocalFixers explores a straightforward mobile booking experience for finding local service professionals. The project focuses on clear screen hierarchy, accessible navigation, and guiding users from browsing categories to requesting a service.
+                        </p>
+
+                        <h2>Key Features &amp; Focus</h2>
+                        <ul>
+                            <li><strong>Service Discovery UI:</strong> Clean category browsing and provider listings structured for quick scanning on mobile screens.</li>
+                            <li><strong>Customer Booking Flow:</strong> Step-by-step screens designed to keep service selection and booking requests simple and predictable.</li>
+                            <li><strong>Connected App State:</strong> Built with Provider for state management and Firebase for backend data and authentication support.</li>
+                        </ul>
+
+                        <h2>Technical Highlights</h2>
+                        <p>
+                            Organized with reusable Flutter widgets and Provider state handling to keep screens readable, responsive, and easy to extend as additional service flows are added.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </article>
     </main>
 
     <footer class="site-footer">
@@ -119,11 +135,7 @@
                 <div class="site-footer__brand">
                     <a href="../index.html" class="site-footer__logo-lockup" aria-label="joyy_dev homepage">
                         <span class="site-footer__symbol" aria-hidden="true">
-                            <svg width="22" height="22" viewBox="0 0 64 64" fill="none">
-                                <path d="M25 18 L13 32 L25 46" stroke="#F4F2EC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M39 18 L51 32 L39 46" stroke="#F4F2EC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                <rect x="29" y="28.5" width="6" height="7" rx="1.8" fill="#E4C17B"/>
-                            </svg>
+                            <img src="../assets/icons/joy-favicon.png" alt="" class="site-footer__symbol-img" width="28" height="28">
                         </span>
                         <span class="site-footer__brand-text">
                             <span class="site-footer__brand-name">joyy<span class="site-footer__brand-underscore">_</span>dev</span>
@@ -142,7 +154,7 @@
                             </svg>
                             <span>Start a project</span>
                         </a>
-                        <a href="../assets/files/resume.pdf" download class="site-footer__pill">
+                        <a href="../assets/files/resume.pdf" download="Joy-Temitope-Oderinde-Resume.pdf" class="site-footer__pill">
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -198,6 +210,7 @@
                         <li><a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="site-footer__link">GitHub</a></li>
                         <li><a href="mailto:joyceava874@gmail.com" class="site-footer__link">Email Joyce</a></li>
                         <li><a href="../assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">Resume (PDF)</a></li>
+                        <li><a href="../assets/files/cv.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">CV (PDF)</a></li>
                     </ul>
                 </div>
             </div>

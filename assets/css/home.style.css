@@ -1011,46 +1011,8 @@
 
 
 /* ==========================================================================
-   Section Dividers & Band Differentiation
-   ========================================================================== */
-.section-divider {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.9rem;
-  width: min(calc(100% - 2rem), calc(1200 / 16 * 1rem));
-  margin-inline: auto;
-  height: 1px;
-  z-index: 2;
-}
-
-.section-divider__line {
-  flex: 1;
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(214, 184, 168, 0.2) 30%,
-    rgba(228, 193, 123, 0.42) 50%,
-    rgba(214, 184, 168, 0.2) 70%,
-    transparent 100%
-  );
-}
-
-.section-divider__gem {
-  font-size: 0.72rem;
-  line-height: 1;
-  color: var(--c-accent);
-  text-shadow: 0 0 12px rgba(228, 193, 123, 0.65);
-  background: #240803;
-  padding: 0.25rem 0.5rem;
-  border-radius: 9999px;
-  border: 1px solid rgba(228, 193, 123, 0.28);
-}
-
-/* ==========================================================================
    Services Section (Homepage) — Smoked Mahogany Glass Band
+   (Shared .section-divider & .section-band--* styles live in style.css)
    ========================================================================== */
 .services {
   position: relative;

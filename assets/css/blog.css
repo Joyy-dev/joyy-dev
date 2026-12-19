@@ -8,7 +8,7 @@
 
 /* Page Hero */
 .page-hero {
-  padding: 4.75rem 0 1.5rem;
+  padding: clamp(3.5rem, 6vw, 4.75rem) 0 clamp(2.75rem, 4.5vw, 3.75rem);
 }
 
 .eyebrow {
@@ -103,7 +103,7 @@
 
 /* Blog Section, Toolbar & Filters */
 .blog-section {
-  padding: 1.5rem 0 4.5rem;
+  padding: clamp(3.5rem, 6.5vw, 5.5rem) 0;
 }
 
 .blog-toolbar {
@@ -113,7 +113,7 @@
   gap: 1rem;
   flex-wrap: wrap;
   padding: 1.05rem;
-  margin: 0.75rem 0 1.85rem;
+  margin: 0 0 1.85rem;
   border: 1px solid rgba(214, 184, 168, 0.18);
   border-radius: 16px;
   background: rgba(46, 15, 9, 0.58);
@@ -405,7 +405,7 @@
 
 /* CTA Band */
 .cta-section {
-  padding: 0 0 5.5rem;
+  padding: clamp(3.5rem, 6vw, 5.5rem) 0 clamp(4rem, 7vw, 6rem);
 }
 
 .cta-band {
@@ -442,7 +442,7 @@
 
 @media (max-width: 720px) {
   .page-hero {
-    padding: 3rem 0 1.25rem;
+    padding: 3rem 0 2.25rem;
   }
 
   .page-hero h1 {
@@ -450,7 +450,7 @@
   }
 
   .blog-section {
-    padding: 1rem 0 3.25rem;
+    padding: 2.75rem 0 3.25rem;
   }
 
   .blog-toolbar {
@@ -468,7 +468,7 @@
   }
 
   .cta-section {
-    padding-bottom: 4rem;
+    padding: 2.75rem 0 4rem;
   }
 
   .cta-band {
@@ -488,9 +488,21 @@
 }
 
 /* Single Blog Article */
+.article-hero {
+  padding-block: clamp(2.75rem, 5vw, 3.75rem) clamp(2.5rem, 4.5vw, 3.75rem);
+}
+
+.article-body {
+  padding-block: clamp(3rem, 5.5vw, 4.75rem) clamp(4rem, 7vw, 6rem);
+}
+
+.article__inner,
 .article-container {
   max-width: 820px;
   margin-inline: auto;
+}
+
+.article-container {
   padding-block: 3rem 6rem;
 }
 
@@ -511,6 +523,10 @@
 
 .article-header {
   margin-block-end: 2.5rem;
+}
+
+.article-hero .article-header {
+  margin-block-end: 0;
 }
 
 .article-category {
@@ -569,6 +585,10 @@
   margin-block-end: 2.5rem;
 }
 
+.article-hero .article-hero-img {
+  margin-block-end: 0;
+}
+
 .article-content {
   font-size: 1.1rem;
   line-height: 1.85;
@@ -579,6 +599,10 @@
   font-size: 1.85rem;
   margin-block: 3rem 1rem;
   color: var(--c-text);
+}
+
+.article-content > h2:first-child {
+  margin-block-start: 0;
 }
 
 .article-content h3 {

@@ -8,7 +8,7 @@
 
 /* Page Hero */
 .page-hero {
-  padding: 4.75rem 0 2.15rem;
+  padding: clamp(3.5rem, 6vw, 4.75rem) 0 clamp(2.75rem, 4.5vw, 3.75rem);
 }
 
 .eyebrow {
@@ -122,8 +122,7 @@
 
 /* Projects Section & Filters */
 .projects-section {
-  padding-top: 2rem;
-  padding-bottom: 3.5rem;
+  padding-block: clamp(3.5rem, 6.5vw, 5.5rem);
 }
 
 .filters {
@@ -597,7 +596,7 @@
 
 /* CTA Band */
 .cta-section {
-  padding: 0 0 5.5rem;
+  padding: clamp(3.5rem, 6vw, 5.5rem) 0 clamp(4rem, 7vw, 6rem);
 }
 
 .cta-band {
@@ -739,7 +738,7 @@
 
 @media (max-width: 720px) {
   .page-hero {
-    padding: 3rem 0 1.5rem;
+    padding: 3rem 0 2.25rem;
   }
 
   .page-hero h1 {
@@ -747,7 +746,7 @@
   }
 
   .projects-section {
-    padding-top: 1.5rem;
+    padding-block: 2.75rem 3.25rem;
   }
 
   .filters {
@@ -766,7 +765,7 @@
   }
 
   .cta-section {
-    padding-bottom: 4rem;
+    padding: 2.75rem 0 4rem;
   }
 
   .cta-band {
@@ -789,9 +788,21 @@
 /* ==========================================================================
    Detail Case Study Layout (localfixers.html, workout-tracker.html, etc.)
    ========================================================================== */
+.case-study-hero {
+  padding-block: clamp(2.75rem, 5vw, 3.75rem) clamp(2.5rem, 4.5vw, 3.75rem);
+}
+
+.case-study-body {
+  padding-block: clamp(3rem, 5.5vw, 4.75rem) clamp(4rem, 7vw, 6rem);
+}
+
+.case-study__inner,
 .case-study {
   max-width: 860px;
   margin-inline: auto;
+}
+
+.case-study {
   padding-block: 3rem 6rem;
 }
 
@@ -869,7 +880,7 @@
   width: 100%;
   border-radius: 16px;
   border: 1px solid rgba(214, 184, 168, 0.22);
-  margin-block: 2rem;
+  margin-block: 2rem 0;
 }
 
 .case-study__content {
@@ -882,6 +893,10 @@
   font-size: 1.75rem;
   margin-block: 2.5rem 1rem;
   color: var(--c-text);
+}
+
+.case-study__content > h2:first-child {
+  margin-block-start: 0;
 }
 
 .case-study__content h3 {

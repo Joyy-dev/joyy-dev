@@ -220,15 +220,17 @@
     transition: opacity 0.2s ease, transform 0.2s ease;
   }
 
-  .topnav__home:hover {
-    opacity: 0.9;
+  .topnav__home:hover,
+  .topnav__home:focus-visible {
+    opacity: 0.92;
     transform: translateY(-1px);
   }
 
   .topnav__logo {
-    width: clamp(105px, 15vw, 145px);
-    height: auto;
+    height: clamp(32px, 4vw, 40px);
+    width: auto;
     display: block;
+    object-fit: contain;
   }
 
   /* Mobile Hamburger / Toggle Button */
@@ -565,6 +567,79 @@
   }
 
   /* ==========================================================================
+     Shared Section Dividers & Band Differentiation
+     (Consistent with Homepage section demarcation across all pages)
+     ========================================================================== */
+  .section-divider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9rem;
+    width: min(calc(100% - 2rem), calc(1200 / 16 * 1rem));
+    margin-inline: auto;
+    height: 1px;
+    z-index: 2;
+  }
+
+  .section-divider__line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(214, 184, 168, 0.2) 30%,
+      rgba(228, 193, 123, 0.42) 50%,
+      rgba(214, 184, 168, 0.2) 70%,
+      transparent 100%
+    );
+  }
+
+  .section-divider__gem {
+    font-size: 0.72rem;
+    line-height: 1;
+    color: var(--c-accent);
+    text-shadow: 0 0 12px rgba(228, 193, 123, 0.65);
+    background: #240803;
+    padding: 0.25rem 0.5rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(228, 193, 123, 0.28);
+  }
+
+  /* Smoked Mahogany Glass Band (mirrors Homepage Services band) */
+  .section-band--glass {
+    position: relative;
+    overflow-x: clip;
+    background:
+      radial-gradient(ellipse 55% 65% at 88% 12%, rgba(228, 193, 123, 0.09) 0%, transparent 65%),
+      linear-gradient(180deg, rgba(24, 6, 2, 0.56) 0%, rgba(36, 10, 4, 0.68) 50%, rgba(22, 5, 2, 0.58) 100%);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  /* Open Silk Showcase Band (mirrors Homepage Selected Work band) */
+  .section-band--silk {
+    position: relative;
+    overflow-x: clip;
+    background:
+      radial-gradient(ellipse 52% 55% at 10% 35%, rgba(212, 169, 154, 0.08) 0%, transparent 65%),
+      linear-gradient(180deg, rgba(16, 3, 1, 0.14) 0%, transparent 35%, transparent 65%, rgba(16, 3, 1, 0.18) 100%);
+  }
+
+  /* Editorial Dot-Grid Band (mirrors Homepage From the Blog band) */
+  .section-band--dots {
+    position: relative;
+    overflow-x: clip;
+    background:
+      radial-gradient(rgba(228, 193, 123, 0.09) 1px, transparent 1px),
+      radial-gradient(ellipse 50% 60% at 86% 82%, rgba(228, 193, 123, 0.08) 0%, transparent 65%),
+      linear-gradient(180deg, rgba(22, 5, 2, 0.62) 0%, rgba(32, 9, 4, 0.72) 50%, rgba(20, 4, 1, 0.64) 100%);
+    background-size: 28px 28px, 100% 100%, 100% 100%;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  /* ==========================================================================
      Site Footer Component
      ========================================================================== */
   .site-footer {
@@ -607,16 +682,24 @@
   }
 
   .site-footer__symbol {
-    width: 40px;
-    height: 40px;
+    width: 42px;
+    height: 42px;
     border-radius: 11px;
-    background: linear-gradient(145deg, rgba(228, 193, 123, 0.18) 0%, rgba(46, 15, 9, 0.92) 100%);
-    border: 1px solid rgba(228, 193, 123, 0.36);
-    box-shadow: 0 6px 18px rgba(14, 3, 1, 0.5), inset 0 1px 1px rgba(244, 242, 236, 0.12);
+    background: linear-gradient(145deg, #FAF6F0 0%, #EDE3D5 100%);
+    border: 1px solid rgba(228, 193, 123, 0.55);
+    box-shadow: 0 6px 18px rgba(14, 3, 1, 0.52), inset 0 1px 1px rgba(255, 255, 255, 0.65);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
+    padding: 5px;
+  }
+
+  .site-footer__symbol-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
   }
 
   .site-footer__brand-text {
