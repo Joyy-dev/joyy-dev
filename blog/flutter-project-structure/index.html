@@ -3,17 +3,187 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to Structure a Scalable Flutter Project in 2026 · joyy_dev</title>
+    <title>Scalable Flutter Project Structure: Clean Architecture Guide · joyy_dev</title>
+    <meta name="description" content="Learn how to structure a Flutter project for scalability using clean architecture, feature-first folders, dependency injection, and practical Dart examples.">
+    <meta name="author" content="Joy (@joyy-dev)">
+    <meta name="keywords" content="Flutter project structure, Flutter Clean Architecture, feature-first Flutter, Dart, State Management, Mobile App Development">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://joyy-dev.pages.dev/blog/flutter-project-structure/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="joyy_dev">
+    <meta property="og:title" content="Scalable Flutter Project Structure: Clean Architecture Guide">
+    <meta property="og:description" content="Learn how to structure a Flutter project for scalability using clean architecture, feature-first folders, dependency injection, and practical Dart examples.">
+    <meta property="og:url" content="https://joyy-dev.pages.dev/blog/flutter-project-structure/">
+    <meta property="og:image" content="https://joyy-dev.pages.dev/assets/images/blog/flutter-project-structure-clean-architecture.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="536">
+    <meta property="og:image:alt" content="Scalable Flutter project structure showing presentation, domain, and data architecture layers">
+    <meta property="article:published_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-20">
+    <meta property="article:author" content="Joy (@joyy-dev)">
+    <meta property="article:section" content="Flutter Development">
+    <meta property="article:tag" content="Flutter">
+    <meta property="article:tag" content="Dart">
+    <meta property="article:tag" content="Clean Architecture">
+    <meta property="article:tag" content="State Management">
+    <meta property="article:tag" content="Mobile App Development">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Scalable Flutter Project Structure: Clean Architecture Guide">
+    <meta name="twitter:description" content="Learn how to structure a Flutter project for scalability using clean architecture, feature-first folders, dependency injection, and practical Dart examples.">
+    <meta name="twitter:image" content="https://joyy-dev.pages.dev/assets/images/blog/flutter-project-structure-clean-architecture.jpg">
+    <meta name="twitter:image:alt" content="Scalable Flutter project structure showing presentation, domain, and data architecture layers">
+
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/responsive.css">
     <link rel="stylesheet" href="../../assets/css/blog.css">
     <script src="../../assets/js/main.js" defer></script>
     <script src="../../assets/js/blog.js" defer></script>
-    <link rel="icon" href="../../favicon.png" type="image/png"/>
-    <link rel="icon" href="../../favicon.svg" type="image/svg+xml"/>
-    <link rel="apple-touch-icon" href="../../favicon.png"/>
+    <link rel="icon" href="../../favicon.png" type="image/png">
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../favicon.png">
+
+    <!-- Structured Data (BlogPosting, BreadcrumbList, FAQPage) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "How to Structure a Flutter Project for Scalability: A Practical Guide to Clean Architecture",
+          "alternativeHeadline": "Scalable Flutter Project Structure: Clean Architecture Guide",
+          "description": "Learn how to structure a Flutter project for scalability using clean architecture, feature-first folders, dependency injection, and practical Dart examples.",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://joyy-dev.pages.dev/assets/images/blog/flutter-project-structure-clean-architecture.jpg",
+            "width": 1024,
+            "height": 536
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Joy (@joyy-dev)",
+            "url": "https://joyy-dev.pages.dev/about.html"
+          },
+          "publisher": {
+            "@type": "Person",
+            "name": "joyy_dev",
+            "url": "https://joyy-dev.pages.dev/"
+          },
+          "datePublished": "2026-12-20",
+          "dateModified": "2026-12-20",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://joyy-dev.pages.dev/blog/flutter-project-structure/"
+          },
+          "articleSection": "Flutter Development",
+          "keywords": [
+            "Flutter project structure",
+            "Flutter",
+            "Dart",
+            "Clean Architecture",
+            "State Management",
+            "Mobile App Development"
+          ],
+          "inLanguage": "en",
+          "wordCount": 3277,
+          "timeRequired": "PT15M"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://joyy-dev.pages.dev/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://joyy-dev.pages.dev/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "How to Structure a Flutter Project for Scalability",
+              "item": "https://joyy-dev.pages.dev/blog/flutter-project-structure/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the best folder structure for a large Flutter project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A feature-first folder structure is a strong option for large apps. Group code by features such as authentication, catalog, cart, and profile, then separate presentation, data, and domain responsibilities inside each feature where needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Clean Architecture necessary for every Flutter application?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. A small prototype may only require a presentation layer and a data layer. A separate domain layer becomes useful when business rules are complex, reused across features, or need focused tests."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between MVVM and Clean Architecture in Flutter?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "MVVM describes how views and view models relate to application data. Clean Architecture focuses on architectural boundaries and dependency direction. You can use MVVM in the presentation layer of a Clean Architecture project."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should Flutter models and entities be separate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Separate them when the API or database format differs from the domain concept, or when changes to the external format should not propagate across the app. In small applications with simple, stable data, a separate DTO for every entity may add unnecessary work."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I use Riverpod or Bloc with Clean Architecture?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Both can manage the presentation layer's state while repositories and use cases remain independent. Choose the tool that suits your project rather than making it the foundation of your domain logic."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Clean Architecture make Flutter apps faster?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not directly. It is intended to improve maintainability, testability, and flexibility. Rendering, memory, networking, and startup performance require profiling and targeted improvements."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I structure a Flutter app that uses Firebase?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Keep Firebase implementation details in the data layer. A repository can expose domain-friendly authentication or Firestore data without forcing presentation code to depend directly on Firebase's response types."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
+    <div class="article-progress" aria-hidden="true">
+        <div class="article-progress__bar"></div>
+    </div>
+
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
 
     <header class="topnav" id="header">
@@ -22,10 +192,10 @@
                 <img src="../../assets/icons/joy-logo.png" alt="Joy logo" class="topnav__logo" width="106" height="44">
             </a>
 
-            <button class="topnav__toggle" 
-                    type="button" 
-                    aria-label="Open navigation menu" 
-                    aria-expanded="false" 
+            <button class="topnav__toggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
                     aria-controls="primary-nav">
                 <span class="topnav__hamburger" aria-hidden="true">
                     <span class="topnav__hamburger-line"></span>
@@ -71,21 +241,38 @@
                         <a href="../index.html" class="article-back">← Back to Blog</a>
 
                         <header class="article-header">
-                            <span class="article-category">Architecture</span>
-                            <h1 class="article-title">How to Structure a Scalable Flutter Project in 2026</h1>
-                            
+                            <span class="article-category">Flutter Development</span>
+                            <h1 class="article-title">How to Structure a Flutter Project for Scalability: A Practical Guide to Clean Architecture</h1>
+                            <p class="article-lead">
+                                Build Flutter apps that are easier to extend, test, and maintain with feature-first folders, clear architectural boundaries, and a practical walkthrough of a product catalog feature.
+                            </p>
+
                             <div class="article-meta">
                                 <span class="article-author">
-                                    <img src="../../assets/images/profile/joy-portrait.jpg" alt="Joyce (joyy_dev)" class="article-author__avatar" width="34" height="34">
-                                    <span>By Joyce (joyy_dev)</span>
+                                    <img src="../../assets/images/profile/joy-portrait.jpg" alt="Joy (@joyy-dev)" class="article-author__avatar" width="34" height="34">
+                                    <span>By Joy <span class="article-author__handle">@joyy-dev</span></span>
                                 </span>
-                                <span>•</span>
-                                <span>Published November 2026</span>
-                                <span>•</span>
-                                <span>8 min read</span>
+                                <span aria-hidden="true">•</span>
+                                <time datetime="2026-12-20">Published December 20, 2026</time>
+                                <span aria-hidden="true">•</span>
+                                <span>15 min read</span>
                             </div>
 
-                            <img src="../../assets/images/blog/flutter-project-structure.webp" alt="Flutter project structure illustration" class="article-hero-img">
+                            <img src="../../assets/images/blog/flutter-project-structure-clean-architecture.jpg"
+                                 alt="Scalable Flutter project structure showing presentation, domain, and data architecture layers"
+                                 class="article-hero-img"
+                                 width="1024"
+                                 height="536"
+                                 fetchpriority="high"
+                                 decoding="async">
+
+                            <div class="article-tags" aria-label="Article topics">
+                                <span class="article-tag">Flutter</span>
+                                <span class="article-tag">Dart</span>
+                                <span class="article-tag">Clean Architecture</span>
+                                <span class="article-tag">State Management</span>
+                                <span class="article-tag">Mobile App Development</span>
+                            </div>
                         </header>
                     </div>
                 </div>
@@ -99,52 +286,1040 @@
 
             <section class="article-body section-band--dots">
                 <div class="wrapper">
-                    <div class="article__inner article-content">
+                    <div class="article-layout">
+                        <div class="article-content article-layout__main">
+                            <p>
+                                Building a Flutter app with a handful of screens is relatively straightforward. Maintaining that same app after adding authentication, API integrations, notifications, offline data, and several developers is a different challenge.
+                            </p>
+                            <p>
+                                A poorly organized <strong>Flutter project structure</strong> makes simple changes expensive. Widgets begin to contain network requests, business rules appear in multiple screens, and a small update to an API response can break unrelated features. As the codebase grows, it becomes increasingly difficult to understand where a change belongs.
+                            </p>
+                            <p>
+                                The solution is not to create more folders for the sake of organization. It is to define clear responsibilities and dependencies.
+                            </p>
+                            <p>
+                                In this guide, you will learn how to structure a Flutter project for scalability using a feature-first folder structure, practical Clean Architecture principles, dependency injection, state management, and automated testing. We will build a product catalog example to demonstrate how the pieces work together.
+                            </p>
+
+                            <h2 id="best-structure">What is the best Flutter project structure for scalability?</h2>
+                        <div class="article-callout">
+                            <p>
+                                <strong>Quick answer:</strong> For a medium or large Flutter application, start with a <strong>feature-first structure</strong> that separates <code>presentation</code>, <code>domain</code>, and <code>data</code> responsibilities. Keep shared infrastructure outside features, and ensure business rules do not depend directly on Flutter widgets, Firebase, databases, or third-party APIs.
+                            </p>
+                        </div>
                         <p>
-                            One of the first challenges developers face when transitioning from toy projects to production-grade Flutter apps is file organization. In the early days of a project, dumping screens into a <code>screens/</code> folder and widgets into <code>widgets/</code> feels productive. But once your app hits 20+ screens, that naive structure turns into a maze.
+                            For a small app, start with a simpler presentation and data split. Introduce a separate domain layer only when business rules become complex or need to be reused.
+                        </p>
+                        <p>
+                            The <a href="https://docs.flutter.dev/app-architecture/guide" target="_blank" rel="noopener noreferrer">official Flutter architecture guide</a> likewise emphasizes separating UI from data responsibilities and treats a separate domain layer as optional. This article uses a stricter, dependency-inverted Clean Architecture variant for features that justify it.
+                        </p>
+                        <p>
+                            Scalable architecture is about how easily the application can evolve. It does not automatically improve rendering performance, reduce network latency, or increase backend capacity; those require their own measurement and optimization.
                         </p>
 
-                        <h2>The Flaw of "Layer-First" Architecture</h2>
+                        <h2 id="why-it-matters">Why does Flutter project structure matter?</h2>
                         <p>
-                            In a strict layer-first setup, your root <code>lib/</code> contains:
+                            A good architecture helps developers locate code, understand its purpose, and make changes without creating unnecessary side effects.
                         </p>
-                        <pre><code>lib/
+                        <p>
+                            Consider an online marketplace. At launch, it may contain a login screen and a product list. Later, it needs a shopping cart, search, payments, saved items, notifications, and product recommendations.
+                        </p>
+                        <p>
+                            If every screen handles its own API calls and data transformations, similar operations will be implemented differently across the app. Replacing the backend, for example, could require changes to many widgets.
+                        </p>
+                        <p>
+                            With clear boundaries, the presentation code works with the application's own product objects. A repository handles where those objects come from. When the backend changes, much of the presentation and business logic can stay the same.
+                        </p>
+                        <p>The benefits include:</p>
+                        <ul>
+                            <li><strong>Easier maintenance</strong> because responsibilities are predictable.</li>
+                            <li><strong>Better testability</strong> because business logic can be exercised without rendering screens or calling real APIs.</li>
+                            <li><strong>More independent feature development</strong>, with fewer unnecessary dependencies between teams.</li>
+                            <li><strong>Reusable business rules</strong> that do not have to be copied into each interface.</li>
+                            <li><strong>Safer changes</strong> to third-party integrations, databases, and API contracts.</li>
+                        </ul>
+                        <p>
+                            These benefits come from the boundaries between components, not merely the names of their folders.
+                        </p>
+
+                        <h2 id="feature-vs-layer">Feature-first vs. layer-first Flutter folder structure</h2>
+                        <p>There are two common ways to organize a Flutter codebase.</p>
+
+                        <h3>Layer-first structure</h3>
+                        <p>A layer-first project groups files primarily by their technical role:</p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/ (layer-first)</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Tree</span>
+                                </span>
+                            </div>
+<pre><code>lib/
 ├── models/
-├── views/
+├── repositories/
+├── services/
+├── screens/
 ├── controllers/
-└── services/</code></pre>
+└── widgets/</code></pre>
+                        </div>
                         <p>
-                            When working on the "Profile" feature, you are constantly hopping between four distant folders. Related code is scattered, and deleting or refactoring a single feature requires hunting down files across the entire codebase.
+                            This approach is easy to understand for small projects. However, adding a feature such as authentication requires navigating several top-level directories. As the number of features increases, each directory becomes more crowded.
                         </p>
 
-                        <h2>The Solution: Feature-First Architecture</h2>
-                        <p>
-                            In a feature-first approach, each business feature owns its presentation, state logic, and domain entities:
-                        </p>
-                        <pre><code>lib/
+                        <h3>Feature-first structure</h3>
+                        <p>A feature-first project groups related files by capability:</p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/ (feature-first)</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Tree</span>
+                                </span>
+                            </div>
+<pre><code>lib/
+├── app/
 ├── core/
-│   ├── theme/
+├── features/
+│   ├── auth/
+│   ├── catalog/
+│   ├── cart/
+│   └── profile/
+└── main.dart</code></pre>
+                        </div>
+                        <p>
+                            Each feature can own the UI, business behavior, and data access it needs. When developers work on the catalog, most relevant code lives in one place.
+                        </p>
+
+                        <div class="article-table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Consideration</th>
+                                        <th scope="col">Layer-first</th>
+                                        <th scope="col">Feature-first</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Initial setup</td>
+                                        <td>Simpler</td>
+                                        <td>Requires defining feature boundaries</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Small applications</td>
+                                        <td>Often sufficient</td>
+                                        <td>Also suitable with a lightweight structure</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Finding all code for a feature</td>
+                                        <td>Spread across technical folders</td>
+                                        <td>Usually contained in one feature folder</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Independent feature changes</td>
+                                        <td>Harder as the project grows</td>
+                                        <td>Easier when boundaries are enforced</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Large teams</td>
+                                        <td>Requires more coordination as folders grow</td>
+                                        <td>Supports clearer feature ownership</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>
+                            Feature-first organization is my recommended default for a growing Flutter app. Keep the internal layering proportional to each feature's actual complexity.
+                        </p>
+
+                        <h2 id="clean-architecture">Understanding Clean Architecture in Flutter</h2>
+                        <p>
+                            Clean Architecture is an approach to organizing a codebase around responsibilities and the direction of dependencies. Its central idea is that important application rules should not be dependent on replaceable technical details.
+                        </p>
+                        <p>
+                            In a Flutter project, those details may include the widget framework, HTTP libraries, Firebase SDKs, and local storage packages.
+                        </p>
+                        <p>A practical three-layer version contains:</p>
+
+                        <h3>1. Presentation layer</h3>
+                        <p>
+                            This layer displays information and responds to user interactions. It includes pages, reusable feature widgets, and view models or state controllers.
+                        </p>
+                        <p>
+                            A product screen can show a loading indicator and call a view model when a user requests a refresh. It should not know how to parse a server's JSON or decide which products are available for sale.
+                        </p>
+
+                        <h3>2. Domain layer</h3>
+                        <p>
+                            This layer contains business concepts and rules that belong to the feature. Typical components include entities, repository interfaces, and use cases.
+                        </p>
+                        <p>
+                            In a strict Clean Architecture implementation, this layer is pure Dart. It does not import Flutter, HTTP, Firebase, or concrete repository implementations.
+                        </p>
+                        <p>
+                            For example, a <code>Product</code> entity describes a product in the application, while a <code>GetAvailableProducts</code> use case defines which products should be displayed.
+                        </p>
+                        <p>
+                            Not every feature needs a use case. A use case that only calls a repository and adds no meaningful behavior can be unnecessary indirection.
+                        </p>
+
+                        <h3>3. Data layer</h3>
+                        <p>
+                            This layer handles how application data is obtained, stored, and converted. Its components may include API services, local data sources, data transfer objects (DTOs), and repository implementations.
+                        </p>
+                        <p>
+                            The data layer adapts external formats into meaningful domain objects. A repository might retrieve products from a REST API today and a local database tomorrow, without forcing a change to the screen.
+                        </p>
+
+                        <h3>The dependency rule</h3>
+                        <p>Compile-time dependencies point toward stable application rules:</p>
+<pre class="article-diagram" data-no-copy aria-label="Clean Architecture dependency direction diagram showing Presentation and Data depending inward on Domain"><code>Presentation ──────────► Domain ◄────────── Data
+  ViewModel              Entity              API service
+  View                   Use case            DTO
+                         Repository          Repository implementation
+                         interface</code></pre>
+                        <p>
+                            The repository interface is defined in the domain. The data layer implements that interface, while the presentation layer invokes the use case or repository abstraction.
+                        </p>
+                        <p>
+                            At runtime, a screen action can still travel through the view model, use case, repository implementation, and API service. Runtime calls and source-code dependencies are not the same thing.
+                        </p>
+                        <p>
+                            Dependency injection connects the concrete pieces at the application's composition root.
+                        </p>
+
+                        <h2 id="folder-structure">A scalable Flutter folder structure example</h2>
+                        <p>Here is one practical structure for an application with authentication, products, and a cart:</p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">Project layout</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Tree</span>
+                                </span>
+                            </div>
+<pre><code>lib/
+├── main.dart
+├── app/
+│   ├── app.dart
+│   ├── routing/
+│   │   └── app_router.dart
+│   └── theme/
+│       └── app_theme.dart
+├── core/
 │   ├── network/
-│   └── utils/
+│   ├── errors/
+│   └── ui/
+│       └── widgets/
 ├── features/
 │   ├── auth/
 │   │   ├── data/
 │   │   ├── domain/
 │   │   └── presentation/
-│   ├── booking/
+│   ├── catalog/
+│   │   ├── data/
+│   │   │   ├── services/
+│   │   │   │   └── product_api_service.dart
+│   │   │   ├── models/
+│   │   │   │   └── product_dto.dart
+│   │   │   └── repositories/
+│   │   │       └── product_repository_impl.dart
+│   │   ├── domain/
+│   │   │   ├── entities/
+│   │   │   │   └── product.dart
+│   │   │   ├── repositories/
+│   │   │   │   └── product_repository.dart
+│   │   │   └── usecases/
+│   │   │       └── get_available_products.dart
+│   │   └── presentation/
+│   │       ├── pages/
+│   │       │   └── products_page.dart
+│   │       ├── viewmodels/
+│   │       │   └── product_view_model.dart
+│   │       └── widgets/
+│   ├── cart/
 │   └── profile/
-└── app.dart</code></pre>
+└── shared/
+    └── extensions/
 
-                        <div class="article-callout">
-                            <p><strong>Golden Rule:</strong> If a widget or utility is only used by one feature, it stays inside that feature's directory. Only elevate to <code>core/</code> or <code>shared/</code> when two distinct features depend on it.</p>
+test/
+└── features/
+    └── catalog/
+        ├── domain/
+        ├── data/
+        └── presentation/
+
+integration_test/</code></pre>
+                        </div>
+                        <p>
+                            Create directories when they have a purpose rather than generating every possible folder on day one. The catalog uses a domain layer because it applies a rule for product availability; a simple static settings page may not need one.
+                        </p>
+                        <p>
+                            Keep application-wide routing, app initialization, and theming in <code>app/</code>. Place genuinely reusable low-level infrastructure in <code>core/</code>, not feature-specific classes that happen to be used more than once. If both <code>core/</code> and <code>shared/</code> exist, document their distinction, or combine them if a second directory adds no value.
+                        </p>
+
+                        <h2 id="practical-example">How to implement Clean Architecture in Flutter: a practical example</h2>
+                        <p>
+                            Imagine an e-commerce app that needs to fetch and show available products. The backend provides a JSON array where each item contains an <code>id</code>, <code>name</code>, and <code>in_stock</code> boolean.
+                        </p>
+                        <p>
+                            We will use Flutter's built-in <code>ChangeNotifier</code> for UI state and the <code>http</code> package for requests. The same architecture can work with Riverpod, Provider, or Bloc.
+                        </p>
+                        <p>Install the HTTP dependency:</p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">Terminal</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Bash</span>
+                                </span>
+                            </div>
+<pre><code>flutter pub add http</code></pre>
+                        </div>
+                        <p>
+                            The following snippets are designed for the catalog paths shown above. Replace the illustrative API URL with a working endpoint matching the stated JSON contract.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 1</span>Define the product entity</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/domain/entities/product.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>class Product {
+  const Product({
+    required this.id,
+    required this.name,
+    required this.inStock,
+  });
+
+  final String id;
+  final String name;
+  final bool inStock;
+}</code></pre>
+                        </div>
+                        <p>
+                            The entity describes what a product means in the app. It does not include JSON serialization or knowledge of network libraries.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 2</span>Define the repository contract</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/domain/repositories/product_repository.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import '../entities/product.dart';
+
+abstract class ProductRepository {
+  Future&lt;List&lt;Product&gt;&gt; getProducts();
+}
+
+class CatalogUnavailable implements Exception {
+  const CatalogUnavailable();
+}</code></pre>
+                        </div>
+                        <p>
+                            The contract tells the feature what it can request without revealing where the data comes from. The exception represents a domain-facing failure that the UI can handle.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 3</span>Create a meaningful use case</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/domain/usecases/get_available_products.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import '../entities/product.dart';
+import '../repositories/product_repository.dart';
+
+class GetAvailableProducts {
+  const GetAvailableProducts(this._repository);
+
+  final ProductRepository _repository;
+
+  Future&lt;List&lt;Product&gt;&gt; call() async {
+    final products = await _repository.getProducts();
+
+    final available = products
+        .where((product) =&gt; product.inStock)
+        .toList()
+      ..sort((a, b) =&gt; a.name.compareTo(b.name));
+
+    return List.unmodifiable(available);
+  }
+}</code></pre>
+                        </div>
+                        <p>
+                            The use case owns the rule for this view of the catalog: show available products in name order. Other features can reuse the same rule without copying it into their widgets.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 4</span>Convert the API response into domain data</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/data/models/product_dto.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import '../../domain/entities/product.dart';
+
+class ProductDto {
+  const ProductDto(this.id, this.name, this.inStock);
+
+  final String id;
+  final String name;
+  final bool inStock;
+
+  factory ProductDto.fromJson(Map&lt;String, dynamic&gt; json) {
+    final id = json['id'];
+    final name = json['name'];
+    final inStock = json['in_stock'];
+
+    if (id is! String || name is! String || inStock is! bool) {
+      throw const FormatException('Invalid product data');
+    }
+
+    return ProductDto(id, name, inStock);
+  }
+
+  Product toEntity() {
+    return Product(id: id, name: name, inStock: inStock);
+  }
+}</code></pre>
+                        </div>
+                        <p>
+                            This mapping keeps an external field such as <code>in_stock</code> out of the presentation layer. If the server renames a property, the data adapter is the first place to update.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 5</span>Isolate the HTTP request</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/data/services/product_api_service.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import 'dart:convert';
+
+import 'package:http/http.dart' as http;
+
+import '../models/product_dto.dart';
+
+class ProductApiService {
+  ProductApiService(this._client, this._endpoint);
+
+  final http.Client _client;
+  final Uri _endpoint;
+
+  Future&lt;List&lt;ProductDto&gt;&gt; fetchProducts() async {
+    final response = await _client
+        .get(_endpoint)
+        .timeout(const Duration(seconds: 10));
+
+    if (response.statusCode != 200) {
+      throw Exception('Catalog request failed');
+    }
+
+    final json = jsonDecode(response.body);
+    if (json is! List) {
+      throw const FormatException('Expected a product list');
+    }
+
+    return json.map((item) {
+      if (item is! Map&lt;String, dynamic&gt;) {
+        throw const FormatException('Expected a product object');
+      }
+      return ProductDto.fromJson(item);
+    }).toList();
+  }
+}</code></pre>
+                        </div>
+                        <p>
+                            The service owns HTTP behavior, response validation, and parsing. It is a replaceable adapter, not a UI controller.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 6</span>Implement the repository</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/data/repositories/product_repository_impl.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import '../../domain/entities/product.dart';
+import '../../domain/repositories/product_repository.dart';
+import '../services/product_api_service.dart';
+
+class ProductRepositoryImpl implements ProductRepository {
+  const ProductRepositoryImpl(this._api);
+
+  final ProductApiService _api;
+
+  @override
+  Future&lt;List&lt;Product&gt;&gt; getProducts() async {
+    try {
+      final dtos = await _api.fetchProducts();
+      return List.unmodifiable(
+        dtos.map((dto) =&gt; dto.toEntity()),
+      );
+    } on Exception {
+      throw const CatalogUnavailable();
+    }
+  }
+}</code></pre>
+                        </div>
+                        <p>
+                            The repository translates transport and parsing failures into the domain's expected failure type. In a production app, distinguish causes such as authentication, connectivity, and invalid data; preserve diagnostic context for safe logging and choose appropriate retry behavior.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 7</span>Manage UI state with a view model</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/presentation/viewmodels/product_view_model.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import 'package:flutter/foundation.dart';
+
+import '../../domain/entities/product.dart';
+import '../../domain/repositories/product_repository.dart';
+import '../../domain/usecases/get_available_products.dart';
+
+class ProductViewModel extends ChangeNotifier {
+  ProductViewModel(this._getAvailableProducts);
+
+  final GetAvailableProducts _getAvailableProducts;
+
+  List&lt;Product&gt; _products = const [];
+  bool _isLoading = false;
+  String? _error;
+  bool _disposed = false;
+
+  List&lt;Product&gt; get products =&gt; _products;
+  bool get isLoading =&gt; _isLoading;
+  String? get error =&gt; _error;
+
+  Future&lt;void&gt; load() async {
+    if (_isLoading || _disposed) return;
+
+    _isLoading = true;
+    _error = null;
+    notifyListeners();
+
+    try {
+      _products = await _getAvailableProducts();
+    } on CatalogUnavailable {
+      _error = 'Unable to load products. Please try again.';
+    } finally {
+      if (!_disposed) {
+        _isLoading = false;
+        notifyListeners();
+      }
+    }
+  }
+
+  @override
+  void dispose() {
+    _disposed = true;
+    super.dispose();
+  }
+}</code></pre>
+                        </div>
+                        <p>
+                            The view model exposes loading, data, and error states and prevents duplicate simultaneous loads. The disposal guard prevents notifications after the page's own view model is disposed. Larger apps can introduce more expressive immutable state types or cancellation for in-flight requests.
+                        </p>
+                        <p>
+                            The view model knows nothing about the API endpoint or JSON schema.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 8</span>Build a focused Flutter view</h3>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/features/catalog/presentation/pages/products_page.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import 'package:flutter/material.dart';
+
+import '../../domain/usecases/get_available_products.dart';
+import '../viewmodels/product_view_model.dart';
+
+class ProductsPage extends StatefulWidget {
+  const ProductsPage({
+    super.key,
+    required this.getAvailableProducts,
+  });
+
+  final GetAvailableProducts getAvailableProducts;
+
+  @override
+  State&lt;ProductsPage&gt; createState() =&gt; _ProductsPageState();
+}
+
+class _ProductsPageState extends State&lt;ProductsPage&gt; {
+  late final ProductViewModel _viewModel;
+
+  @override
+  void initState() {
+    super.initState();
+    _viewModel = ProductViewModel(widget.getAvailableProducts);
+    _viewModel.load();
+  }
+
+  @override
+  void dispose() {
+    _viewModel.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Products')),
+      body: ListenableBuilder(
+        listenable: _viewModel,
+        builder: (context, child) {
+          if (_viewModel.isLoading) {
+            return const Center(child: CircularProgressIndicator());
+          }
+
+          if (_viewModel.error != null) {
+            return Center(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(_viewModel.error!),
+                  TextButton(
+                    onPressed: _viewModel.load,
+                    child: const Text('Try again'),
+                  ),
+                ],
+              ),
+            );
+          }
+
+          if (_viewModel.products.isEmpty) {
+            return const Center(child: Text('No products available'));
+          }
+
+          return ListView.builder(
+            itemCount: _viewModel.products.length,
+            itemBuilder: (context, index) {
+              final product = _viewModel.products[index];
+              return ListTile(title: Text(product.name));
+            },
+          );
+        },
+      ),
+    );
+  }
+}</code></pre>
+                        </div>
+                        <p>
+                            The screen renders the state and forwards a retry event. Business rules, HTTP requests, and data mappings remain outside the widget tree.
+                        </p>
+
+                        <h3><span class="article-step-badge">Step 9</span>Connect the dependencies</h3>
+                        <p>
+                            Dependency injection means providing a component with the dependencies it needs instead of letting it create them internally.
+                        </p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">lib/main.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
+
+import 'features/catalog/data/services/product_api_service.dart';
+import 'features/catalog/data/repositories/product_repository_impl.dart';
+import 'features/catalog/domain/usecases/get_available_products.dart';
+import 'features/catalog/presentation/pages/products_page.dart';
+
+void main() {
+  runApp(const CatalogApp());
+}
+
+class CatalogApp extends StatefulWidget {
+  const CatalogApp({super.key});
+
+  @override
+  State&lt;CatalogApp&gt; createState() =&gt; _CatalogAppState();
+}
+
+class _CatalogAppState extends State&lt;CatalogApp&gt; {
+  late final http.Client _client;
+  late final GetAvailableProducts _getAvailableProducts;
+
+  @override
+  void initState() {
+    super.initState();
+
+    _client = http.Client();
+
+    final api = ProductApiService(
+      _client,
+      Uri.parse('https://api.example.com/products'),
+    );
+
+    _getAvailableProducts = GetAvailableProducts(
+      ProductRepositoryImpl(api),
+    );
+  }
+
+  @override
+  void dispose() {
+    _client.close();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: ProductsPage(
+        getAvailableProducts: _getAvailableProducts,
+      ),
+    );
+  }
+}</code></pre>
+                        </div>
+                        <p>
+                            The entry point assembles the application. Constructor injection is sufficient for this example. For more complex dependency lifetimes and scopes, dependency-injection tools can reduce repetitive wiring.
+                        </p>
+                        <p>
+                            This sample is intentionally small and uses a placeholder endpoint, rather than a live production API. A real app would also need authentication, environment configuration, logging, accessibility review, and any relevant caching or pagination.
+                        </p>
+
+                        <h2 id="state-management">Choosing state management for a scalable Flutter project</h2>
+                        <p>
+                            State management and architecture serve related but different purposes. Architecture defines ownership and boundaries. State management determines how changes are communicated to the interface.
+                        </p>
+                        <div class="article-table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Option</th>
+                                        <th scope="col">When it can work well</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><code>setState</code></td>
+                                        <td>Temporary UI state, such as a toggle or selected tab</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>ChangeNotifier</code> with <code>ListenableBuilder</code> or Provider</td>
+                                        <td>Lightweight view models and straightforward feature state</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Riverpod</td>
+                                        <td>Composable, scoped dependencies and asynchronous state</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Bloc or Cubit</td>
+                                        <td>Explicit state transitions and workflows that benefit from consistent structure</td>
+                                    </tr>
+                                    <tr>
+                                        <td>GetX</td>
+                                        <td>Teams already comfortable with its reactive and dependency-management approach who enforce clear boundaries</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>
+                            Select the approach that fits the team and feature complexity. Avoid defining domain entities or business rules around a specific state management package. That way, a future change to the presentation mechanism does not require rewriting your core behavior.
+                        </p>
+                        <p>
+                            For further guidance, see <a href="../flutter-state-management/index.html">Choosing state management for a Flutter feature</a>.
+                        </p>
+
+                        <h2 id="testing">How to test a Flutter app with Clean Architecture</h2>
+                        <p>
+                            A useful architecture should make testing easier. The catalog use case can be tested without an HTTP request, real database, or widget tree because it accepts a repository contract.
+                        </p>
+                        <p>
+                            The following example assumes your Flutter package is named <code>scalable_shop</code>; replace that name with your own package name.
+                        </p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">test/features/catalog/domain/get_available_products_test.dart</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Dart</span>
+                                </span>
+                            </div>
+<pre><code>import 'package:flutter_test/flutter_test.dart';
+import 'package:scalable_shop/features/catalog/domain/entities/product.dart';
+import 'package:scalable_shop/features/catalog/domain/repositories/product_repository.dart';
+import 'package:scalable_shop/features/catalog/domain/usecases/get_available_products.dart';
+
+class FakeProductRepository implements ProductRepository {
+  @override
+  Future&lt;List&lt;Product&gt;&gt; getProducts() async {
+    return const [
+      Product(id: '1', name: 'Keyboard', inStock: true),
+      Product(id: '2', name: 'Monitor', inStock: false),
+      Product(id: '3', name: 'Camera', inStock: true),
+    ];
+  }
+}
+
+void main() {
+  test('returns in-stock products sorted by name', () async {
+    final useCase = GetAvailableProducts(FakeProductRepository());
+
+    final products = await useCase();
+
+    expect(
+      products.map((product) =&gt; product.name).toList(),
+      ['Camera', 'Keyboard'],
+    );
+  });
+}</code></pre>
+                        </div>
+                        <p>Run the tests and static analysis:</p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">Terminal</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Bash</span>
+                                </span>
+                            </div>
+<pre><code>flutter analyze
+flutter test</code></pre>
+                        </div>
+                        <p>A comprehensive test strategy covers several boundaries:</p>
+                        <ul>
+                            <li><strong>Domain unit tests</strong> verify business rules, including empty lists and edge cases.</li>
+                            <li><strong>Repository tests</strong> verify data transformations and failure mapping.</li>
+                            <li><strong>Service tests</strong> verify status codes, timeouts, and invalid JSON using a fake HTTP client.</li>
+                            <li><strong>View model tests</strong> verify loading, success, error, and retry transitions using fake repositories.</li>
+                            <li><strong>Widget tests</strong> verify that a user can interact with the appropriate rendered state.</li>
+                            <li><strong>Integration tests</strong> verify essential journeys, such as sign-in or checkout, in a configured test environment.</li>
+                        </ul>
+                        <p>
+                            The <a href="https://docs.flutter.dev/app-architecture/case-study/testing" target="_blank" rel="noopener noreferrer">Flutter guide to testing architectural components</a> provides more examples of testing individual layers.
+                        </p>
+
+                        <h2 id="best-practices">Best practices for scaling a Flutter codebase</h2>
+
+                        <h3>Keep features independent where possible</h3>
+                        <p>
+                            Avoid having the cart feature reach directly into the catalog's internal widgets or API service. Share a narrow contract or coordinate the interaction from an application-level component.
+                        </p>
+                        <p>
+                            Circular dependencies between features usually indicate that a shared concept or workflow needs a better-defined owner.
+                        </p>
+
+                        <h3>Use consistent naming and code conventions</h3>
+                        <p>
+                            Agree on conventions for file names, entities, repository contracts, view models, and tests. A predictable structure helps developers locate files even in unfamiliar features.
+                        </p>
+                        <p>Use Dart formatting and static analysis in continuous integration:</p>
+                        <div class="code-block">
+                            <div class="code-block__header">
+                                <span class="code-block__file">CI verification</span>
+                                <span class="code-block__meta">
+                                    <span class="code-block__lang">Bash</span>
+                                </span>
+                            </div>
+<pre><code>dart format --output=none --set-exit-if-changed .
+flutter analyze
+flutter test</code></pre>
+                        </div>
+                        <p>Automated checks help preserve the structure as multiple people contribute.</p>
+
+                        <h3>Keep reusable UI separate from feature logic</h3>
+                        <p>
+                            Buttons, typography, spacing, and common input components belong in a reusable design system. A reusable button should not know about shopping cart or authentication rules.
+                        </p>
+                        <p>
+                            Likewise, keep feature-specific widgets inside their feature until there is a genuine reason to share them.
+                        </p>
+
+                        <h3>Handle errors and asynchronous states deliberately</h3>
+                        <p>
+                            Apps spend a meaningful amount of time waiting for data. Decide how users experience loading, errors, empty results, refreshes, and offline conditions. Preserve diagnostic information without displaying raw internal exceptions or sensitive data.
+                        </p>
+                        <p>
+                            Where needed, add cancellation, retry backoff, and conflict resolution at the appropriate boundary.
+                        </p>
+
+                        <h3>Centralize configuration without leaking secrets</h3>
+                        <p>
+                            Use environment-specific configuration for development, staging, and production endpoints. Flutter supports compile-time configuration through <code>--dart-define</code>, but values bundled into client-side applications should not be treated as server secrets.
+                        </p>
+                        <p>
+                            Keep privileged credentials and sensitive authorization decisions on a trusted backend. For example, do not rely only on the Flutter interface to enforce access to protected resources.
+                        </p>
+
+                        <h3>Introduce packages only when they earn their place</h3>
+                        <p>
+                            A single app organized by features is often sufficient. Consider splitting internal modules into Dart or Flutter packages when independent ownership, separate dependencies, reuse across apps, or enforceable public APIs justify the extra build and maintenance complexity.
+                        </p>
+                        <p>
+                            A monorepo is an organizational option, not a requirement for scalable Flutter development.
+                        </p>
+
+                        <h3>Measure actual runtime performance separately</h3>
+                        <p>
+                            A modular codebase can help teams investigate and fix performance problems, but architecture alone does not guarantee a fast application. Profile expensive builds, heavy JSON parsing, image loading, startup time, network latency, and memory usage with the appropriate tools.
+                        </p>
+
+                        <h2 id="common-mistakes">Common Flutter architecture mistakes to avoid</h2>
+                        <ol>
+                            <li><strong>Business logic directly in widgets.</strong> Move rules and workflows into an appropriate view model, repository, or domain use case instead of duplicating them across screens.</li>
+                            <li><strong>A giant <code>core</code> or <code>utils</code> directory.</strong> Only place genuinely shared code there; keep everything else owned by its feature.</li>
+                            <li><strong>Calling Firebase or HTTP APIs throughout the UI.</strong> Introduce a data adapter and repository so external contracts do not spread through presentation code.</li>
+                            <li><strong>Treating every feature as equally complex.</strong> Add architectural layers when they provide measurable clarity, reuse, or testability.</li>
+                            <li><strong>Using global mutable state for unrelated features.</strong> Scope state and dependencies and give each data source a clear owner.</li>
+                            <li><strong>Confusing DTOs with domain objects.</strong> Keep external formats isolated when they differ from application concepts or frequently change.</li>
+                            <li><strong>Refactoring without tests.</strong> Capture expected behavior before moving logic, especially for authentication, payments, and other important user flows.</li>
+                        </ol>
+
+                        <h2 id="refactoring">How to refactor an existing Flutter project without starting over</h2>
+                        <p>You do not need to rewrite an entire app to improve its structure.</p>
+                        <p>
+                            First, identify a feature that changes frequently or is difficult to test. Document the behavior that must remain the same. Extract its API calls from the widget into a service, then introduce a repository that exposes application-friendly data. Move UI state into a view model or controller, and add domain rules only where they become necessary.
+                        </p>
+                        <p>
+                            Finally, write focused tests and migrate one feature at a time. Keep changes small enough to review and deploy independently. Update imports, remove obsolete files after verifying behavior, and repeat the process.
+                        </p>
+                        <p>
+                            This approach reduces the disruption of an architectural migration and gives the team a repeatable example for future features.
+                        </p>
+
+                        <h2 id="checklist">Flutter project structure checklist</h2>
+                        <p>Before adding a new feature or preparing an existing project for growth, ask:</p>
+                        <ul class="article-checklist">
+                            <li>Can I locate the code for a feature without searching the entire app?</li>
+                            <li>Are UI widgets separated from data access and important business rules?</li>
+                            <li>Does the domain layer, where used, avoid dependencies on Flutter and external services?</li>
+                            <li>Can I swap a repository for a fake in a test?</li>
+                            <li>Are loading, empty, success, and error states handled?</li>
+                            <li>Do API data and domain data have clear responsibilities?</li>
+                            <li>Are shared components truly reusable?</li>
+                            <li>Are runtime performance and architecture quality evaluated separately?</li>
+                            <li>Do automated tests and static analysis run before changes are merged?</li>
+                            <li>Can we explain why every architectural layer exists?</li>
+                        </ul>
+                        <p>
+                            If a project meets these conditions, it has a stronger foundation for growth than one that simply looks organized.
+                        </p>
+
+                        <h2 id="faq">Frequently asked questions</h2>
+                        <div class="article-faq">
+                            <details class="article-faq__item" open>
+                                <summary class="article-faq__question">What is the best folder structure for a large Flutter project?</summary>
+                                <div class="article-faq__answer">
+                                    <p>A feature-first folder structure is a strong option for large apps. Group code by features such as authentication, catalog, cart, and profile, then separate presentation, data, and domain responsibilities inside each feature where needed.</p>
+                                </div>
+                            </details>
+
+                            <details class="article-faq__item">
+                                <summary class="article-faq__question">Is Clean Architecture necessary for every Flutter application?</summary>
+                                <div class="article-faq__answer">
+                                    <p>No. A small prototype may only require a presentation layer and a data layer. A separate domain layer becomes useful when business rules are complex, reused across features, or need focused tests.</p>
+                                </div>
+                            </details>
+
+                            <details class="article-faq__item">
+                                <summary class="article-faq__question">What is the difference between MVVM and Clean Architecture in Flutter?</summary>
+                                <div class="article-faq__answer">
+                                    <p>MVVM describes how views and view models relate to application data. Clean Architecture focuses on architectural boundaries and dependency direction. You can use MVVM in the presentation layer of a Clean Architecture project.</p>
+                                </div>
+                            </details>
+
+                            <details class="article-faq__item">
+                                <summary class="article-faq__question">Should Flutter models and entities be separate?</summary>
+                                <div class="article-faq__answer">
+                                    <p>Separate them when the API or database format differs from the domain concept, or when changes to the external format should not propagate across the app. In small applications with simple, stable data, a separate DTO for every entity may add unnecessary work.</p>
+                                </div>
+                            </details>
+
+                            <details class="article-faq__item">
+                                <summary class="article-faq__question">Can I use Riverpod or Bloc with Clean Architecture?</summary>
+                                <div class="article-faq__answer">
+                                    <p>Yes. Both can manage the presentation layer's state while repositories and use cases remain independent. Choose the tool that suits your project rather than making it the foundation of your domain logic.</p>
+                                </div>
+                            </details>
+
+                            <details class="article-faq__item">
+                                <summary class="article-faq__question">Does Clean Architecture make Flutter apps faster?</summary>
+                                <div class="article-faq__answer">
+                                    <p>Not directly. It is intended to improve maintainability, testability, and flexibility. Rendering, memory, networking, and startup performance require profiling and targeted improvements.</p>
+                                </div>
+                            </details>
+
+                            <details class="article-faq__item">
+                                <summary class="article-faq__question">How do I structure a Flutter app that uses Firebase?</summary>
+                                <div class="article-faq__answer">
+                                    <p>Keep Firebase implementation details in the data layer. A repository can expose domain-friendly authentication or Firestore data without forcing presentation code to depend directly on Firebase's response types.</p>
+                                </div>
+                            </details>
                         </div>
 
-                        <h2>Key Takeaways</h2>
-                        <ul>
-                            <li>Keep feature code colocated to make deleting and modifying features trivial.</li>
-                            <li>Maintain a clear boundary between presentation and data sources.</li>
-                            <li>Use Barrel exports (<code>index.dart</code>) carefully to prevent circular dependencies.</li>
+                        <h2 id="conclusion">Conclusion: Build for change, not just for launch</h2>
+                        <p>
+                            A scalable Flutter project structure makes it easier to add features, maintain existing behavior, collaborate with other developers, and adapt to new requirements.
+                        </p>
+                        <p>
+                            Start by grouping files by feature. Keep widgets focused on rendering, place data access behind stable contracts, use dependency injection at clear composition points, and write tests for the behaviors that matter. Introduce more abstraction only when it solves a real problem.
+                        </p>
+                        <div class="article-callout">
+                            <p>
+                                The goal of Clean Architecture is not a perfect directory tree. It is an application that remains understandable and adaptable as its requirements grow.
+                            </p>
+                        </div>
+
+                        <aside class="article-cta" aria-labelledby="article-cta-heading">
+                            <h2 id="article-cta-heading">Planning a Flutter app or refactoring an existing codebase?</h2>
+                            <p>
+                                Explore my Flutter and mobile development services, browse recent mobile UI projects, or get in touch to talk through your architecture and roadmap.
+                            </p>
+                            <div class="article-cta__actions">
+                                <a href="../../contact.html" class="article-cta__link article-cta__link--primary">Discuss your project <span aria-hidden="true">→</span></a>
+                                <a href="../../index.html#services" class="article-cta__link">Flutter services</a>
+                                <a href="../../projects/index.html" class="article-cta__link">Mobile projects</a>
+                            </div>
+                        </aside>
+
+                        <h2 id="further-reading">Further reading</h2>
+                        <ul class="article-reading-list">
+                            <li><a href="https://docs.flutter.dev/app-architecture" target="_blank" rel="noopener noreferrer">Flutter: Architecting Flutter apps</a></li>
+                            <li><a href="https://docs.flutter.dev/app-architecture/recommendations" target="_blank" rel="noopener noreferrer">Flutter: Architecture recommendations and resources</a></li>
+                            <li><a href="https://docs.flutter.dev/app-architecture/case-study/dependency-injection" target="_blank" rel="noopener noreferrer">Flutter: Communicating between layers and dependency injection</a></li>
+                            <li><a href="https://docs.flutter.dev/app-architecture/case-study/testing" target="_blank" rel="noopener noreferrer">Flutter: Testing each layer</a></li>
+                            <li><a href="../lessons-from-building-taskify/index.html">Joyy Dev: Practical lessons from building Taskify</a></li>
                         </ul>
+                        </div>
+
+                        <aside class="article-layout__sidebar" aria-label="Table of contents">
+                            <nav class="article-toc article-toc--sidebar" aria-labelledby="toc-title">
+                                <p class="article-toc__title" id="toc-title">In this guide</p>
+                                <ul class="article-toc__list">
+                                    <li><a class="article-toc__link" href="#best-structure">Best structure for scalability</a></li>
+                                    <li><a class="article-toc__link" href="#why-it-matters">Why project structure matters</a></li>
+                                    <li><a class="article-toc__link" href="#feature-vs-layer">Feature-first vs. layer-first</a></li>
+                                    <li><a class="article-toc__link" href="#clean-architecture">Clean Architecture in Flutter</a></li>
+                                    <li><a class="article-toc__link" href="#folder-structure">Scalable folder structure example</a></li>
+                                    <li><a class="article-toc__link" href="#practical-example">9-step practical implementation</a></li>
+                                    <li><a class="article-toc__link" href="#state-management">Choosing state management</a></li>
+                                    <li><a class="article-toc__link" href="#testing">Testing with Clean Architecture</a></li>
+                                    <li><a class="article-toc__link" href="#best-practices">Best practices for scaling</a></li>
+                                    <li><a class="article-toc__link" href="#common-mistakes">Common mistakes to avoid</a></li>
+                                    <li><a class="article-toc__link" href="#refactoring">Refactoring an existing project</a></li>
+                                    <li><a class="article-toc__link" href="#checklist">Scalability checklist</a></li>
+                                    <li><a class="article-toc__link" href="#faq">Frequently asked questions</a></li>
+                                    <li><a class="article-toc__link" href="#conclusion">Conclusion &amp; further reading</a></li>
+                                </ul>
+                            </nav>
+                        </aside>
                     </div>
                 </div>
             </section>
@@ -231,7 +1406,7 @@
                     <ul class="site-footer__list">
                         <li><a href="../../contact.html" class="site-footer__link">Let's Connect</a></li>
                         <li><a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="site-footer__link">GitHub</a></li>
-                        <li><a href="mailto:oderindejoytemmyteeh@gmail.com" class="site-footer__link">Email Joyce</a></li>
+                        <li><a href="mailto:oderindejoytemmyteeh@gmail.com" class="site-footer__link">Email Joy</a></li>
                         <li><a href="../../assets/files/resume.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">Resume (PDF)</a></li>
                         <li><a href="../../assets/files/cv.pdf" target="_blank" rel="noopener noreferrer" class="site-footer__link">CV (PDF)</a></li>
                     </ul>

@@ -235,6 +235,12 @@
   line-height: 1.25;
 }
 
+.contact-profile__handle {
+  color: var(--c-muted);
+  font-weight: 500;
+  margin-inline-start: 0.2rem;
+}
+
 .contact-profile__role {
   display: block;
   font-size: 0.8rem;

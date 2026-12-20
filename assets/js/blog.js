@@ -41,38 +41,128 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Add copy button to code blocks on article pages
-  const codeBlocks = document.querySelectorAll('pre');
+  const codeBlocks = document.querySelectorAll('pre:not([data-no-copy])');
   codeBlocks.forEach((block) => {
     const copyBtn = document.createElement('button');
+    copyBtn.type = 'button';
     copyBtn.className = 'copy-code-btn';
     copyBtn.textContent = 'Copy';
-    copyBtn.style.cssText = `
-      position: absolute;
-      top: 0.5rem;
-      right: 0.5rem;
-      background: rgba(168, 154, 255, 0.2);
-      border: 1px solid rgba(168, 154, 255, 0.3);
-      color: #F4F6FF;
-      border-radius: 4px;
-      padding: 0.2rem 0.5rem;
-      font-size: 0.75rem;
-      cursor: pointer;
-    `;
+    copyBtn.setAttribute('aria-label', 'Copy code snippet to clipboard');
 
-    block.style.position = 'relative';
-    block.appendChild(copyBtn);
+    const wrapper = block.closest('.code-block');
+    const metaSlot = wrapper?.querySelector('.code-block__meta');
+
+    if (metaSlot) {
+      metaSlot.appendChild(copyBtn);
+    } else {
+      copyBtn.classList.add('copy-code-btn--floating');
+      block.style.position = 'relative';
+      block.appendChild(copyBtn);
+    }
 
     copyBtn.addEventListener('click', async () => {
-      const code = block.querySelector('code')?.innerText || block.innerText;
+      const code = block.querySelector('code')?.textContent || block.innerText;
       try {
-        await navigator.clipboard.writeText(code);
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(code);
+        } else {
+          const temp = document.createElement('textarea');
+          temp.value = code;
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'absolute';
+          temp.style.left = '-9999px';
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+        }
         copyBtn.textContent = 'Copied!';
         setTimeout(() => {
           copyBtn.textContent = 'Copy';
         }, 2000);
       } catch (err) {
-        copyBtn.textContent = 'Error';
+        copyBtn.textContent = 'Failed';
+        setTimeout(() => {
+          copyBtn.textContent = 'Copy';
+        }, 2000);
       }
     });
   });
+
+  // Reading progress bar on article pages
+  const progressBar = document.querySelector('.article-progress__bar');
+  const articleEl = document.querySelector('main article');
+  if (progressBar && articleEl) {
+    let ticking = false;
+    const updateProgress = () => {
+      const rect = articleEl.getBoundingClientRect();
+      const total = Math.max(articleEl.offsetHeight - window.innerHeight, 1);
+      const scrolled = Math.min(Math.max(-rect.top, 0), total);
+      const pct = (scrolled / total) * 100;
+      progressBar.style.width = `${pct.toFixed(1)}%`;
+      ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateProgress);
+        ticking = true;
+      }
+    }, { passive: true });
+    updateProgress();
+  }
+
+  // Table of Contents scroll-spy highlighting
+  const tocLinks = [...document.querySelectorAll('.article-toc__link[href^="#"]')];
+  if (tocLinks.length && 'IntersectionObserver' in window) {
+    const sections = tocLinks
+      .map((link) => {
+        const id = link.getAttribute('href').slice(1);
+        const heading = document.getElementById(id);
+        return heading ? { link, heading } : null;
+      })
+      .filter(Boolean);
+
+    if (sections.length) {
+      const setActive = (activeLink) => {
+        tocLinks.forEach((link) => {
+          const isCurrent = link === activeLink;
+          link.classList.toggle('is-active', isCurrent);
+          if (isCurrent) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      const visible = new Set();
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              visible.add(entry.target);
+            } else {
+              visible.delete(entry.target);
+            }
+          });
+
+          const current = sections.find(({ heading }) => visible.has(heading));
+          if (current) {
+            setActive(current.link);
+          } else {
+            // Fallback to the last heading scrolled above the trigger line
+            const passed = sections.filter(
+              ({ heading }) => heading.getBoundingClientRect().top <= 140
+            );
+            setActive((passed[passed.length - 1] || sections[0]).link);
+          }
+        },
+        { rootMargin: '-96px 0px -68% 0px', threshold: 0 }
+      );
+
+      sections.forEach(({ heading }) => observer.observe(heading));
+      setActive(sections[0].link);
+    }
+  }
 });
