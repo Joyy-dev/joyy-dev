@@ -15,11 +15,13 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Workout Tracker',
       category: 'Health & fitness',
       description:
-        'A fitness app with profile information, workout history, distance and heartbeat-related UI, and daily, monthly, and yearly visual summaries.',
-      stack: ['Flutter', 'Provider', 'Firebase', 'fl_chart'],
-      url: 'https://github.com/Joyy-dev?tab=repositories',
+        'A Flutter fitness app featuring Firebase Authentication, Cloud Firestore profiles, guided workouts with a live session timer, fl_chart progress insights, activity history filtering, and local workout calendar scheduling.',
+      stack: ['Flutter', 'Provider', 'Firebase', 'fl_chart', 'SharedPreferences'],
+      url: 'https://github.com/Joyy-dev/workout',
       caseStudyUrl: 'workout-tracker.html',
-      demoUrl: '' // Add live demo URL when deployed
+      demoUrl: '',
+      demoVideo: '../assets/videos/workout-tracker-demo.mp4',
+      demoPoster: '../assets/images/projects/workout-tracker-cover.jpg'
     },
     tixora: {
       title: 'Tixora',

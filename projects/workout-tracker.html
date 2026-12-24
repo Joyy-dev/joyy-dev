@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Workout Tracker case study — a Flutter fitness tracking app with Firebase authentication, Cloud Firestore profiles, fl_chart progress views, activity history, and workout scheduling.">
     <title>Workout Tracker Case Study · joyy_dev</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,10 +76,21 @@
 
                         <header class="case-study__header">
                             <span class="case-study__badge">Health &amp; Fitness</span>
-                            <h1 class="case-study__title">Workout Tracker: Activity History &amp; Progress Views</h1>
+                            <h1 class="case-study__title">Workout Tracker: Activity History, Progress Insights &amp; Scheduling</h1>
                             <p class="case-study__lead">
-                                A Flutter fitness app featuring profile details, workout history, distance and heartbeat-related UI, and charts to review progress over daily, monthly, and yearly views.
+                                A Flutter fitness application for logging daily movement, exploring guided workout plans with a live session timer, tracking multi-range progress with <code>fl_chart</code>, and scheduling upcoming workouts.
                             </p>
+
+                            <div class="case-study__actions">
+                                <a class="button button-primary" href="https://github.com/Joyy-dev/workout" target="_blank" rel="noopener noreferrer">
+                                    <span>Explore on GitHub</span>
+                                    <span class="arrow" aria-hidden="true">↗</span>
+                                </a>
+                                <a class="button button-ghost" href="#live-demo">
+                                    <span>Watch Live Demo</span>
+                                    <span class="arrow" aria-hidden="true">▶</span>
+                                </a>
+                            </div>
 
                             <div class="case-study__meta">
                                 <div class="case-study__meta-item">
@@ -91,30 +103,92 @@
                                 </div>
                                 <div class="case-study__meta-item">
                                     <h4>Focus</h4>
-                                    <p>Activity Tracking &amp; Data Visualization</p>
+                                    <p>Activity Tracking, Progress Insights &amp; Scheduling</p>
+                                </div>
+                                <div class="case-study__meta-item">
+                                    <h4>Repository</h4>
+                                    <p><a class="case-study__meta-link" href="https://github.com/Joyy-dev/workout" target="_blank" rel="noopener noreferrer">Joyy-dev/workout ↗</a></p>
                                 </div>
                             </div>
                         </header>
                     </div>
                 </div>
             </section>
-            <div class="field field--clay case-field" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Monthly progress</div><div class="scr__tabs"><span>Daily</span><span class="on">Monthly</span><span>Yearly</span></div><div class="scr__bars"><i style="height:35%"></i><i style="height:48%"></i><i style="height:44%"></i><i style="height:62%"></i><i style="height:58%"></i><i style="height:71%"></i><i style="height:66%"></i><i style="height:83%"></i><i style="height:78%"></i><i class="on" style="height:94%"></i></div><div class="scr__h">Activity</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span><div><b>Strength</b><small>Workout history</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Running</b><small>Workout history</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Heartbeat</b><small>Session summary</small></div></div><div class="scr__btn">Start workout</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">Your weekly movement</div><div class="scr__tabs"><span class="on">Daily</span><span>Monthly</span><span>Yearly</span></div><div class="scr__bars"><i style="height:28%"></i><i style="height:57%"></i><i style="height:40%"></i><i style="height:80%"></i><i style="height:54%"></i><i class="on" style="height:92%"></i><i style="height:68%"></i></div><div class="scr__h">History <small>This week</small></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Morning run</b><small>Distance and pace</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span><div><b>Strength</b><small>Upper body</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Heartbeat</b><small>Session summary</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Evening walk</b><small>Distance and pace</small></div></div></div></div></div></div>
+            <div class="field field--clay case-field"><img class="shot" src="../assets/images/projects/workout-tracker-cover.jpg" alt="Workout Tracker cover showcasing overview, workout detail, and progress screens" width="1024" height="576"></div>
 
             <section class="case-study-body light">
                 <div class="wrapper">
                     <div class="case-study__inner case-study__content">
                         <h2>Project Overview</h2>
                         <p>
-                            Workout Tracker brings together user profile data, workout logs, and visual progress summaries in a clean mobile interface. It focuses on making routine activity metrics easy to scan at a glance.
+                            <strong>Workout Tracker</strong> is a cross-platform Flutter fitness application built to turn everyday movement into clear, actionable metrics. Starting from a custom-painted onboarding screen with a slide-to-start gesture and Firebase Authentication, the app organizes daily metrics, guided workout plans, activity history, progress analytics, and a workout calendar into a five-tab mobile experience.
                         </p>
 
-                        <h2>Key Highlights</h2>
+                        <div class="case-study__media-block" id="live-demo">
+                            <div class="case-study__media-head">
+                                <h2>Live Demo Walkthrough</h2>
+                                <span class="case-study__media-tag">Video Demo · Mobile App</span>
+                            </div>
+                            <p>
+                                Watch a recorded walkthrough of Workout Tracker in action, covering onboarding, home metrics, workout detail timers, activity history filtering, progress insights, and calendar scheduling.
+                            </p>
+                            <figure class="case-study__figure">
+                                <video
+                                    class="case-study__video"
+                                    controls
+                                    playsinline
+                                    preload="metadata"
+                                    poster="../assets/images/projects/workout-tracker-cover.jpg"
+                                >
+                                    <source src="../assets/videos/workout-tracker-demo.mp4" type="video/mp4">
+                                    Your browser does not support embedded video playback. You can <a class="case-study__inline-link" href="../assets/videos/workout-tracker-demo.mp4" download="Workout-Tracker-Demo.mp4">download the demo video</a> instead.
+                                </video>
+                                <figcaption class="case-study__caption">Workout Tracker mobile app interactive UI walkthrough.</figcaption>
+                            </figure>
+                        </div>
+
+                        <h2>Interface Views &amp; Mockup</h2>
+                        <p>
+                            The interface pairs a high-contrast <code>#12005F</code> deep-indigo accent with clean light cards across five core views—taking users smoothly from onboarding and daily metrics to detailed activity logs, progress summaries, and calendar planning.
+                        </p>
+                        <figure class="case-study__figure">
+                            <img
+                                src="../assets/images/projects/workout-tracker-mockup.jpg"
+                                alt="Workout Tracker five-screen mockup showing Splash, Overview, History, Insights, and Planning views"
+                                class="case-study__showcase-img"
+                                width="1024"
+                                height="576"
+                                loading="lazy"
+                            >
+                            <figcaption class="case-study__caption">Splash, Overview, History, Insights, and Planning screens built with Flutter, Provider, Firebase, and fl_chart.</figcaption>
+                        </figure>
+
+                        <h2>Key App Features</h2>
                         <ul>
-                            <li><strong>Profile &amp; Activity Metrics</strong> Displays profile details alongside workout history, distance summaries, and heartbeat-related UI cards.</li>
-                            <li><strong>Multi-Range Progress Charts</strong> Uses <code>fl_chart</code> to visualize activity trends across daily, monthly, and yearly views.</li>
-                            <li><strong>Structured State &amp; Data</strong> Built with Provider for state management and Firebase for storing and loading workout data.</li>
+                            <li><strong>Onboarding &amp; Firebase Auth</strong> Opens with a custom <code>CurvedArc</code> splash screen and <code>SlideToStartButton</code> leading into Firebase Authentication (<code>authStateChanges</code>) and Cloud Firestore user profile provisioning.</li>
+                            <li><strong>Overview &amp; Guided Workouts</strong> Displays personalized greetings, an <code>fl_chart</code> activity bar chart, daily metric cards (water, calories, and heart rate), and suggested workouts—including Running, Walking, Swimming, Cycling, Hiking, Dancing, and Strength Training—each with a step-by-step checklist and live start/pause/finish session timer.</li>
+                            <li><strong>Activity History &amp; Logging</strong> Tracks recent sessions with distance, step count, heart rate (BPM), and time ranges, with quick filtering across 7-day, 14-day, 21-day, and 30-day periods and instant activity logging via <code>WorkoutActivityProvider</code>.</li>
+                            <li><strong>Progress Insights &amp; Sharing</strong> Aggregates steps, calories, heart rate, and workout duration across multi-week views, supports a customizable weekly step goal persisted with <code>SharedPreferences</code>, visualizes step activity with <code>fl_chart</code>, and exports progress summaries via <code>share_plus</code>.</li>
+                            <li><strong>Workout Calendar &amp; Profile Management</strong> Lets users schedule workouts by date, category, and time in a local calendar persisted with <code>SharedPreferences</code>, while profile details and avatar uploads are managed through Cloud Firestore, <code>image_picker</code>, and Firebase Storage.</li>
                         </ul>
-                            <p class="case-field__note">The screens above are interface illustrations of the project, not device screenshots.</p>
+
+                        <h2>Architecture &amp; Tech Stack</h2>
+                        <p>
+                            Application state is coordinated with <strong>Provider</strong> across three dedicated <code>ChangeNotifier</code> providers (<code>UserProvider</code>, <code>WorkoutActivityProvider</code>, and <code>Pleasure</code> for the workout catalog). Persistent user profiles and media live in <strong>Cloud Firestore</strong> and <strong>Firebase Storage</strong>, while goals and scheduled calendar sessions are stored locally with <strong>SharedPreferences</strong> for fast offline access.
+                        </p>
+
+                        <div class="case-study__credit-box blush">
+                            <div>
+                                <h3>Explore the Source Code</h3>
+                                <p>
+                                    Browse the full Flutter codebase, providers, models, and custom widgets for Workout Tracker on GitHub.
+                                </p>
+                            </div>
+                            <a class="button button-primary" href="https://github.com/Joyy-dev/workout" target="_blank" rel="noopener noreferrer">
+                                <span>View on GitHub</span>
+                                <span class="arrow" aria-hidden="true">↗</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </section>

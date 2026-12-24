@@ -329,7 +329,6 @@ html.lenis, html.lenis body { height: auto; }
 .cursor.on b { transform: scale(1); }
 
 /* Footer wordmark */
-.site-footer { overflow: clip; padding-bottom: 0; }
 .wordmark { display: flex; justify-content: center; margin-top: clamp(24px, 4vw, 56px); overflow: clip; overflow-clip-margin: 0; padding-top: .12em; font-size: 24.2vw; line-height: .98; letter-spacing: -.06em; color: var(--clay); user-select: none; }
 .wordmark span { --w: 500; display: inline-block; font-weight: var(--w); }
 

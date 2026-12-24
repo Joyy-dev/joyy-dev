@@ -271,7 +271,6 @@ function reveals() {
 async function start() {
   const host = $('.knot'), knot = host && makeKnot(host);
   window.__knot = knot;
-  wordmark();
   if (still) return;
   const lenis = new Lenis({ lerp: 0.11, anchors: { offset: -90 }, prevent: (n) => !!n.closest?.('.dialog-backdrop, .pdf-modal-backdrop, .article-layout__sidebar, pre') });
   window.__lenis = lenis;
