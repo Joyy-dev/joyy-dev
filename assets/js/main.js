@@ -95,39 +95,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const taskItems = document.querySelectorAll('.mockup-task-item');
     const mockupNavItems = document.querySelectorAll('.mockup-nav__item');
 
-    // 1. Mouse-Tracking 3D Tilt Effect on Desktop
-    if (heroVisual && phoneMockup && window.matchMedia('(hover: hover)').matches) {
-        let isHovered = false;
-
-        heroVisual.addEventListener('mouseenter', () => {
-            isHovered = true;
-            // Temporarily pause CSS keyframe float so mouse tilt takes over seamlessly
-            phoneMockup.style.animationPlayState = 'paused';
-        });
-
-        heroVisual.addEventListener('mousemove', (e) => {
-            if (!isHovered) return;
+    // 1. Gentle pointer tilt on desktop (values are read by home.style.css)
+    if (heroVisual && phoneMockup && window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
+        heroVisual.addEventListener('pointermove', (e) => {
             const rect = heroVisual.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-
-            // Normalized coordinates (-1 to 1)
-            const centerX = rect.width / 2;
-            const centerY = rect.height / 2;
-            const normX = (x - centerX) / centerX;
-            const normY = (y - centerY) / centerY;
-
-            // Smooth 3D tilt angles
-            const tiltY = normX * 12 - 4; // slight default left tilt
-            const tiltX = -normY * 10 + 3;
-
-            phoneMockup.style.transform = `perspective(1200px) rotateY(${tiltY}deg) rotateX(${tiltX}deg) translateY(-6px)`;
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            phoneMockup.style.setProperty('--ry', `${(x * 9).toFixed(2)}deg`);
+            phoneMockup.style.setProperty('--rx', `${(-y * 7).toFixed(2)}deg`);
         });
 
-        heroVisual.addEventListener('mouseleave', () => {
-            isHovered = false;
-            phoneMockup.style.transform = '';
-            phoneMockup.style.animationPlayState = 'running';
+        heroVisual.addEventListener('pointerleave', () => {
+            phoneMockup.style.removeProperty('--ry');
+            phoneMockup.style.removeProperty('--rx');
         });
     }
 
@@ -174,43 +154,6 @@ document.addEventListener('DOMContentLoaded', () => {
             tab.classList.add('is-active');
         });
     });
-
-    /* ==========================================================================
-       Progressive Scroll Reveal Animations
-       ========================================================================== */
-    const revealTargets = document.querySelectorAll('[data-reveal]');
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    if (revealTargets.length > 0 && !prefersReducedMotion && 'IntersectionObserver' in window) {
-        document.documentElement.classList.add('js-reveal');
-
-        const revealObserver = new IntersectionObserver(
-            (entries, observer) => {
-                entries.forEach((entry) => {
-                    if (!entry.isIntersecting) return;
-                    const target = entry.target;
-                    target.classList.add('is-revealed');
-                    observer.unobserve(target);
-                    setTimeout(() => {
-                        target.style.transitionDelay = '';
-                    }, 700);
-                });
-            },
-            {
-                threshold: 0.12,
-                rootMargin: '0px 0px -36px 0px',
-            }
-        );
-
-        revealTargets.forEach((el) => {
-            // Subtle stagger for sibling cards inside grids
-            const siblingIndex = Array.from(el.parentElement?.children || []).indexOf(el);
-            if (siblingIndex > 0 && siblingIndex < 4) {
-                el.style.transitionDelay = `${siblingIndex * 75}ms`;
-            }
-            revealObserver.observe(el);
-        });
-    }
 
     /* ==========================================================================
        PDF Preview Modal Dialog (About Page Resume & CV)

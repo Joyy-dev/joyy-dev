@@ -5,13 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="GS Analyzer case study — Flutter desktop system-monitoring dashboard UI where Joy Temitope Oderinde (joyy_dev) contributed as Frontend Developer on Olowogoke Iseoluwa's project.">
     <title>GS Analyzer Case Study · joyy_dev</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/projects.css">
     <script src="../assets/js/main.js" defer></script>
     <link rel="icon" href="../favicon.png" type="image/png"/>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
     <link rel="apple-touch-icon" href="../favicon.png"/>
+    <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+    <script src="../assets/js/motion.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
 </head>
 <body>
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
@@ -55,7 +59,7 @@
 
                 <div class="topnav__actions">
                     <a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="topnav__cta">
-                        Github
+                        GitHub
                     </a>
                 </div>
             </nav>
@@ -68,7 +72,7 @@
             <section class="case-study-hero">
                 <div class="wrapper">
                     <div class="case-study__inner">
-                        <a href="index.html" class="case-study__back">← Back to All Projects</a>
+                        <a href="index.html" class="case-study__back">Back to all projects</a>
 
                         <header class="case-study__header">
                             <span class="case-study__badge">UI / Developer Tools · Contributor</span>
@@ -107,19 +111,12 @@
                                 </div>
                             </div>
                         </header>
-
-                        <img src="../assets/images/projects/gs-analyzer-cover.jpg" alt="GS Analyzer desktop application project showcase showing the System Overview telemetry dashboard" class="case-study__hero-img">
                     </div>
                 </div>
             </section>
+            <div class="field field--clay case-field"><img class="shot" src="../assets/images/projects/gs-analyzer-ui.jpg" alt="GS Analyzer System Overview dashboard showing CPU load, memory, network and the active process tree" width="1088" height="793"></div>
 
-            <div class="section-divider" aria-hidden="true">
-                <span class="section-divider__line"></span>
-                <span class="section-divider__gem">✦</span>
-                <span class="section-divider__line"></span>
-            </div>
-
-            <section class="case-study-body section-band--glass">
+            <section class="case-study-body light">
                 <div class="wrapper">
                     <div class="case-study__inner case-study__content">
                         <h2>Project Overview &amp; My Contribution</h2>
@@ -166,13 +163,13 @@
 
                         <h2>Key Frontend Features</h2>
                         <ul>
-                            <li><strong>Real-Time System Overview:</strong> Built dedicated dashboard cards for average CPU load charts, memory allocation (active, cached, and swap), network I/O rates, and thermal sensor readouts.</li>
-                            <li><strong>Per-Core CPU Telemetry Module:</strong> Structured multi-core sparkline graphs alongside cache breakdowns (L1/L2/L3) and live/history view toggles.</li>
-                            <li><strong>Active Process Tree:</strong> Designed a structured process explorer with filtering and sorting controls so users can inspect PIDs, commands, CPU/memory percentages, and running states at a glance.</li>
-                            <li><strong>State &amp; Custom Theming:</strong> Organized frontend state with Riverpod and implemented Flutter's <code>ThemeExtension</code> to support consistent dark workspace surfaces and configurable theme accents.</li>
+                            <li><strong>Real-Time System Overview</strong> Built dedicated dashboard cards for average CPU load charts, memory allocation (active, cached, and swap), network I/O rates, and thermal sensor readouts.</li>
+                            <li><strong>Per-Core CPU Telemetry Module</strong> Structured multi-core sparkline graphs alongside cache breakdowns (L1/L2/L3) and live/history view toggles.</li>
+                            <li><strong>Active Process Tree</strong> Designed a structured process explorer with filtering and sorting controls so users can inspect PIDs, commands, CPU/memory percentages, and running states at a glance.</li>
+                            <li><strong>State &amp; Custom Theming</strong> Organized frontend state with Riverpod and implemented Flutter's <code>ThemeExtension</code> to support consistent dark workspace surfaces and configurable theme accents.</li>
                         </ul>
 
-                        <div class="case-study__credit-box">
+                        <div class="case-study__credit-box blush">
                             <div>
                                 <h3>Credits &amp; Repository</h3>
                                 <p>

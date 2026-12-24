@@ -5,14 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Explore Flutter projects by joyy_dev, including LocalFixers, Workout Tracker, Tixora, Taskify, and GS Analyzer.">
     <title>Projects · joyy_dev · Flutter Applications</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/projects.css">
     <script src="../assets/js/main.js" defer></script>
     <script src="../assets/js/projects.js" defer></script>
     <link rel="icon" href="../favicon.png" type="image/png"/>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
     <link rel="apple-touch-icon" href="../favicon.png"/>
+    <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+    <script src="../assets/js/motion.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
 </head>
 <body data-page="projects">
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
@@ -56,7 +60,7 @@
 
                 <div class="topnav__actions">
                     <a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="topnav__cta">
-                        Github
+                        GitHub
                     </a>
                 </div>
             </nav>
@@ -66,9 +70,9 @@
 
     <main id="main" class="page-main">
         <section class="page-hero">
+                <div class="knot knot--hero" data-pose="chain" data-fit=".78"></div>
             <div class="wrapper">
-                <span class="eyebrow">Selected work</span>
-                <h1>Flutter projects built with <span class="gradient-text">purpose.</span></h1>
+                <h1>Flutter projects built with purpose.</h1>
                 <p>Explore apps and interface experiments across service booking, fitness, events, productivity, and developer tools. Project notes distinguish completed work from in-progress ideas.</p>
                 <div class="hero-actions">
                     <a class="button button-primary" href="https://github.com/Joyy-dev" target="_blank" rel="noopener noreferrer">Browse GitHub <span class="arrow" aria-hidden="true">↗</span></a>
@@ -77,13 +81,7 @@
             </div>
         </section>
 
-        <div class="section-divider" aria-hidden="true">
-            <span class="section-divider__line"></span>
-            <span class="section-divider__gem">✦</span>
-            <span class="section-divider__line"></span>
-        </div>
-
-        <section class="projects-section section-band--glass">
+        <section class="projects-section light">
             <div class="wrapper">
                 <div class="filters" role="group" aria-label="Filter projects">
                 <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All work</button>
@@ -96,30 +94,7 @@
             <div class="project-grid" id="projectGrid">
                 <!-- 1. LocalFixers -->
                 <article class="project-card" data-category="services" data-project="localfixers">
-                    <div class="project-visual">
-                        <span class="visual-label"><i></i> Service marketplace</span>
-                        <div class="mini-window wide" aria-hidden="true">
-                            <div class="window-top"><span>LOCALFIXERS / EXPLORE</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                            <div class="mini-title">Find help for your next task</div>
-                            <div class="mini-sub">Trusted local professionals, all in one place.</div>
-                            <div class="mini-row">
-                                <span class="mini-avatar">⌂</span>
-                                <div style="flex:1">
-                                    <div class="mini-bar bright" style="width:68%"></div>
-                                    <div class="mini-bar" style="width:43%"></div>
-                                </div>
-                                <span class="mini-pill">Available</span>
-                            </div>
-                            <div class="mini-row">
-                                <span class="mini-avatar">✦</span>
-                                <div style="flex:1">
-                                    <div class="mini-bar" style="width:72%"></div>
-                                    <div class="mini-bar" style="width:48%"></div>
-                                </div>
-                                <span class="mini-pill">Book</span>
-                            </div>
-                        </div>
-                    </div>
+                    <div class="field project-visual" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Find help for your next task</div><div class="scr__search">Search services</div><div class="scr__cats"><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.7-.3-.3-2.7z"/></svg></span>Repairs</span><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>Electric</span><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/></svg></span>Plumbing</span><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg></span>Cleaning</span></div><div class="scr__h">Local professionals</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/></svg></span><div><b>Plumbing</b><small>Leaks and fittings</small></div><span class="scr__pill">Book</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><b>Electrical</b><small>Wiring and lights</small></div><span class="scr__pill">Book</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg></span><div><b>Home cleaning</b><small>One-off or weekly</small></div><span class="scr__pill">Book</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.7-.3-.3-2.7z"/></svg></span><div><b>General repairs</b><small>Doors, shelves, locks</small></div><span class="scr__pill">Book</span></div></div></div></div><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">Choose a time</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/></svg></span><div><b>Plumbing</b><small>Leaks and fittings</small></div></div><div class="scr__h">Date</div><div class="scr__cal"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span class="on">16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span></div><div class="scr__h">Time</div><div class="scr__tabs"><span>9:00</span><span class="on">11:30</span><span>14:00</span></div><div class="scr__btn">Request booking</div></div></div></div></div>
                     <div class="project-info">
                         <div class="project-meta">
                             <span class="project-category">Services</span>
@@ -138,31 +113,7 @@
 
                 <!-- 2. Workout Tracker -->
                 <article class="project-card" data-category="health" data-project="workout">
-                    <div class="project-visual workout-visual">
-                        <span class="visual-label"><i></i> Fitness tracking</span>
-                        <div class="mini-window" aria-hidden="true">
-                            <div class="window-top"><span>MY ACTIVITY</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                            <div class="mini-title">Your weekly movement</div>
-                            <div class="mini-sub">Consistency makes the difference.</div>
-                            <div class="workout-chart">
-                                <i style="height:28%"></i>
-                                <i style="height:57%"></i>
-                                <i style="height:40%"></i>
-                                <i style="height:80%"></i>
-                                <i style="height:54%"></i>
-                                <i style="height:92%"></i>
-                                <i style="height:68%"></i>
-                            </div>
-                            <div class="mini-row">
-                                <span class="mini-avatar">↗</span>
-                                <div style="flex:1">
-                                    <div class="mini-bar bright" style="width:60%"></div>
-                                    <div class="mini-bar" style="width:37%"></div>
-                                </div>
-                                <span class="mini-pill">History</span>
-                            </div>
-                        </div>
-                    </div>
+                    <div class="field field--clay project-visual" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Monthly progress</div><div class="scr__tabs"><span>Daily</span><span class="on">Monthly</span><span>Yearly</span></div><div class="scr__bars"><i style="height:35%"></i><i style="height:48%"></i><i style="height:44%"></i><i style="height:62%"></i><i style="height:58%"></i><i style="height:71%"></i><i style="height:66%"></i><i style="height:83%"></i><i style="height:78%"></i><i class="on" style="height:94%"></i></div><div class="scr__h">Activity</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span><div><b>Strength</b><small>Workout history</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Running</b><small>Workout history</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Heartbeat</b><small>Session summary</small></div></div><div class="scr__btn">Start workout</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">Your weekly movement</div><div class="scr__tabs"><span class="on">Daily</span><span>Monthly</span><span>Yearly</span></div><div class="scr__bars"><i style="height:28%"></i><i style="height:57%"></i><i style="height:40%"></i><i style="height:80%"></i><i style="height:54%"></i><i class="on" style="height:92%"></i><i style="height:68%"></i></div><div class="scr__h">History <small>This week</small></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Morning run</b><small>Distance and pace</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span><div><b>Strength</b><small>Upper body</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Heartbeat</b><small>Session summary</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Evening walk</b><small>Distance and pace</small></div></div></div></div></div></div>
                     <div class="project-info">
                         <div class="project-meta">
                             <span class="project-category">Health &amp; fitness</span>
@@ -182,27 +133,7 @@
 
                 <!-- 3. Tixora -->
                 <article class="project-card" data-category="ui" data-project="tixora">
-                    <div class="project-visual event-visual">
-                        <span class="visual-label"><i></i> Events experience</span>
-                        <div class="mini-window" aria-hidden="true">
-                            <div class="window-top"><span>TIXORA / DISCOVER</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                            <div class="event-poster">
-                                <div class="poster-art"></div>
-                                <div class="poster-copy">
-                                    <b>Make room for a new experience.</b>
-                                    <small>Explore events and what’s happening around you.</small>
-                                    <span class="poster-tag">DISCOVER EVENTS ↗</span>
-                                </div>
-                            </div>
-                            <div class="mini-row">
-                                <span class="mini-avatar">✦</span>
-                                <div style="flex:1">
-                                    <div class="mini-bar" style="width:76%"></div>
-                                    <div class="mini-bar bright" style="width:48%"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <div class="field field--sand project-visual" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">Make room for a new experience</div><svg class="scr__poster" viewBox="0 0 220 190" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="pa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7a2415"/><stop offset="1" stop-color="#e0785a"/></linearGradient></defs><path fill="url(#pa)" d="M0 0h220v190H0z"/><circle class="sun" cx="110" cy="112" r="54" fill="#f3c9b9"/><path class="beam-l" fill="#ffe9e0" opacity=".34" d="M34 0 78 190H16z"/><path class="beam-r" fill="#ffe9e0" opacity=".34" d="m186 0-44 190h62z"/><path fill="#1c0b08" d="M0 190v-34c8-9 18-9 25 0 6-15 22-15 28-1 7-12 23-11 28 2 6-17 25-18 31-1 7-13 23-13 29 1 6-14 23-13 28 0 7-11 20-10 25 1 6-8 18-8 26 0v32zM104 158V96l-8-26 5-2 9 22 9-22 5 2-8 26v62z"/><circle cx="110" cy="84" r="8" fill="#1c0b08"/></svg><div class="scr__h">What’s happening nearby</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Live music night</b><small>Main stage</small></div><span class="scr__pill">Tickets</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><b>Tech meetup</b><small>Community hall</small></div><span class="scr__pill">Tickets</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg></span><div><b>Art fair</b><small>City gallery</small></div><span class="scr__pill">Tickets</span></div></div></div></div><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Your ticket</div><svg class="scr__poster" viewBox="0 0 220 190" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="pb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7a2415"/><stop offset="1" stop-color="#e0785a"/></linearGradient></defs><path fill="url(#pb)" d="M0 0h220v190H0z"/><circle class="sun" cx="110" cy="112" r="54" fill="#f3c9b9"/><path class="beam-l" fill="#ffe9e0" opacity=".34" d="M34 0 78 190H16z"/><path class="beam-r" fill="#ffe9e0" opacity=".34" d="m186 0-44 190h62z"/><path fill="#1c0b08" d="M0 190v-34c8-9 18-9 25 0 6-15 22-15 28-1 7-12 23-11 28 2 6-17 25-18 31-1 7-13 23-13 29 1 6-14 23-13 28 0 7-11 20-10 25 1 6-8 18-8 26 0v32zM104 158V96l-8-26 5-2 9 22 9-22 5 2-8 26v62z"/><circle cx="110" cy="84" r="8" fill="#1c0b08"/></svg><div class="scr__h">Live music night</div><div class="scr__row"><div><small>Entry</small><b>General</b></div><div><small>Gate</small><b>B</b></div><div><small>Guests</small><b>2</b></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><b>Event reminders</b><small>Notifications on</small></div></div><div class="scr__btn">Show at entrance</div></div></div></div></div>
                     <div class="project-info">
                         <div class="project-meta">
                             <span class="project-category">Events &amp; discovery</span>
@@ -221,30 +152,7 @@
 
                 <!-- 4. Taskify -->
                 <article class="project-card" data-category="productivity" data-project="taskify">
-                    <div class="project-visual task-visual">
-                        <span class="visual-label"><i></i> Task management</span>
-                        <div class="mini-window" aria-hidden="true">
-                            <div class="window-top"><span>TASKIFY / MY TASKS</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                            <div class="mini-title">Make space for what matters.</div>
-                            <div class="mini-sub">A little structure goes a long way.</div>
-                            <div class="mini-row">
-                                <span class="mini-avatar">✓</span>
-                                <div style="flex:1">
-                                    <div class="mini-bar bright" style="width:65%"></div>
-                                    <div class="mini-bar" style="width:42%"></div>
-                                </div>
-                                <span class="mini-pill">Today</span>
-                            </div>
-                            <div class="mini-row">
-                                <span class="mini-avatar">◷</span>
-                                <div style="flex:1">
-                                    <div class="mini-bar" style="width:72%"></div>
-                                    <div class="mini-bar" style="width:50%"></div>
-                                </div>
-                            </div>
-                            <div class="task-progress"><i></i></div>
-                        </div>
-                    </div>
+                    <div class="field field--deep project-visual" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">New task</div><div class="scr__search">Review project notes</div><div class="scr__h">Category</div><div class="scr__tabs"><span class="on">Work</span><span>Home</span><span>Learning</span></div><div class="scr__h">Priority</div><div class="scr__tabs"><span>Low</span><span>Medium</span><span class="on">High</span></div><div class="scr__h">Theme</div><div class="scr__tabs"><span>Light</span><span class="on">Dark</span></div><div class="scr__btn">Add task</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Make space for what matters</div><div class="scr__tabs"><span class="on">Today</span><span>Work</span><span>Home</span></div><div class="scr__h">High priority</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Review project notes</b><small>Work, due today</small></div></div><div class="scr__row done"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Plan the week</b><small>Home, due today</small></div></div><div class="scr__h">Later</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Book appointment</b><small>Home, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Send update</b><small>Work, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Read an article</b><small>Learning, Friday</small></div></div></div></div></div></div>
                     <div class="project-info">
                         <div class="project-meta">
                             <span class="project-category">Productivity</span>
@@ -263,37 +171,7 @@
 
                 <!-- 5. GS Analyzer -->
                 <article class="project-card" data-category="ui" data-project="gs-analyzer">
-                    <div class="project-visual analyzer-visual">
-                        <span class="visual-label"><i></i> Desktop dashboard UI</span>
-                        <div class="mini-window wide" aria-hidden="true">
-                            <div class="window-top"><span>GS ANALYZER / SYSTEM OVERVIEW</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                            <div class="metrics-row">
-                                <div class="metric"><small>CPU LOAD</small><b>57.7%</b></div>
-                                <div class="metric"><small>MEMORY</small><b>12.8 GB</b></div>
-                                <div class="metric"><small>THERMAL</small><b>62°C</b></div>
-                            </div>
-                            <div class="analyzer-sparkline">
-                                <svg viewBox="0 0 220 34" preserveAspectRatio="none" focusable="false">
-                                    <defs>
-                                        <linearGradient id="gsSparkFill" x1="0" y1="0" x2="0" y2="1">
-                                            <stop offset="0%" stop-color="#e4c17b" stop-opacity="0.34"/>
-                                            <stop offset="100%" stop-color="#e4c17b" stop-opacity="0"/>
-                                        </linearGradient>
-                                    </defs>
-                                    <path d="M0 24 L18 20 L34 25 L52 13 L70 18 L88 9 L106 21 L126 15 L146 11 L166 19 L186 14 L204 16 L220 12 L220 34 L0 34 Z" fill="url(#gsSparkFill)"/>
-                                    <path d="M0 24 L18 20 L34 25 L52 13 L70 18 L88 9 L106 21 L126 15 L146 11 L166 19 L186 14 L204 16 L220 12" fill="none" stroke="#e4c17b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </div>
-                            <div class="mini-row">
-                                <span class="mini-avatar">⌘</span>
-                                <div style="flex:1">
-                                    <div class="mini-bar bright" style="width:76%"></div>
-                                    <div class="mini-bar" style="width:48%"></div>
-                                </div>
-                                <span class="mini-pill">RUNNING</span>
-                            </div>
-                        </div>
-                    </div>
+                    <div class="field field--clay project-visual" aria-hidden="true"><img class="shot" src="../assets/images/projects/gs-analyzer-ui.jpg" alt="" width="1088" height="793" loading="lazy"></div>
                     <div class="project-info">
                         <div class="project-meta">
                             <span class="project-category">UI / Developer tools</span>
@@ -315,13 +193,7 @@
             </div>
         </section>
 
-        <div class="section-divider" aria-hidden="true">
-            <span class="section-divider__line"></span>
-            <span class="section-divider__gem">✦</span>
-            <span class="section-divider__line"></span>
-        </div>
-
-        <section class="cta-section">
+        <section class="blush">
             <div class="wrapper">
                 <div class="cta-band">
                     <div>
@@ -334,7 +206,7 @@
         </section>
 
         <div aria-hidden="true" class="dialog-backdrop" id="projectDialog" role="presentation">
-            <section aria-describedby="dialogDescription" aria-labelledby="dialogTitle" aria-modal="true" class="dialog" role="dialog">
+            <section aria-describedby="dialogDescription" aria-labelledby="dialogTitle" aria-modal="true" class="dialog light" role="dialog">
                 <div class="dialog-top">
                     <div>
                         <div class="dialog-kicker" id="dialogKicker">Project details</div>
