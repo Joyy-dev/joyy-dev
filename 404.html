@@ -4,12 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page Not Found · joyy_dev</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
     <script src="assets/js/main.js" defer></script>
     <link rel="icon" href="favicon.png" type="image/png"/>
     <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
     <link rel="apple-touch-icon" href="favicon.png"/>
+    <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+    <script src="assets/js/motion.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
 </head>
 <body>
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
@@ -53,7 +57,7 @@
 
                 <div class="topnav__actions">
                     <a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="topnav__cta">
-                        Github
+                        GitHub
                     </a>
                 </div>
             </nav>
@@ -62,20 +66,14 @@
     </header>
 
     <main id="main">
-        <section class="section" style="padding-block: 8rem 4rem; text-align: center;">
+        <section class="not-found">
+                <div class="knot knot--hero" data-pose="loose" data-fit=".78"></div>
             <div class="wrapper">
-                <span style="font-size: 5rem; font-weight: 800; color: var(--c-accent); display: block; line-height: 1; margin-bottom: 1rem;">404</span>
-                <h1 style="font-size: 2.25rem; font-weight: 700; margin-bottom: 1rem;">Page Not Found</h1>
-                <p style="max-width: 500px; margin-inline: auto; margin-bottom: 2.5rem; color: var(--c-muted);">
-                    The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
-                </p>
-                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                    <a href="index.html" class="hero__btn hero__btn--primary" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.75rem; background: var(--c-accent); color: var(--c-background); border-radius: 8px; font-weight: 700;">
-                        <span>Return Home</span>
-                    </a>
-                    <a href="projects/index.html" class="hero__btn hero__btn--secondary" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.75rem; background: rgba(46, 15, 9, 0.58); border: 1px solid rgba(214, 184, 168, 0.25); color: var(--c-text); border-radius: 8px; font-weight: 600;">
-                        <span>View Projects</span>
-                    </a>
+                <h1>Page not found</h1>
+                <p class="lead">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+                <div class="hero-actions">
+                    <a href="index.html" class="button button-primary">Return home</a>
+                    <a href="projects/index.html" class="button button-ghost">View projects</a>
                 </div>
             </div>
         </section>

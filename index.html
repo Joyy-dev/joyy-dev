@@ -5,13 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Joy (@joyy-dev) — Flutter & Mobile UI Developer building clean cross-platform apps, responsive interfaces, and Firebase & API-powered user flows.">
     <title>joyy-dev · Flutter &amp; Mobile UI Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/home.style.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
     <script src="assets/js/main.js" defer></script>
     <link rel="icon" href="favicon.png" type="image/png"/>
     <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
     <link rel="apple-touch-icon" href="favicon.png"/>
+    <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+    <script src="assets/js/motion.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
 </head>
 
 <body>
@@ -58,7 +62,7 @@
 
                 <div class="topnav__actions">
                     <a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="topnav__cta">
-                        Github
+                        GitHub
                     </a>
                 </div>
             </nav>
@@ -68,716 +72,136 @@
         <div class="topnav__backdrop" aria-hidden="true"></div>
     </header>
 
-    <main id="main">
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="wrapper hero__wrapper">
-                
-                <!-- Left: Hero Text & Actions -->
-                <div class="hero__content">
-
-                    <!-- Availability Status Badge -->
-                    <div class="hero__badge">
-                        <span class="hero__badge-pulse" aria-hidden="true">
-                            <span class="hero__badge-dot"></span>
-                        </span>
-                        <span class="hero__badge-text">Available for Flutter &amp; mobile UI projects</span>
-                    </div>
-
-                    <!-- Main Heading -->
-                    <h1 class="hero__title">
-                        Mobile ideas,<br>
-                        built with<br>
-                        <span class="title-gradient">purpose.</span>
-                    </h1>
-
-                    <!-- Lead Paragraph -->
-                    <p class="hero__lead">
-                        I build clean, thoughtful Flutter experiences—from polished interfaces and clear architecture to app flows powered by authentication, data, and APIs.
-                    </p>
-
-                    <!-- Call To Action Buttons -->
-                    <div class="hero__cta-group">
-                        <a href="projects/index.html" class="hero__btn hero__btn--primary">
-                            <span>Explore my work</span>
-                            <svg class="hero__btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="7" y1="7" x2="17" y2="17"></line>
-                                <polyline points="17 7 17 17 7 17"></polyline>
-                            </svg>
-                        </a>
-                        <a href="#services" class="hero__btn hero__btn--secondary">
-                            <span>View services</span>
-                            <svg class="hero__btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="7" y1="17" x2="17" y2="7"></line>
-                                <polyline points="7 7 17 7 17 17"></polyline>
-                            </svg>
-                        </a>
-                    </div>
-
-                    <!-- Tech Stack & Profile Links -->
-                    <div class="hero__chips">
-                        <a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="hero__chip hero__chip--icon" aria-label="GitHub Profile" title="GitHub">
-                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/joyy-dev" target="_blank" rel="noopener noreferrer" class="hero__chip hero__chip--icon" aria-label="LinkedIn Profile" title="LinkedIn">
-                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-                        </a>
-                        <a href="https://www.upwork.com/freelancers/~014e041a7374a3113c?mp_source=share" target="_blank" rel="noopener noreferrer" class="hero__chip hero__chip--text-link" aria-label="Upwork Profile">
-                            <span>Upwork</span>
-                            <span aria-hidden="true">↗</span>
-                        </a>
-                        <div class="hero__chip hero__chip--badge">
-                            <span class="hero__chip-spark" aria-hidden="true">✦</span>
-                            <span>Flutter · Dart · Mobile UI</span>
+    <main id="main" class="home">
+        <section class="stage" id="home" aria-label="Introduction">
+            <div class="knot" data-pose="knot" data-fit=".66"></div>
+            <h1 class="stage__title"><span class="stage__w1"><span class="stage__l1">Mobile ideas,</span></span> <span class="stage__w2"><span class="stage__l2">built with purpose.</span></span></h1>
+            <div class="stage__copy">
+                <div class="hero__badge"><span class="hero__badge-dot" aria-hidden="true"></span><span>Available for Flutter &amp; mobile UI projects</span></div>
+                <p>I build clean, thoughtful Flutter experiences—from polished interfaces and clear architecture to app flows powered by authentication, data, and APIs.</p>
+                <div class="hero-actions">
+                    <a href="projects/index.html" class="button button-primary">Explore my work</a>
+                    <a href="#services" class="button button-ghost">View services</a>
+                </div>
+            </div>
+            <div class="stage__device" id="heroVisual"><div class="stage__phone"><div class="phone phone--front" id="phoneMockup"><div class="phone__body"><div class="scr">
+                    <div><small>Good morning,</small><div class="scr__t">Let’s make progress</div></div>
+                    <div class="mockup-goal-card">
+                        <div><span class="mockup-goal-card__tag">Your weekly goal</span><p class="mockup-goal-card__heading">Small steps.<br>Real progress.</p></div>
+                        <div class="mockup-goal-card__progress">
+                            <svg class="mockup-progress-ring" viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="23"/><circle class="mockup-progress-ring__fill" id="goalProgressRing" cx="29" cy="29" r="23"/></svg>
+                            <span class="mockup-progress-ring__text" id="goalProgressText">67%</span>
                         </div>
                     </div>
-                </div>
-
-                <!-- Right: Animated 3D Phone Mockup & Floating Cards -->
-                <div class="hero__visual" id="heroVisual">
-                    
-                    <!-- Ambient Cosmic Backlight Glow -->
-                    <div class="hero__glow hero__glow--primary" aria-hidden="true"></div>
-                    <div class="hero__glow hero__glow--secondary" aria-hidden="true"></div>
-                    <div class="hero__orbit-ring" aria-hidden="true"></div>
-
-                    <!-- Orbiting Badge: Stack Chips (Left) -->
-                    <div class="hero__float-stack">
-                        <span class="hero__pill">Flutter + Dart</span>
-                        <span class="hero__pill">Firebase</span>
-                        <span class="hero__pill">REST APIs</span>
-                    </div>
-
-                    <!-- Orbiting Card: Top Right (App Development) -->
-                    <div class="hero__card hero__card--top-right">
-                        <span class="hero__card-label">App development</span>
-                        <div class="hero__card-content">
-                            <span class="hero__card-icon" aria-hidden="true">⌘</span>
-                            <span class="hero__card-text">Flutter first</span>
-                        </div>
-                    </div>
-
-                    <!-- Orbiting Card: Bottom Left (Build Approach) -->
-                    <div class="hero__card hero__card--bottom-left">
-                        <span class="hero__card-label">Build approach</span>
-                        <div class="hero__card-content">
-                            <span class="hero__card-icon hero__card-icon--spin" aria-hidden="true">✳</span>
-                            <span class="hero__card-text">UI + functionality</span>
-                        </div>
-                    </div>
-
-                    <!-- Interactive Phone Mockup Chassis -->
-                    <div class="mockup-phone" id="phoneMockup">
-                        <!-- Outer hardware buttons -->
-                        <div class="mockup-phone__btn mockup-phone__btn--vol-up" aria-hidden="true"></div>
-                        <div class="mockup-phone__btn mockup-phone__btn--vol-down" aria-hidden="true"></div>
-                        <div class="mockup-phone__btn mockup-phone__btn--power" aria-hidden="true"></div>
-
-                        <!-- Phone Bezel & Screen -->
-                        <div class="mockup-phone__screen">
-                            
-                            <!-- Screen Glass Glare Shimmer -->
-                            <div class="mockup-phone__glare" aria-hidden="true"></div>
-
-                            <!-- Dynamic Island & Status Bar -->
-                            <div class="mockup-phone__status">
-                                <span class="mockup-phone__time">9:41</span>
-                                <div class="mockup-phone__island">
-                                    <span class="mockup-phone__camera"></span>
-                                </div>
-                                <div class="mockup-phone__icons" aria-hidden="true">
-                                    <span class="mockup-phone__signal">●●●</span>
-                                    <div class="mockup-phone__battery">
-                                        <div class="mockup-phone__battery-level"></div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Inside Phone App UI -->
-                            <div class="mockup-app">
-                                
-                                <!-- Greeting & Header -->
-                                <div class="mockup-app__header">
-                                    <span class="mockup-app__subtitle">Good morning,</span>
-                                    <h2 class="mockup-app__title">Let's make progress.</h2>
-                                </div>
-
-                                <!-- Weekly Goal Card with Animated Circular Progress -->
-                                <div class="mockup-goal-card">
-                                    <div class="mockup-goal-card__info">
-                                        <span class="mockup-goal-card__tag">YOUR WEEKLY GOAL</span>
-                                        <p class="mockup-goal-card__heading">Small steps.<br>Real progress.</p>
-                                    </div>
-                                    <div class="mockup-goal-card__progress">
-                                        <svg class="mockup-progress-ring" width="58" height="58" viewBox="0 0 58 58" aria-hidden="true">
-                                            <circle class="mockup-progress-ring__bg" cx="29" cy="29" r="23" />
-                                            <circle class="mockup-progress-ring__fill" id="goalProgressRing" cx="29" cy="29" r="23" />
-                                        </svg>
-                                        <span class="mockup-progress-ring__text" id="goalProgressText">75%</span>
-                                    </div>
-                                </div>
-
-                                <!-- Today's Focus Section -->
-                                <div class="mockup-tasks">
-                                    <div class="mockup-tasks__head">
-                                        <span class="mockup-tasks__title">Today's focus</span>
-                                        <span class="mockup-tasks__link">VIEW ALL ↗</span>
-                                    </div>
-
-                                    <ul class="mockup-tasks__list" role="list">
-                                        <!-- Task 1 (Interactive Clickable) -->
-                                        <li class="mockup-task-item is-checked" tabindex="0" role="checkbox" aria-checked="true">
-                                            <div class="mockup-task-item__check">
-                                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                            </div>
-                                            <div class="mockup-task-item__text">
-                                                <span class="mockup-task-item__name">Finish UI polish</span>
-                                                <span class="mockup-task-item__desc">Mobile application</span>
-                                            </div>
-                                        </li>
-
-                                        <!-- Task 2 (Interactive Clickable) -->
-                                        <li class="mockup-task-item is-checked" tabindex="0" role="checkbox" aria-checked="true">
-                                            <div class="mockup-task-item__check">
-                                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                            </div>
-                                            <div class="mockup-task-item__text">
-                                                <span class="mockup-task-item__name">Connect data flow</span>
-                                                <span class="mockup-task-item__desc">Backend integration</span>
-                                            </div>
-                                        </li>
-
-                                        <!-- Task 3 (Interactive Clickable) -->
-                                        <li class="mockup-task-item" tabindex="0" role="checkbox" aria-checked="false">
-                                            <div class="mockup-task-item__check">
-                                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-                                            </div>
-                                            <div class="mockup-task-item__text">
-                                                <span class="mockup-task-item__name">Review progress</span>
-                                                <span class="mockup-task-item__desc">Weekly overview</span>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </div>
-
-                                <!-- In-Phone Bottom Navigation Bar -->
-                                <div class="mockup-nav" aria-hidden="true">
-                                    <div class="mockup-nav__item">
-                                        <span class="mockup-nav__dot">○</span>
-                                        <span>Home</span>
-                                    </div>
-                                    <div class="mockup-nav__item is-active">
-                                        <span class="mockup-nav__icon">■</span>
-                                        <span>Projects</span>
-                                    </div>
-                                    <div class="mockup-nav__item">
-                                        <span class="mockup-nav__dot">●</span>
-                                        <span>Profile</span>
-                                    </div>
-                                </div>
-
-                            </div><!-- /.mockup-app -->
-
-                        </div><!-- /.mockup-phone__screen -->
-                    </div><!-- /.mockup-phone -->
-
-                </div><!-- /.hero__visual -->
-
-            </div><!-- /.wrapper.hero__wrapper -->
-        </section>
-
-        <section class="focus-fact">
-            <div class="wrapper focus-grid">
-                <div class="fact">
-                    <span class="fact__icon">◈</span>
-                    <div>
-                        <strong>Flutter & Dart</strong>
-                        <span>Cross-platform apps</span>
-                    </div>
-                </div>
-                <div class="fact">
-                    <span class="fact__icon">⬡</span>
-                    <div>
-                        <strong>App architecture</strong>
-                        <span>State & navigation</span>
-                    </div>
-                </div>
-                <div class="fact">
-                    <span class="fact__icon">◇</span>
-                    <div>
-                        <strong>Backend integration</strong>
-                        <span>Auth, APIs & data</span>
-                    </div>
-                </div>
-                <div class="fact">
-                    <span class="fact__icon">▣</span>
-                    <div>
-                        <strong>UI craft</strong>
-                        <span>Clear, usable screens</span>
-                    </div>
-                </div>
+                    <div class="scr__h">Today’s focus <small>Tap to tick off</small></div>
+                    <ul class="mockup-tasks__list">
+                        <li class="mockup-task-item scr__row is-checked" tabindex="0" role="checkbox" aria-checked="true"><span class="scr__box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Finish UI polish</b><small>Mobile application</small></div></li>
+                        <li class="mockup-task-item scr__row is-checked" tabindex="0" role="checkbox" aria-checked="true"><span class="scr__box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Connect data flow</b><small>Backend integration</small></div></li>
+                        <li class="mockup-task-item scr__row" tabindex="0" role="checkbox" aria-checked="false"><span class="scr__box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Review progress</b><small>Weekly overview</small></div></li>
+                    </ul>
+                    <div class="hero__week"><div class="scr__h">This week</div><div class="scr__bars"><i style="height:38%"></i><i style="height:62%"></i><i style="height:50%"></i><i style="height:84%"></i><i style="height:70%"></i><i class="on" style="height:96%"></i><i style="height:58%"></i></div></div>
+                    <div class="mockup-nav" aria-hidden="true"><span class="mockup-nav__item">Home</span><span class="mockup-nav__item is-active">Projects</span><span class="mockup-nav__item">Profile</span></div>
+                </div></div></div></div></div>
+            <div class="stage__facts">
+                <div class="fact"><strong>Flutter &amp; Dart</strong><span>Cross-platform apps</span></div>
+                <div class="fact"><strong>App architecture</strong><span>State &amp; navigation</span></div>
+                <div class="fact"><strong>Backend integration</strong><span>Auth, APIs &amp; data</span></div>
+                <div class="fact"><strong>UI craft</strong><span>Clear, usable screens</span></div>
             </div>
         </section>
 
-        <!-- Services Section -->
-        <section class="services" id="services" aria-labelledby="services-heading">
-            <div class="wrapper services__wrapper">
-                <div class="services__header">
-                    <div class="services__header-text">
-                        <span class="projects__label">
-                            <span class="projects__label-dash" aria-hidden="true"></span><span class="eyebrow-star" aria-hidden="true">✦</span>
-                            Services
-                        </span>
-                        <h2 class="projects__title" id="services-heading">
-                            Ways we can <span class="projects__title-gradient">work together.</span>
-                        </h2>
-                        <p class="services__subtitle">
-                            Focused Flutter development and mobile UI craft—from turning product designs into responsive screens to wiring real data flows.
-                        </p>
-                    </div>
-                    <a href="contact.html" class="projects__view-all">
-                        <span>Start a project</span>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <line x1="7" y1="17" x2="17" y2="7"></line>
-                            <polyline points="7 7 17 7 17 17"></polyline>
-                        </svg>
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee__band blush"><div class="marquee__row"><span>Flutter</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>Dart</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>Firebase</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>REST APIs</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>Riverpod</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>Provider</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>GetX</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg></div></div>
+            <div class="marquee__band marquee__band--clay"><div class="marquee__row"><span>Node.js</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>PostgreSQL</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>Prisma</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>Express.js</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>ThemeExtension</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg><span>GetStorage</span><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" aria-hidden="true"><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(20 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(110 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(200 50 50)"/><ellipse cx="50" cy="32" rx="17" ry="24" transform="rotate(290 50 50)"/></svg></div></div>
+        </div>
+
+        <section class="reel" id="projects" aria-labelledby="work-heading">
+            <div class="reel__track">
+                <div class="reel__intro">
+                    <h2 id="work-heading">Projects that turn ideas into experiences</h2>
+                    <p>Flutter work across service booking, fitness tracking, event experiences, productivity, and desktop tooling.</p>
+                    <a href="projects/index.html" class="button button-ghost">View all projects</a>
+                </div>
+                <a class="panel panel--night" href="projects/gs-analyzer.html" data-cursor="View">
+                        <span class="panel__ghost" aria-hidden="true">GS Analyzer</span>
+                        <div class="panel__art" aria-hidden="true"><img class="shot" src="assets/images/projects/gs-analyzer-ui.jpg" alt="" width="1088" height="793" loading="lazy"></div>
+                        <div class="panel__copy"><h3>GS Analyzer</h3><p>Frontend Developer contribution to Olowogoke Iseoluwa’s Flutter desktop system-monitoring dashboard with CPU/memory telemetry, process explorer, and thermal panels.</p><span>Flutter, Riverpod, ThemeExtension</span></div>
                     </a>
-                </div>
-
-                <div class="services__grid">
-                    <!-- Service 1 -->
-                    <article class="service-card" data-reveal>
-                        <div class="service-card__top">
-                            <div class="service-card__icon" aria-hidden="true">
-                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
-                                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                                </svg>
-                            </div>
-                            <span class="service-card__num" aria-hidden="true">01</span>
-                        </div>
-                        <h3 class="service-card__title">Flutter Apps &amp; Architecture</h3>
-                        <p class="service-card__desc">
-                            Cross-platform Android &amp; iOS apps built in Flutter and Dart with clean state management and maintainable structure.
-                        </p>
-                        <ul class="service-card__list">
-                            <li>Cross-platform Android &amp; iOS codebase</li>
-                            <li>Clean state with Provider, Riverpod, or GetX</li>
-                            <li>Feature-first, scalable folder structure</li>
-                        </ul>
-                        <div class="service-card__footer">
-                            <div class="service-card__tags">
-                                <span class="project-card__tag">Flutter</span>
-                                <span class="project-card__tag">Dart</span>
-                                <span class="project-card__tag">Riverpod</span>
-                            </div>
-                            <a href="contact.html" class="service-card__link">
-                                Inquire <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Service 2 -->
-                    <article class="service-card" data-reveal>
-                        <div class="service-card__top">
-                            <div class="service-card__icon service-card__icon--secondary" aria-hidden="true">
-                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-                                    <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-                                    <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-                                    <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
-                                </svg>
-                            </div>
-                            <span class="service-card__num" aria-hidden="true">02</span>
-                        </div>
-                        <h3 class="service-card__title">Mobile UI &amp; Design-to-Code</h3>
-                        <p class="service-card__desc">
-                            Translating Figma mockups or product ideas into responsive Flutter screens with custom themes and reusable widgets.
-                        </p>
-                        <ul class="service-card__list">
-                            <li>Pixel-accurate screen implementation</li>
-                            <li>Light &amp; dark mode with ThemeExtension</li>
-                            <li>Interactive charts, cards &amp; empty states</li>
-                        </ul>
-                        <div class="service-card__footer">
-                            <div class="service-card__tags">
-                                <span class="project-card__tag">Mobile UI</span>
-                                <span class="project-card__tag">ThemeExtension</span>
-                            </div>
-                            <a href="contact.html" class="service-card__link">
-                                Inquire <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Service 3 -->
-                    <article class="service-card" data-reveal>
-                        <div class="service-card__top">
-                            <div class="service-card__icon" aria-hidden="true">
-                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                                    <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
-                                    <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
-                                    <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
-                                </svg>
-                            </div>
-                            <span class="service-card__num" aria-hidden="true">03</span>
-                        </div>
-                        <h3 class="service-card__title">Firebase &amp; API Integration</h3>
-                        <p class="service-card__desc">
-                            Connecting Flutter screens to real backend services for accounts, live data, local preferences, and user alerts.
-                        </p>
-                        <ul class="service-card__list">
-                            <li>Firebase Authentication &amp; Cloud Firestore</li>
-                            <li>REST API integration &amp; data modeling</li>
-                            <li>Push notifications (FCM) &amp; GetStorage</li>
-                        </ul>
-                        <div class="service-card__footer">
-                            <div class="service-card__tags">
-                                <span class="project-card__tag">Firebase</span>
-                                <span class="project-card__tag">REST APIs</span>
-                                <span class="project-card__tag">FCM</span>
-                            </div>
-                            <a href="contact.html" class="service-card__link">
-                                Inquire <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
-                <!-- Engagement Strip -->
-                <div class="services__strip" data-reveal>
-                    <div class="services__strip-info">
-                        <span class="services__strip-dot" aria-hidden="true"></span>
-                        <p><strong>Flexible engagement:</strong> Available for freelance projects, UI sprints, and remote mobile collaboration.</p>
-                    </div>
-                    <div class="services__strip-actions">
-                        <a href="https://www.upwork.com/freelancers/~014e041a7374a3113c?mp_source=share" target="_blank" rel="noopener noreferrer" class="services__strip-link">
-                            Hire on Upwork <span aria-hidden="true">↗</span>
-                        </a>
-                        <a href="contact.html" class="services__strip-link services__strip-link--accent">
-                            Send a message <span aria-hidden="true">→</span>
-                        </a>
-                    </div>
-                </div>
+                <a class="panel blush" href="projects/localfixers.html" data-cursor="View">
+                        <span class="panel__ghost" aria-hidden="true">LocalFixers</span>
+                        <div class="panel__art" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Find help for your next task</div><div class="scr__search">Search services</div><div class="scr__cats"><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.7-.3-.3-2.7z"/></svg></span>Repairs</span><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>Electric</span><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/></svg></span>Plumbing</span><span><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg></span>Cleaning</span></div><div class="scr__h">Local professionals</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/></svg></span><div><b>Plumbing</b><small>Leaks and fittings</small></div><span class="scr__pill">Book</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><b>Electrical</b><small>Wiring and lights</small></div><span class="scr__pill">Book</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg></span><div><b>Home cleaning</b><small>One-off or weekly</small></div><span class="scr__pill">Book</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.7-.3-.3-2.7z"/></svg></span><div><b>General repairs</b><small>Doors, shelves, locks</small></div><span class="scr__pill">Book</span></div></div></div></div><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">Choose a time</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/></svg></span><div><b>Plumbing</b><small>Leaks and fittings</small></div></div><div class="scr__h">Date</div><div class="scr__cal"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span class="on">16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span></div><div class="scr__h">Time</div><div class="scr__tabs"><span>9:00</span><span class="on">11:30</span><span>14:00</span></div><div class="scr__btn">Request booking</div></div></div></div></div>
+                        <div class="panel__copy"><h3>LocalFixers</h3><p>A service-booking app concept designed to connect people with local professionals through a straightforward flow.</p><span>Flutter, Provider, Firebase</span></div>
+                    </a>
+                <a class="panel panel--clay" href="projects/workout-tracker.html" data-cursor="View">
+                        <span class="panel__ghost" aria-hidden="true">Workout Tracker</span>
+                        <div class="panel__art" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Monthly progress</div><div class="scr__tabs"><span>Daily</span><span class="on">Monthly</span><span>Yearly</span></div><div class="scr__bars"><i style="height:35%"></i><i style="height:48%"></i><i style="height:44%"></i><i style="height:62%"></i><i style="height:58%"></i><i style="height:71%"></i><i style="height:66%"></i><i style="height:83%"></i><i style="height:78%"></i><i class="on" style="height:94%"></i></div><div class="scr__h">Activity</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span><div><b>Strength</b><small>Workout history</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Running</b><small>Workout history</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Heartbeat</b><small>Session summary</small></div></div><div class="scr__btn">Start workout</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">Your weekly movement</div><div class="scr__tabs"><span class="on">Daily</span><span>Monthly</span><span>Yearly</span></div><div class="scr__bars"><i style="height:28%"></i><i style="height:57%"></i><i style="height:40%"></i><i style="height:80%"></i><i style="height:54%"></i><i class="on" style="height:92%"></i><i style="height:68%"></i></div><div class="scr__h">History <small>This week</small></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Morning run</b><small>Distance and pace</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span><div><b>Strength</b><small>Upper body</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Heartbeat</b><small>Session summary</small></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><b>Evening walk</b><small>Distance and pace</small></div></div></div></div></div></div>
+                        <div class="panel__copy"><h3>Workout Tracker</h3><p>A fitness app with profile data, workout history, and charts to review progress over daily, monthly, and yearly views.</p><span>Flutter, Provider, Firebase, fl_chart</span></div>
+                    </a>
+                <a class="panel blush panel--sand" href="projects/tixora.html" data-cursor="View">
+                        <span class="panel__ghost" aria-hidden="true">Tixora</span>
+                        <div class="panel__art" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">Make room for a new experience</div><svg class="scr__poster" viewBox="0 0 220 190" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="pa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7a2415"/><stop offset="1" stop-color="#e0785a"/></linearGradient></defs><path fill="url(#pa)" d="M0 0h220v190H0z"/><circle class="sun" cx="110" cy="112" r="54" fill="#f3c9b9"/><path class="beam-l" fill="#ffe9e0" opacity=".34" d="M34 0 78 190H16z"/><path class="beam-r" fill="#ffe9e0" opacity=".34" d="m186 0-44 190h62z"/><path fill="#1c0b08" d="M0 190v-34c8-9 18-9 25 0 6-15 22-15 28-1 7-12 23-11 28 2 6-17 25-18 31-1 7-13 23-13 29 1 6-14 23-13 28 0 7-11 20-10 25 1 6-8 18-8 26 0v32zM104 158V96l-8-26 5-2 9 22 9-22 5 2-8 26v62z"/><circle cx="110" cy="84" r="8" fill="#1c0b08"/></svg><div class="scr__h">What’s happening nearby</div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S3 14.5 3 8.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.6C21 14.500 12 20 12 20z"/></svg></span><div><b>Live music night</b><small>Main stage</small></div><span class="scr__pill">Tickets</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><b>Tech meetup</b><small>Community hall</small></div><span class="scr__pill">Tickets</span></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg></span><div><b>Art fair</b><small>City gallery</small></div><span class="scr__pill">Tickets</span></div></div></div></div><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Your ticket</div><svg class="scr__poster" viewBox="0 0 220 190" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="pb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7a2415"/><stop offset="1" stop-color="#e0785a"/></linearGradient></defs><path fill="url(#pb)" d="M0 0h220v190H0z"/><circle class="sun" cx="110" cy="112" r="54" fill="#f3c9b9"/><path class="beam-l" fill="#ffe9e0" opacity=".34" d="M34 0 78 190H16z"/><path class="beam-r" fill="#ffe9e0" opacity=".34" d="m186 0-44 190h62z"/><path fill="#1c0b08" d="M0 190v-34c8-9 18-9 25 0 6-15 22-15 28-1 7-12 23-11 28 2 6-17 25-18 31-1 7-13 23-13 29 1 6-14 23-13 28 0 7-11 20-10 25 1 6-8 18-8 26 0v32zM104 158V96l-8-26 5-2 9 22 9-22 5 2-8 26v62z"/><circle cx="110" cy="84" r="8" fill="#1c0b08"/></svg><div class="scr__h">Live music night</div><div class="scr__row"><div><small>Entry</small><b>General</b></div><div><small>Gate</small><b>B</b></div><div><small>Guests</small><b>2</b></div></div><div class="scr__row"><span class="scr__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><b>Event reminders</b><small>Notifications on</small></div></div><div class="scr__btn">Show at entrance</div></div></div></div></div>
+                        <div class="panel__copy"><h3>Tixora</h3><p>An event-focused mobile experience exploring a distinctive dark visual identity and authentication-driven app flows.</p><span>Flutter, Firebase Auth, Notifications</span></div>
+                    </a>
+                <a class="panel panel--deep" href="projects/taskify.html" data-cursor="View">
+                        <span class="panel__ghost" aria-hidden="true">Taskify</span>
+                        <div class="panel__art" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">New task</div><div class="scr__search">Review project notes</div><div class="scr__h">Category</div><div class="scr__tabs"><span class="on">Work</span><span>Home</span><span>Learning</span></div><div class="scr__h">Priority</div><div class="scr__tabs"><span>Low</span><span>Medium</span><span class="on">High</span></div><div class="scr__h">Theme</div><div class="scr__tabs"><span>Light</span><span class="on">Dark</span></div><div class="scr__btn">Add task</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Make space for what matters</div><div class="scr__tabs"><span class="on">Today</span><span>Work</span><span>Home</span></div><div class="scr__h">High priority</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Review project notes</b><small>Work, due today</small></div></div><div class="scr__row done"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Plan the week</b><small>Home, due today</small></div></div><div class="scr__h">Later</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Book appointment</b><small>Home, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Send update</b><small>Work, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Read an article</b><small>Learning, Friday</small></div></div></div></div></div></div>
+                        <div class="panel__copy"><h3>Taskify</h3><p>A task-management app concept with categories, priorities, due dates, and preferences for dark and light themes.</p><span>Flutter, GetX, GetStorage</span></div>
+                    </a>
             </div>
+            <div class="reel__bar" aria-hidden="true"><i></i></div>
         </section>
 
-        <div class="section-divider" aria-hidden="true">
-            <span class="section-divider__line"></span>
-            <span class="section-divider__gem">✦</span>
-            <span class="section-divider__line"></span>
-        </div>
-
-        <section class="projects" id="projects">
-            <div class="wrapper projects__wrapper">
-
-                <!-- Section Header -->
-                <div class="projects__header">
-                    <div class="projects__header-text">
-                        <span class="projects__label">
-                            <span class="projects__label-dash" aria-hidden="true"></span><span class="eyebrow-star" aria-hidden="true">✦</span>
-                            Selected work
-                        </span>
-                        <h2 class="projects__title">
-                            Projects that turn ideas<br>into <span class="projects__title-gradient">experiences.</span>
-                        </h2>
-                        <p class="projects__subtitle">
-                            A few Flutter projects exploring service booking, fitness tracking, and event experiences.
-                        </p>
-                    </div>
-                    <a href="projects/index.html" class="projects__view-all">
-                        <span>View all projects</span>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <line x1="7" y1="17" x2="17" y2="7"></line>
-                            <polyline points="7 7 17 7 17 17"></polyline>
-                        </svg>
-                    </a>
-                </div>
-
-                <!-- Project Cards Grid -->
-                <div class="projects__grid">
-
-                    <!-- Card 1: LocalFixers -->
-                    <article class="project-card" data-reveal>
-                        <div class="project-card__preview">
-                            <div class="project-card__badge">
-                                <span class="project-card__badge-dot" aria-hidden="true"></span>
-                                Service marketplace
-                            </div>
-                            <div class="mini-window wide" aria-hidden="true">
-                                <div class="window-top"><span>LOCALFIXERS / EXPLORE</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                                <div class="mini-title">Find help for your next task</div>
-                                <div class="mini-sub">Trusted local professionals, all in one place.</div>
-                                <div class="mini-row">
-                                    <span class="mini-avatar">⌂</span>
-                                    <div style="flex:1">
-                                        <div class="mini-bar bright" style="width:68%"></div>
-                                        <div class="mini-bar" style="width:43%"></div>
-                                    </div>
-                                    <span class="mini-pill">Available</span>
-                                </div>
-                                <div class="mini-row">
-                                    <span class="mini-avatar">✦</span>
-                                    <div style="flex:1">
-                                        <div class="mini-bar" style="width:72%"></div>
-                                        <div class="mini-bar" style="width:48%"></div>
-                                    </div>
-                                    <span class="mini-pill">Book</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card__body">
-                            <div class="project-card__meta">
-                                <span class="project-card__category project-card__category--services">Services</span>
-                                <span class="project-card__type">Featured</span>
-                            </div>
-                            <h3 class="project-card__name">LocalFixers</h3>
-                            <p class="project-card__desc">A service-booking app concept designed to connect people with local professionals through a straightforward flow.</p>
-                            <div class="project-card__tags">
-                                <span class="project-card__tag">Flutter</span>
-                                <span class="project-card__tag">Provider</span>
-                                <span class="project-card__tag">Firebase</span>
-                            </div>
-                            <a href="projects/localfixers.html" class="project-card__link">
-                                Explore project <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Card 2: Workout Tracker -->
-                    <article class="project-card" data-reveal>
-                        <div class="project-card__preview project-card__preview--workout">
-                            <div class="project-card__badge">
-                                <span class="project-card__badge-dot" aria-hidden="true"></span>
-                                Fitness tracking
-                            </div>
-                            <div class="mini-window" aria-hidden="true">
-                                <div class="window-top"><span>MY ACTIVITY</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                                <div class="mini-title">Your weekly movement</div>
-                                <div class="mini-sub">Consistency makes the difference.</div>
-                                <div class="workout-chart">
-                                    <i style="height:28%"></i>
-                                    <i style="height:57%"></i>
-                                    <i style="height:40%"></i>
-                                    <i style="height:80%"></i>
-                                    <i style="height:54%"></i>
-                                    <i style="height:92%"></i>
-                                    <i style="height:68%"></i>
-                                </div>
-                                <div class="mini-row">
-                                    <span class="mini-avatar">↗</span>
-                                    <div style="flex:1">
-                                        <div class="mini-bar bright" style="width:60%"></div>
-                                        <div class="mini-bar" style="width:37%"></div>
-                                    </div>
-                                    <span class="mini-pill">History</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card__body">
-                            <div class="project-card__meta">
-                                <span class="project-card__category project-card__category--health">Health & Fitness</span>
-                                <span class="project-card__type">App project</span>
-                            </div>
-                            <h3 class="project-card__name">Workout Tracker</h3>
-                            <p class="project-card__desc">A fitness app with profile data, workout history, and charts to review progress over daily, monthly, and yearly views.</p>
-                            <div class="project-card__tags">
-                                <span class="project-card__tag">Flutter</span>
-                                <span class="project-card__tag">Provider</span>
-                                <span class="project-card__tag">Firebase</span>
-                                <span class="project-card__tag">fl_chart</span>
-                            </div>
-                            <a href="projects/workout-tracker.html" class="project-card__link">
-                                Explore project <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Card 3: Tixora -->
-                    <article class="project-card" data-reveal>
-                        <div class="project-card__preview project-card__preview--event">
-                            <div class="project-card__badge">
-                                <span class="project-card__badge-dot" aria-hidden="true"></span>
-                                Events experience
-                            </div>
-                            <div class="mini-window" aria-hidden="true">
-                                <div class="window-top"><span>TIXORA / DISCOVER</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-                                <div class="event-poster">
-                                    <div class="poster-art"></div>
-                                    <div class="poster-copy">
-                                        <b>Make room for a new experience.</b>
-                                        <small>Explore events and what’s happening around you.</small>
-                                        <span class="poster-tag">DISCOVER EVENTS ↗</span>
-                                    </div>
-                                </div>
-                                <div class="mini-row">
-                                    <span class="mini-avatar">✦</span>
-                                    <div style="flex:1">
-                                        <div class="mini-bar" style="width:76%"></div>
-                                        <div class="mini-bar bright" style="width:48%"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card__body">
-                            <div class="project-card__meta">
-                                <span class="project-card__category project-card__category--events">Events & Discovery</span>
-                                <span class="project-card__type">App concept</span>
-                            </div>
-                            <h3 class="project-card__name">Tixora</h3>
-                            <p class="project-card__desc">An event-focused mobile experience exploring a distinctive dark visual identity and authentication-driven app flows.</p>
-                            <div class="project-card__tags">
-                                <span class="project-card__tag">Flutter</span>
-                                <span class="project-card__tag">Firebase Auth</span>
-                                <span class="project-card__tag">Notifications</span>
-                            </div>
-                            <a href="projects/tixora.html" class="project-card__link">
-                                Explore project <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                </div><!-- /.projects__grid -->
-            </div><!-- /.wrapper -->
-        </section>
-
-        <div class="section-divider" aria-hidden="true">
-            <span class="section-divider__line"></span>
-            <span class="section-divider__gem">✦</span>
-            <span class="section-divider__line"></span>
-        </div>
-
-        <!-- From the Blog Section -->
-        <section class="home-blog" id="blog">
-            <div class="wrapper home-blog__wrapper">
-
-                <!-- Section Header -->
-                <div class="home-blog__header">
-                    <div class="home-blog__header-text">
-                        <span class="projects__label">
-                            <span class="projects__label-dash" aria-hidden="true"></span><span class="eyebrow-star" aria-hidden="true">✦</span>
-                            From the blog
-                        </span>
-                        <h2 class="projects__title">
-                            Notes from the <span class="projects__title-gradient">build process.</span>
-                        </h2>
-                        <p class="home-blog__subtitle">
-                            Practical notes about Flutter, app architecture, interface details, and lessons learned while building.
-                        </p>
-                    </div>
-                    <a href="blog/index.html" class="projects__view-all">
-                        <span>Visit the blog</span>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <line x1="7" y1="17" x2="17" y2="7"></line>
-                            <polyline points="7 7 17 7 17 17"></polyline>
-                        </svg>
-                    </a>
-                </div>
-
-                <!-- Blog Cards Grid -->
-                <div class="home-blog__grid">
-
-                    <!-- Blog Card 1 -->
-                    <article class="home-blog-card" data-reveal>
-                        <div class="home-blog-card__banner home-blog-card__banner--notes">
-                            <div class="home-blog-card__rings" aria-hidden="true"></div>
-                            <span class="home-blog-card__category home-blog-card__category--notes">Flutter architecture</span>
-                            <p class="home-blog-card__banner-title">Structure Flutter projects for scalability</p>
-                            <span class="home-blog-card__brace" aria-hidden="true">{}</span>
-                        </div>
-                        <div class="home-blog-card__body">
-                            <div class="home-blog-card__meta">
-                                <span>15 min read</span>
-                            </div>
-                            <h3 class="home-blog-card__title">How to Structure a Flutter Project for Scalability</h3>
-                            <p class="home-blog-card__desc">
-                                A practical guide to Clean Architecture, feature-first folders, dependency injection, and testing with a full product catalog example.
-                            </p>
-                            <a href="blog/flutter-project-structure/index.html" class="project-card__link">
-                                Read article <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Blog Card 2 -->
-                    <article class="home-blog-card" data-reveal>
-                        <div class="home-blog-card__banner home-blog-card__banner--state">
-                            <div class="home-blog-card__rings" aria-hidden="true"></div>
-                            <span class="home-blog-card__category home-blog-card__category--state">State management</span>
-                            <p class="home-blog-card__banner-title">Provider vs Riverpod vs BLoC vs GetX</p>
-                            <span class="home-blog-card__brace" aria-hidden="true">{}</span>
-                        </div>
-                        <div class="home-blog-card__body">
-                            <div class="home-blog-card__meta">
-                                <span>10 min read</span>
-                            </div>
-                            <h3 class="home-blog-card__title">Provider vs Riverpod vs BLoC vs GetX in Flutter</h3>
-                            <p class="home-blog-card__desc">
-                                Compare four Flutter state management solutions with concise Dart examples, scalability trade-offs, and a practical decision framework.
-                            </p>
-                            <a href="blog/flutter-state-management/index.html" class="project-card__link">
-                                Read article <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Blog Card 3 -->
-                    <article class="home-blog-card" data-reveal>
-                        <div class="home-blog-card__banner home-blog-card__banner--workflow">
-                            <div class="home-blog-card__rings" aria-hidden="true"></div>
-                            <span class="home-blog-card__category home-blog-card__category--workflow">Build workflow</span>
-                            <p class="home-blog-card__banner-title">Practical lessons from building Taskify</p>
-                            <span class="home-blog-card__brace" aria-hidden="true">{}</span>
-                        </div>
-                        <div class="home-blog-card__body">
-                            <div class="home-blog-card__meta">
-                                <span>6 min read</span>
-                            </div>
-                            <h3 class="home-blog-card__title">Practical lessons from building Taskify</h3>
-                            <p class="home-blog-card__desc">
-                                Notes on organizing categories, priorities, theme preferences, and clean Flutter UI flows while building Taskify.
-                            </p>
-                            <a href="blog/lessons-from-building-taskify/index.html" class="project-card__link">
-                                Read article <span aria-hidden="true">→</span>
-                            </a>
-                        </div>
-                    </article>
-
-                </div><!-- /.home-blog__grid -->
-            </div><!-- /.wrapper -->
-        </section>
-
-        <div class="section-divider" aria-hidden="true">
-            <span class="section-divider__line"></span>
-            <span class="section-divider__gem">✦</span>
-            <span class="section-divider__line"></span>
-        </div>
-
-        <!-- Collaboration CTA Banner Section -->
-        <section class="home-cta" aria-labelledby="home-cta-title">
+        <section class="explode" id="services" aria-labelledby="services-heading">
             <div class="wrapper">
-                <div class="home-cta__card" data-reveal>
-                    <div class="home-cta__author">
-                        <img src="assets/images/profile/joy-portrait.jpg" alt="Portrait of Joy (@joyy-dev)" class="home-cta__avatar" width="68" height="68" loading="lazy">
-                        <div class="home-cta__content">
-                            <h2 class="home-cta__title" id="home-cta-title">Have an idea worth building?</h2>
-                            <p class="home-cta__desc">Share your Flutter app idea, UI designs, or collaboration goals—let’s build something worth using.</p>
-                        </div>
-                    </div>
-                    <div class="home-cta__actions">
-                        <a href="contact.html" class="hero__btn hero__btn--primary home-cta__btn">
-                            <span>Let's connect</span>
-                            <svg class="hero__btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="7" y1="17" x2="17" y2="7"></line>
-                                <polyline points="7 7 17 7 17 17"></polyline>
-                            </svg>
-                        </a>
-                        <a href="assets/files/resume.pdf" download="Joy-Temitope-Oderinde-Resume.pdf" class="hero__btn hero__btn--secondary home-cta__btn">
-                            <span>Resume (PDF)</span>
-                        </a>
+                <h2 id="services-heading">Ways we can work together</h2>
+                <div class="explode__grid">
+                    <div class="explode__visual"><div class="stack" aria-hidden="true">
+                        <div class="stack__layer l-data" data-step="2"><svg viewBox="0 0 260 540" fill="none"><rect x="1" y="1" width="258" height="538" rx="34" fill="#3c1510" stroke="#b8462f" stroke-width="2"/>
+<g stroke="#f3c9b9" stroke-opacity=".28" stroke-width="2"><path d="M130 150V260M130 260H60V350M130 260h70v90M130 260v170"/></g>
+<g class="flow" stroke="#ff9a78" stroke-width="4" stroke-linecap="round"><path d="M130 150V260H60v90"/><path d="M130 150V260h70v90"/><path d="M130 150v280"/></g>
+<g fill="#b8462f" stroke="#f3c9b9" stroke-width="2"><path d="M80 76v64c0 12 22 20 50 20s50-8 50-20V76"/><ellipse cx="130" cy="76" rx="50" ry="19"/><path d="M80 108c0 12 22 20 50 20s50-8 50-20" fill="none"/></g>
+<g fill="#2a0b07" stroke="#f3c9b9" stroke-width="2"><rect x="22" y="350" width="76" height="60" rx="16"/><rect x="162" y="350" width="76" height="60" rx="16"/><rect x="82" y="430" width="96" height="64" rx="16"/></g>
+<g fill="#fff7f3" font-family="Host Grotesk,sans-serif" font-size="17" font-weight="600" text-anchor="middle"><text x="60" y="386">Auth</text><text x="200" y="386">FCM</text><text x="130" y="468">REST</text></g></svg><b>Firebase and APIs</b></div><div class="stack__layer l-state" data-step="1"><svg viewBox="0 0 260 540" fill="none"><rect x="1" y="1" width="258" height="538" rx="34" fill="#b8462f" fill-opacity=".86" stroke="#ffb79f" stroke-width="2"/><g stroke="#ffe1d6" stroke-opacity=".5" stroke-width="2"><path d="M130 90L64 200"/><path d="M130 90L196 200"/><path d="M64 200L64 330"/><path d="M196 200L196 330"/><path d="M64 200L196 330"/><path d="M64 330L130 440"/><path d="M196 330L130 440"/></g><g class="flow" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M130 90L64 200"/><path d="M64 200L64 330"/><path d="M64 200L196 330"/></g><circle class="node" style="--n:0" cx="130" cy="90" r="30" fill="#2a0b07" stroke="#ffe1d6" stroke-width="3"/><circle cx="130" cy="90" r="8" fill="#f3c9b9"/><circle class="node" style="--n:1" cx="64" cy="200" r="23" fill="#2a0b07" stroke="#ffe1d6" stroke-width="3"/><circle cx="64" cy="200" r="8" fill="#f3c9b9"/><circle class="node" style="--n:2" cx="196" cy="200" r="23" fill="#2a0b07" stroke="#ffe1d6" stroke-width="3"/><circle cx="196" cy="200" r="8" fill="#f3c9b9"/><circle class="node" style="--n:3" cx="64" cy="330" r="23" fill="#2a0b07" stroke="#ffe1d6" stroke-width="3"/><circle cx="64" cy="330" r="8" fill="#f3c9b9"/><circle class="node" style="--n:4" cx="196" cy="330" r="23" fill="#2a0b07" stroke="#ffe1d6" stroke-width="3"/><circle cx="196" cy="330" r="8" fill="#f3c9b9"/><circle class="node" style="--n:5" cx="130" cy="440" r="30" fill="#2a0b07" stroke="#ffe1d6" stroke-width="3"/><circle cx="130" cy="440" r="8" fill="#f3c9b9"/></svg><b>State and architecture</b></div><div class="stack__layer l-wire" data-step="0"><svg viewBox="0 0 260 540" fill="none"><rect x="1" y="1" width="258" height="538" rx="34" fill="#f3c9b9" fill-opacity=".82" stroke="#fff" stroke-width="2"/>
+<g class="wire" stroke="#8c2b17" stroke-width="2.500" stroke-dasharray="7 6"><rect x="22" y="58" width="150" height="26" rx="8"/><rect x="22" y="102" width="216" height="96" rx="20"/><circle cx="196" cy="150" r="28"/><rect x="22" y="220" width="216" height="52" rx="14"/><rect x="22" y="284" width="216" height="52" rx="14"/><rect x="22" y="348" width="216" height="52" rx="14"/><rect x="22" y="470" width="216" height="44" rx="22"/></g></svg><b>Widget tree</b></div><div class="stack__layer l-ui" data-step="0"><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Make space for what matters</div><div class="scr__tabs"><span class="on">Today</span><span>Work</span><span>Home</span></div><div class="scr__h">High priority</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Review project notes</b><small>Work, due today</small></div></div><div class="scr__row done"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Plan the week</b><small>Home, due today</small></div></div><div class="scr__h">Later</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Book appointment</b><small>Home, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Send update</b><small>Work, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Read an article</b><small>Learning, Friday</small></div></div></div></div></div><b>Mobile UI</b></div>
+                        <i class="beam" style="left:14%;top:8%"></i><i class="beam" style="left:86%;top:8%"></i><i class="beam" style="left:14%;top:92%"></i><i class="beam" style="left:86%;top:92%"></i>
+                    </div></div>
+                    <div class="explode__steps">
+                        <article class="layer-step service"><h3>Mobile UI &amp; Design-to-Code</h3><p>Translating Figma mockups or product ideas into responsive Flutter screens with custom themes and reusable widgets.</p><ul><li>Pixel-accurate screen implementation</li><li>Light &amp; dark mode with ThemeExtension</li><li>Interactive charts, cards &amp; empty states</li></ul></article>
+                        <article class="layer-step service"><h3>Flutter Apps &amp; Architecture</h3><p>Cross-platform Android &amp; iOS apps built in Flutter and Dart with clean state management and maintainable structure.</p><ul><li>Cross-platform Android &amp; iOS codebase</li><li>Clean state with Provider, Riverpod, or GetX</li><li>Feature-first, scalable folder structure</li></ul></article>
+                        <article class="layer-step service"><h3>Firebase &amp; API Integration</h3><p>Connecting Flutter screens to real backend services for accounts, live data, local preferences, and user alerts.</p><ul><li>Firebase Authentication &amp; Cloud Firestore</li><li>REST API integration &amp; data modeling</li><li>Push notifications (FCM) &amp; GetStorage</li></ul></article>
                     </div>
                 </div>
+                <div class="services__strip">
+                    <p><strong>Flexible engagement.</strong> Available for freelance projects, UI sprints, and remote mobile collaboration.</p>
+                    <div><a href="contact.html" class="button button-primary">Start a project</a><a href="https://www.upwork.com/freelancers/~014e041a7374a3113c?mp_source=share" target="_blank" rel="noopener noreferrer" class="button button-ghost">Hire on Upwork</a></div>
+                </div>
             </div>
+        </section>
+
+        <section class="writing" id="blog" aria-labelledby="blog-heading">
+            <div class="wrapper">
+                <div class="section-heading">
+                    <h2 id="blog-heading">Notes from the build process</h2>
+                    <p>Practical notes about Flutter, app architecture, interface details, and lessons learned while building. <a class="text-link" href="blog/index.html">Visit the blog</a></p>
+                </div>
+                <a class="writing__row" href="blog/flutter-project-structure/index.html"><h3><span>How to Structure a Flutter Project for Scalability</span></h3><p>A practical guide to Clean Architecture, feature-first folders, dependency injection, and testing with a full product catalog example.</p><time>15 min read</time></a>
+                <a class="writing__row" href="blog/flutter-state-management/index.html"><h3><span>Provider vs Riverpod vs BLoC vs GetX in Flutter</span></h3><p>Compare four Flutter state management solutions with concise Dart examples, scalability trade-offs, and a practical decision framework.</p><time>10 min read</time></a>
+                <a class="writing__row" href="blog/lessons-from-building-taskify/index.html"><h3><span>Practical lessons from building Taskify</span></h3><p>Notes on organizing categories, priorities, theme preferences, and clean Flutter UI flows while building Taskify.</p><time>6 min read</time></a>
+            </div>
+        </section>
+
+        <div class="writing__preview" aria-hidden="true"><div><img src="assets/images/blog/flutter-project-structure-clean-architecture.jpg" alt="" loading="lazy"><img src="assets/images/blog/flutter-state-management-provider-riverpod-bloc-getx.jpg" alt="" loading="lazy"><div class="field field--clay" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">New task</div><div class="scr__search">Review project notes</div><div class="scr__h">Category</div><div class="scr__tabs"><span class="on">Work</span><span>Home</span><span>Learning</span></div><div class="scr__h">Priority</div><div class="scr__tabs"><span>Low</span><span>Medium</span><span class="on">High</span></div><div class="scr__h">Theme</div><div class="scr__tabs"><span>Light</span><span class="on">Dark</span></div><div class="scr__btn">Add task</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Make space for what matters</div><div class="scr__tabs"><span class="on">Today</span><span>Work</span><span>Home</span></div><div class="scr__h">High priority</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Review project notes</b><small>Work, due today</small></div></div><div class="scr__row done"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Plan the week</b><small>Home, due today</small></div></div><div class="scr__h">Later</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Book appointment</b><small>Home, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Send update</b><small>Work, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Read an article</b><small>Learning, Friday</small></div></div></div></div></div></div></div></div>
+
+        <section class="meet blush" aria-labelledby="home-cta-title">
+            <svg class="draw" viewBox="0 0 600 600" fill="none" aria-hidden="true"><path transform="rotate(20 300 300)" d="M300 40c86 0 122 78 122 158s-56 150-122 150-122-70-122-150S214 40 300 40z"/><path transform="rotate(110 300 300)" d="M300 40c86 0 122 78 122 158s-56 150-122 150-122-70-122-150S214 40 300 40z"/><path transform="rotate(200 300 300)" d="M300 40c86 0 122 78 122 158s-56 150-122 150-122-70-122-150S214 40 300 40z"/><path transform="rotate(290 300 300)" d="M300 40c86 0 122 78 122 158s-56 150-122 150-122-70-122-150S214 40 300 40z"/></svg><div class="meet__copy">
+                <h2 id="home-cta-title">Have an idea worth building?</h2>
+                <p>Share your Flutter app idea, UI designs, or collaboration goals—let’s build something worth using.</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="button button-primary">Let’s connect</a>
+                    <a href="assets/files/resume.pdf" download="Joy-Temitope-Oderinde-Resume.pdf" class="button button-ghost">Resume (PDF)</a>
+                </div>
+            </div>
+            <div class="portrait-field"><img src="assets/images/profile/joy-portrait.webp" alt="Portrait of Joy (@joyy-dev)" width="1024" height="1024" loading="lazy"></div>
         </section>
     </main>
 

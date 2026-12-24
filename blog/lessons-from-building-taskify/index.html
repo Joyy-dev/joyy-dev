@@ -4,14 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practical Lessons from Building Taskify · joyy_dev</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
     <link rel="stylesheet" href="../../assets/css/style.css">
-    <link rel="stylesheet" href="../../assets/css/responsive.css">
     <link rel="stylesheet" href="../../assets/css/blog.css">
     <script src="../../assets/js/main.js" defer></script>
     <script src="../../assets/js/blog.js" defer></script>
     <link rel="icon" href="../../favicon.png" type="image/png"/>
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml"/>
     <link rel="apple-touch-icon" href="../../favicon.png"/>
+    <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+    <script src="../../assets/js/motion.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
 </head>
 <body>
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
@@ -55,7 +59,7 @@
 
                 <div class="topnav__actions">
                     <a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="topnav__cta">
-                        Github
+                        GitHub
                     </a>
                 </div>
             </nav>
@@ -68,7 +72,7 @@
             <section class="article-hero">
                 <div class="wrapper">
                     <div class="article__inner">
-                        <a href="../index.html" class="article-back">← Back to Blog</a>
+                        <a href="../index.html" class="article-back">Back to blog</a>
 
                         <header class="article-header">
                             <span class="article-category">Build Notes</span>
@@ -85,19 +89,13 @@
                                 <span>6 min read</span>
                             </div>
 
-                            <img src="../../assets/images/projects/taskify.webp" alt="Taskify application preview" class="article-hero-img">
+                            <div class="field field--deep article-hero-img" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">New task</div><div class="scr__search">Review project notes</div><div class="scr__h">Category</div><div class="scr__tabs"><span class="on">Work</span><span>Home</span><span>Learning</span></div><div class="scr__h">Priority</div><div class="scr__tabs"><span>Low</span><span>Medium</span><span class="on">High</span></div><div class="scr__h">Theme</div><div class="scr__tabs"><span>Light</span><span class="on">Dark</span></div><div class="scr__btn">Add task</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Make space for what matters</div><div class="scr__tabs"><span class="on">Today</span><span>Work</span><span>Home</span></div><div class="scr__h">High priority</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Review project notes</b><small>Work, due today</small></div></div><div class="scr__row done"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Plan the week</b><small>Home, due today</small></div></div><div class="scr__h">Later</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Book appointment</b><small>Home, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Send update</b><small>Work, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Read an article</b><small>Learning, Friday</small></div></div></div></div></div></div>
                         </header>
                     </div>
                 </div>
             </section>
 
-            <div class="section-divider" aria-hidden="true">
-                <span class="section-divider__line"></span>
-                <span class="section-divider__gem">✦</span>
-                <span class="section-divider__line"></span>
-            </div>
-
-            <section class="article-body section-band--dots">
+            <section class="article-body light">
                 <div class="wrapper">
                     <div class="article__inner article-content">
                         <p>

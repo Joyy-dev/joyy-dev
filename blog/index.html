@@ -5,14 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Practical writing about Flutter, mobile app architecture, state management, UI engineering, and app development lessons.">
     <title>Blog · joyy_dev · Flutter Engineering &amp; Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
     <link rel="stylesheet" href="../assets/css/blog.css">
     <script src="../assets/js/main.js" defer></script>
     <script src="../assets/js/blog.js" defer></script>
     <link rel="icon" href="../favicon.png" type="image/png"/>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
     <link rel="apple-touch-icon" href="../favicon.png"/>
+    <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+    <script src="../assets/js/motion.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
 </head>
 <body data-page="blog">
     <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
@@ -56,7 +60,7 @@
 
                 <div class="topnav__actions">
                     <a href="https://github.com/joyy-dev" target="_blank" rel="noopener noreferrer" class="topnav__cta">
-                        Github
+                        GitHub
                     </a>
                 </div>
             </nav>
@@ -66,20 +70,14 @@
 
     <main id="main" class="page-main">
         <section class="page-hero">
+                <div class="knot knot--hero" data-pose="bloom" data-fit=".78"></div>
             <div class="wrapper">
-                <span class="eyebrow">The blog</span>
-                <h1>Learning in public, <span class="gradient-text">one build at a time.</span></h1>
+                <h1>Learning in public, one build at a time.</h1>
                 <p>Notes on Flutter, state management, project structure, UI decisions, and the practical lessons that come from building real apps.</p>
             </div>
         </section>
 
-        <div class="section-divider" aria-hidden="true">
-            <span class="section-divider__line"></span>
-            <span class="section-divider__gem">✦</span>
-            <span class="section-divider__line"></span>
-        </div>
-
-        <section class="blog-section section-band--dots">
+        <section class="blog-section light">
             <div class="wrapper">
                 <div class="blog-toolbar">
                 <label class="blog-search-wrap">
@@ -97,15 +95,10 @@
             <div class="blog-grid" id="blogGrid">
                 <!-- Article 1: Flutter Project Structure -->
                 <article class="blog-card" data-blog-card data-category="architecture" data-search="how to structure a flutter project for scalability clean architecture feature-first folders dependency injection dart state management testing product catalog flutter development">
-                    <div class="blog-card-art flutter-art">
-                        <span class="blog-art-label">Flutter architecture</span>
-                        <span class="blog-art-title">Structure Flutter projects for scalability</span>
-                        <span class="blog-art-token" aria-hidden="true">{ }</span>
-                    </div>
+                    <a class="blog-card-art" href="flutter-project-structure/index.html" tabindex="-1" aria-hidden="true"><img src="../assets/images/blog/flutter-project-structure-clean-architecture.jpg" alt="" width="1024" height="535"></a>
                     <div class="blog-card-body">
                         <div class="blog-meta">
                             <span class="draft-label">Architecture</span>
-                            <span class="dot" aria-hidden="true"></span>
                             <span>15 min read</span>
                         </div>
                         <h2><a href="flutter-project-structure/index.html">How to Structure a Flutter Project for Scalability: A Practical Guide to Clean Architecture</a></h2>
@@ -116,15 +109,10 @@
 
                 <!-- Article 2: Flutter State Management -->
                 <article class="blog-card" data-blog-card data-category="state-management" data-search="provider vs riverpod vs bloc vs getx flutter state management dart cubit clean architecture testing performance scalability comparison">
-                    <div class="blog-card-art state-art">
-                        <span class="blog-art-label">State management</span>
-                        <span class="blog-art-title">Provider vs Riverpod vs BLoC vs GetX</span>
-                        <span class="blog-art-token" aria-hidden="true">{ }</span>
-                    </div>
+                    <a class="blog-card-art" href="flutter-state-management/index.html" tabindex="-1" aria-hidden="true"><img src="../assets/images/blog/flutter-state-management-provider-riverpod-bloc-getx.jpg" alt="" width="1024" height="535"></a>
                     <div class="blog-card-body">
                         <div class="blog-meta">
                             <span class="draft-label">State management</span>
-                            <span class="dot" aria-hidden="true"></span>
                             <span>10 min read</span>
                         </div>
                         <h2><a href="flutter-state-management/index.html">Provider vs Riverpod vs BLoC vs GetX: Which State Management Solution Should You Choose for Your Flutter App?</a></h2>
@@ -135,15 +123,10 @@
 
                 <!-- Article 3: Lessons from Building Taskify -->
                 <article class="blog-card" data-blog-card data-category="ui" data-search="practical lessons from building taskify getx getstorage categories priorities due dates dark light theme preferences ui workflow">
-                    <div class="blog-card-art workflow-art">
-                        <span class="blog-art-label">Build workflow</span>
-                        <span class="blog-art-title">Practical lessons from building Taskify</span>
-                        <span class="blog-art-token" aria-hidden="true">{ }</span>
-                    </div>
+                    <a class="blog-card-art field field--deep" href="lessons-from-building-taskify/index.html" tabindex="-1" aria-hidden="true"><div class="phone"><div class="phone__body"><div class="scr scr--dark"><div class="scr__t">New task</div><div class="scr__search">Review project notes</div><div class="scr__h">Category</div><div class="scr__tabs"><span class="on">Work</span><span>Home</span><span>Learning</span></div><div class="scr__h">Priority</div><div class="scr__tabs"><span>Low</span><span>Medium</span><span class="on">High</span></div><div class="scr__h">Theme</div><div class="scr__tabs"><span>Light</span><span class="on">Dark</span></div><div class="scr__btn">Add task</div></div></div></div><div class="phone"><div class="phone__body"><div class="scr"><div class="scr__t">Make space for what matters</div><div class="scr__tabs"><span class="on">Today</span><span>Work</span><span>Home</span></div><div class="scr__h">High priority</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Review project notes</b><small>Work, due today</small></div></div><div class="scr__row done"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Plan the week</b><small>Home, due today</small></div></div><div class="scr__h">Later</div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Book appointment</b><small>Home, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Send update</b><small>Work, tomorrow</small></div></div><div class="scr__row"><span class="scr__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span><div><b>Read an article</b><small>Learning, Friday</small></div></div></div></div></div></a>
                     <div class="blog-card-body">
                         <div class="blog-meta">
                             <span class="draft-label">UI / Build notes</span>
-                            <span class="dot" aria-hidden="true"></span>
                             <span>6 min read</span>
                         </div>
                         <h2><a href="lessons-from-building-taskify/index.html">Practical Lessons from Building Taskify</a></h2>
@@ -157,13 +140,7 @@
             </div>
         </section>
 
-        <div class="section-divider" aria-hidden="true">
-            <span class="section-divider__line"></span>
-            <span class="section-divider__gem">✦</span>
-            <span class="section-divider__line"></span>
-        </div>
-
-        <section class="cta-section">
+        <section class="blush">
             <div class="wrapper">
                 <div class="cta-band">
                     <div>
